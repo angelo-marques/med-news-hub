@@ -1,5 +1,86 @@
 [
   {
+    "id": "pubmed-43104629",
+    "pmid": "43104629",
+    "doi": "10.1002/cam4.72436",
+    "title": "Bayesian Network Meta-Analysis of Immunotherapy Combinations in Advanced Triple-Negative Breast Cancer: Efficacy and Safety Ranking Stratified by PD-L1 Expression.",
+    "titlePt": "Bayesian Network Meta-Analysis of Immunotherapy Combinations in Advanced Triple-Negative Breast Cancer: Efficacy and Safety Ranking Stratified by PD-L1 Expression.",
+    "abstract": "The effectiveness of immune checkpoint blockade therapies for metastatic triple-negative breast cancer (TNBC) remains debated. This comprehensive systematic review and network meta-analysis (NMA) synthesizes data from all relevant randomized clinical trials (RCTs) investigating immunotherapeutic interventions in patients with advanced TNBC. The study seeks to provide a thorough assessment of both therapeutic outcomes and adverse effects associated with different immunotherapy approaches for this aggressive malignancy. A systematic search of PubMed, Embase, the Cochrane Library, and Web of Science (from inception to March 7, 2025) was conducted to identify RCTs comparing immune checkpoint inhibitor (ICI) combination chemotherapy or ICI monotherapy for advanced TNBC. Pairwise meta-analysis combined with Bayesian network meta-analysis was employed to assess overall survival (OS), progression-free survival (PFS), Grade &#x2265;&#x2009;3 adverse events (AEs), and immune-related adverse even",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43104629",
+    "authors": [
+      {
+        "name": "Yizhen Li",
+        "affiliation": "Shandong University of Traditional Chinese Medicine, Jinan, China."
+      },
+      {
+        "name": "Jiahui Yin",
+        "affiliation": "Shandong University of Traditional Chinese Medicine, Jinan, China."
+      },
+      {
+        "name": "Jian Wang",
+        "affiliation": "Shandong University of Traditional Chinese Medicine, Jinan, China."
+      }
+    ],
+    "journal": "Cancer medicine",
+    "publishedDate": "2026-11-28",
+    "fetchedDate": "2026-11-28",
+    "category": "Oncologia",
+    "tags": [
+      "cancer",
+      "chemotherapy",
+      "immunotherapy",
+      "clinical trial",
+      "therapeutic"
+    ],
+    "isHighlight": false,
+    "readTime": 10,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pB8b7da-2kFHot-a61a3d15c94138c9\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: d0057fe8-3ecd-4f30-bdff-e5cf26aebca6)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-42716176",
+    "pmid": "42716176",
+    "doi": "10.1016/j.jdent.2026.107010",
+    "title": "From virtual simulation to generative AI: Mapping research trends and frontiers of intelligent technologies in dental education.",
+    "titlePt": "From virtual simulation to generative AI: Mapping research trends and frontiers of intelligent technologies in dental education.",
+    "abstract": "Intelligent technologies in dental education have evolved rapidly over two decades, from virtual reality (VR) and haptic simulators to artificial intelligence (AI) and large language models (LLMs). Although recent bibliometric studies have examined technology-enhanced dental education and digital intelligence in the field, none has yet mapped the full developmental trajectory of intelligent technologies: from virtual simulation to generative AI, across two decades of publication data. A Boolean query was executed across Web of Science and Scopus (2006-June 2026). After deduplication, 1374 articles were analyzed using VOSviewer and R across six dimensions: publication trends, national and institutional collaboration, journal evaluation, co-citation clustering, keyword co-occurrence, and thematic evolution. Three publication phases emerged: emergent (2006-2013, 15.8 papers/year), growth (2014-2020, 28.0/year), and acceleration (2021-2026, peaking at 348 in 2025). The United States led ou",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42716176",
+    "authors": [
+      {
+        "name": "Yuxiang Zhang",
+        "affiliation": "Human Resources Section, The Eighth Affiliated Hospital, Southern Medical University (The First People's Hospital of Shunde), Foshan, China."
+      },
+      {
+        "name": "Xiangru Yan",
+        "affiliation": "Foshan Clinical Technology Innovation Base of Traditional Chinese Medicine for Integrated Traditional Chinese and Western Medicine in Cancer Prevention and Treatment, The Eighth Affiliated Hospital, Southern Medical University (The First People's Hospital of Shunde), Foshan, Guangdong, China; Key Laboratory of Tumor Microenvironment Regulation of Guangdong Higher Education Institutes, The Eighth Affiliated Hospital, Southern Medical University (The First People's Hospital of Shunde) Foshan, Guangdong, China; Foshan Engineering Technology Research Center of Molecular Medicine, The Eighth Affiliated Hospital, Southern Medical University (The First People's Hospital of Shunde), Foshan, Guangdong, China; Shunde Regional Medical Research Center, The Eighth Affiliated Hospital, Southern Medical University (The First People's Hospital of Shunde), Foshan, Guangdong, China."
+      },
+      {
+        "name": "Liming Zeng",
+        "affiliation": "Foshan Clinical Technology Innovation Base of Traditional Chinese Medicine for Integrated Traditional Chinese and Western Medicine in Cancer Prevention and Treatment, The Eighth Affiliated Hospital, Southern Medical University (The First People's Hospital of Shunde), Foshan, Guangdong, China; Key Laboratory of Tumor Microenvironment Regulation of Guangdong Higher Education Institutes, The Eighth Affiliated Hospital, Southern Medical University (The First People's Hospital of Shunde) Foshan, Guangdong, China; Foshan Engineering Technology Research Center of Molecular Medicine, The Eighth Affiliated Hospital, Southern Medical University (The First People's Hospital of Shunde), Foshan, Guangdong, China; Shunde Regional Medical Research Center, The Eighth Affiliated Hospital, Southern Medical University (The First People's Hospital of Shunde), Foshan, Guangdong, China."
+      },
+      {
+        "name": "Xing Si",
+        "affiliation": "Foshan Clinical Technology Innovation Base of Traditional Chinese Medicine for Integrated Traditional Chinese and Western Medicine in Cancer Prevention and Treatment, The Eighth Affiliated Hospital, Southern Medical University (The First People's Hospital of Shunde), Foshan, Guangdong, China; Key Laboratory of Tumor Microenvironment Regulation of Guangdong Higher Education Institutes, The Eighth Affiliated Hospital, Southern Medical University (The First People's Hospital of Shunde) Foshan, Guangdong, China; Foshan Engineering Technology Research Center of Molecular Medicine, The Eighth Affiliated Hospital, Southern Medical University (The First People's Hospital of Shunde), Foshan, Guangdong, China; Shunde Regional Medical Research Center, The Eighth Affiliated Hospital, Southern Medical University (The First People's Hospital of Shunde), Foshan, Guangdong, China."
+      }
+    ],
+    "journal": "Journal of dentistry",
+    "publishedDate": "2026-11-28",
+    "fetchedDate": "2026-11-28",
+    "category": "Genômica",
+    "tags": [
+      "gene",
+      "rna"
+    ],
+    "isHighlight": false,
+    "readTime": 11,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pB8bCve-2kFHot-a61a3d852e8f38c9\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 50c8b283-844f-405b-bc66-591b5872d973)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43102121",
     "pmid": "43102121",
     "doi": "10.1002/jfa2.70241",
@@ -12245,89 +12326,5 @@
     "readTime": 10,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"ozuAruX-2kFHot-a399ce8968ab9614\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: \"Api key is invalid\" | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42723627",
-    "pmid": "42723627",
-    "doi": "10.1002/mds.70495",
-    "title": "Novel and Emerging Therapies for Childhood-Onset Movement Disorders.",
-    "titlePt": "Novel and Emerging Therapies for Childhood-Onset Movement Disorders.",
-    "abstract": "Childhood-onset movement disorders comprise a heterogeneous group of rare conditions with substantial unmet therapeutic needs. Recent advances in disease gene discovery, mechanistic modeling, and translational platforms have accelerated the development of targeted therapies and enabled innovative clinical trial designs for small patient populations. To review novel and emerging therapies for childhood-onset movement disorders, with a focus on pharmacologic strategies, disease-modifying approaches, and patient-centered precision therapies. We surveyed the literature, major conference proceedings, and expert networks to identify therapies approved, in clinical development, or supported by compelling preclinical data between 2022 and 2025. We focused on small molecules and genetic therapies for conditions in which movement disorders represent a prominent clinical feature. Small molecules were categorized as repurposed or novel drugs, whereas genetic therapies included gene replacement, ge",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42723627",
-    "authors": [
-      {
-        "name": "Claudio M de Gusmao",
-        "affiliation": "Division of Movement Disorders, Department of Neurology, Massachusetts General Brigham Hospitals, Harvard University, Boston, Massachusetts, USA."
-      },
-      {
-        "name": "Vladimir L Katanaev",
-        "affiliation": "Department of Cell Physiology and Metabolism, Faculty of Medicine, University of Geneva, Geneva, Switzerland."
-      },
-      {
-        "name": "Laura Silveira-Moriyama",
-        "affiliation": "Qatar Biomedical Research Institute, Hamad Bin Khalifa University, Doha, Qatar."
-      },
-      {
-        "name": "Tamara Pringsheim",
-        "affiliation": "Neurology Department, State University of Campinas (UNICAMP), Campinas, Brazil."
-      }
-    ],
-    "journal": "Movement disorders : official journal of the Movement Disorder Society",
-    "publishedDate": "2026-09-11",
-    "fetchedDate": "2026-09-11",
-    "category": "Farmacologia",
-    "tags": [
-      "genetic",
-      "gene",
-      "drug",
-      "clinical trial",
-      "therapeutic"
-    ],
-    "isHighlight": false,
-    "readTime": 4,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"ozsrBys-2kFHot-a39861516ccbf95f\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: \"Api key is invalid\" | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42669307",
-    "pmid": "42669307",
-    "doi": "10.1016/S0140-6736(26)01558-8",
-    "title": "Catheter ablation for symptomatic atrial fibrillation (PVI-SHAM-AF): a randomised, double-blind, sham-controlled, multicentre trial.",
-    "titlePt": "Catheter ablation for symptomatic atrial fibrillation (PVI-SHAM-AF): a randomised, double-blind, sham-controlled, multicentre trial.",
-    "abstract": "Guidelines recommend catheter ablation for symptom relief in patients with atrial fibrillation. The aim of this trial was to ascertain whether catheter ablation improves atrial fibrillation-related quality of life more than a sham procedure. PVI-SHAM-AF was a double-blind, multicentre, randomised trial conducted at nine study sites in Germany and Poland. Patients aged 18 years or older with symptomatic paroxysmal or persistent atrial fibrillation were randomly assigned in a 2:1 ratio to catheter ablation or a sham procedure using an automated online randomisation system with variable block sizes, stratified by trial site. The primary endpoint was the between-group difference in change from baseline to 6 months in the Atrial Fibrillation Effect on the Quality-of-life Questionnaire (AFEQT) summary score. The prespecified primary analysis was done in the intention-to-treat population and included all randomly assigned patients, with missing data handled by multiple imputation. This trial ",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42669307",
-    "authors": [
-      {
-        "name": "Rolf Wachter",
-        "affiliation": "Department of Cardiology, University Hospital Leipzig, Leipzig, Germany. Electronic address: rolf.wachter@medizin.uni-leipzig.de."
-      },
-      {
-        "name": "Patrick Haag",
-        "affiliation": "Department of Electrophysiology, Heart Centre Leipzig, Leipzig University, Leipzig, Germany."
-      },
-      {
-        "name": "Tobias Uhe",
-        "affiliation": "Department of Cardiology, University Hospital Leipzig, Leipzig, Germany."
-      },
-      {
-        "name": "Miroslav Bacak",
-        "affiliation": "Clinical Trial Centre ZKS Leipzig, Leipzig University, Leipzig, Germany."
-      }
-    ],
-    "journal": "Lancet (London, England)",
-    "publishedDate": "2026-09-10",
-    "fetchedDate": "2026-09-11",
-    "category": "Cardiologia",
-    "tags": [
-      "atrial"
-    ],
-    "isHighlight": false,
-    "readTime": 9,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"ozp9fzw-2kFHot-a3946378cf4c8ad4\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: \"Api key is invalid\" | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
