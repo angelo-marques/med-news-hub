@@ -1,5 +1,46 @@
 [
   {
+    "id": "pubmed-41923549",
+    "pmid": "41923549",
+    "doi": "10.1097/ANA.0000000000001110",
+    "title": "General Anesthesia Versus Conscious Sedation for Endovascular Thrombectomy in Patients With Acute Ischemic Stroke: Updated Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+    "titlePt": "General Anesthesia Versus Conscious Sedation for Endovascular Thrombectomy in Patients With Acute Ischemic Stroke: Updated Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+    "abstract": "The optimal anesthetic technique during endovascular thrombectomy (EVT) for acute ischemic stroke (AIS) remains uncertain. General anesthesia (GA) provides airway protection and procedural stability, whereas conscious sedation (CS) offers faster workflow and the ability to monitor neurological status. This updated systematic review and meta-analysis (SRMA) aims to summarize and update the existing literature from randomized controlled trials (RCTs) to guide the selection of the most appropriate anesthetic technique during EVT for AIS. We searched the electronic databases of PubMed, ProQuest, and Scopus from their inception to October 17, 2025. No time or language restrictions were applied. Only RCTs were included. The SRMA protocol was registered with PROSPERO (ID: CRD420251170612) on 18th October 2025. Statistical analysis was performed using Review Manager software. Risk of bias (RoB) and the Grading of Recommendations Assessment, Development, and Evaluation (GRADE) were assessed. Of",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41923549",
+    "authors": [
+      {
+        "name": "Thomas Francis",
+        "affiliation": "Department of Neuroanaesthesia and Neurocritical Care, National Institute of Mental Health and Neurosciences, Bangalore, Karnataka, India."
+      },
+      {
+        "name": "Rajeeb Kumar Mishra",
+        "affiliation": "Department of Neuroanaesthesia and Neurocritical Care, National Institute of Mental Health and Neurosciences, Bangalore, Karnataka, India."
+      },
+      {
+        "name": "Kamath Sriganesh",
+        "affiliation": "Department of Neuroanaesthesia and Neurocritical Care, National Institute of Mental Health and Neurosciences, Bangalore, Karnataka, India."
+      },
+      {
+        "name": "Dhritiman Chakrabarti",
+        "affiliation": "Department of Neuroanaesthesia and Neurocritical Care, National Institute of Mental Health and Neurosciences, Bangalore, Karnataka, India."
+      }
+    ],
+    "journal": "Journal of neurosurgical anesthesiology",
+    "publishedDate": "2026-11-30",
+    "fetchedDate": "2026-12-01",
+    "category": "Neurologia",
+    "tags": [
+      "stroke",
+      "gene"
+    ],
+    "isHighlight": false,
+    "readTime": 8,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pBU6Q1J-2kFHot-a62f49ec0a71f2d1\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 2462ce49-9f82-47b7-8561-45e56f3ff18c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43108746",
     "pmid": "43108746",
     "doi": "10.1002/jbt.71212",
@@ -12286,47 +12327,5 @@
     "readTime": 9,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p1Qp5VV-2kFHot-a3b9cbfccef54c92\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: \"Api key is invalid\" | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-41955577",
-    "pmid": "41955577",
-    "doi": "10.1093/ejhf/xuag106",
-    "title": "European Journal of Heart Failure International Expert Position Paper-Utilization, optimization, and clinical benefits of steroidal mineralocorticoid receptor antagonists in heart failure with a reduced ejection fraction.",
-    "titlePt": "European Journal of Heart Failure International Expert Position Paper-Utilization, optimization, and clinical benefits of steroidal mineralocorticoid receptor antagonists in heart failure with a reduced ejection fraction.",
-    "abstract": "Heart failure with reduced ejection fraction (HFrEF) imposes a significant clinical burden on patients and a major economic burden on healthcare systems. In HFrEF, mineralocorticoid receptor antagonists (MRAs) constitute a cornerstone of guideline-directed medical therapy (GDMT), reducing both mortality and hospitalization. Their use in practice remains suboptimal, largely because of physicians' concerns about adverse events, particularly hyperkalaemia, which may deprive eligible patients of benefit. Only the steroidal MRAs spironolactone and eplerenone are approved for HFrEF, and this consensus document is restricted to these agents. We summarize contemporary evidence across multiple domains related to MRA therapy in HFrEF, including pharmacoepidemiology, the role of biomarkers in predicting outcomes and response to MRA, the pathological role of aldosterone, and the pharmacology and clinical efficacy of steroidal MRAs. Practical, evidence-based guidance is provided on the prevention a",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41955577",
-    "authors": [
-      {
-        "name": "Michael B&#xf6;hm",
-        "affiliation": "HOMICAREM (HOMburg Institute for CArdioREnalMetabolic Medicine), Saarland University, Kirrberger Str. 1, Homburg/Saar 66421, Germany."
-      },
-      {
-        "name": "Jabir Abdullakutty",
-        "affiliation": "Klinik f&#xfc;r Innere Medizin III, Saarland University, Kirrberger Str.1, Homburg/Saar 66421, Germany."
-      },
-      {
-        "name": "Johann Bauersachs",
-        "affiliation": "Department of Clinical Research (Cardiology), Lissie Hospital, Cochin, Kerala, India."
-      },
-      {
-        "name": "Udo Bavendiek",
-        "affiliation": "Department of Cardiology and Angiology, Hannover Medical School, Hannover, Germany."
-      }
-    ],
-    "journal": "European journal of heart failure",
-    "publishedDate": "2026-09-15",
-    "fetchedDate": "2026-09-15",
-    "category": "Cardiologia",
-    "tags": [
-      "heart",
-      "rna",
-      "pharmacology"
-    ],
-    "isHighlight": false,
-    "readTime": 4,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p1QWFFj-2kFHot-a3b9770c48ff4cad\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: \"Api key is invalid\" | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
