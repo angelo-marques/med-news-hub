@@ -1,5 +1,45 @@
 [
   {
+    "id": "pubmed-42690427",
+    "pmid": "42690427",
+    "doi": "10.1007/s00595-026-03482-y",
+    "title": "The role of diagnostic and therapeutic endoscopic retrograde pancreatography in traumatic pancreatic injury: a retrospective single-center study.",
+    "titlePt": "The role of diagnostic and therapeutic endoscopic retrograde pancreatography in traumatic pancreatic injury: a retrospective single-center study.",
+    "abstract": "Traumatic pancreatic injuries are uncommon but challenging to manage. This study aimed to clarify the clinical characteristics of traumatic pancreatic injury and explore the role of early endoscopic retrograde pancreatography (ERP) as a diagnostic and therapeutic approach. We reviewed 14 patients with traumatic pancreatic injuries treated between 2007 and 2025. Injuries were classified according to the Japanese Association for the Surgery of the Trauma System. Clinical outcomes were analyzed according to early ERP use (&#x2264;&#x2009;24&#xa0;h after injury). Three patients had a type I injury, one had a type II injury, five had a type IIIa injury, and five had a type IIIb injury. Patients with a type IIIa/b injury had higher serum amylase levels at 24 and 48&#xa0;h, as well as higher secondary intervention rates and longer hospital stays. Among five patients who underwent early ERP, the main pancreatic duct injury was successfully bridged in one patient with a type IIIb injury, enabli",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42690427",
+    "authors": [
+      {
+        "name": "Seiha Tanaka",
+        "affiliation": "Department of Surgery and Oncology, Graduate School of Medical Sciences, Kyushu University, Fukuoka, Japan."
+      },
+      {
+        "name": "Naoki Ikenaga",
+        "affiliation": "Department of Surgery and Oncology, Graduate School of Medical Sciences, Kyushu University, Fukuoka, Japan. ikenaga.naoki.533@m.kyushu-u.ac.jp."
+      },
+      {
+        "name": "Noboru Ideno",
+        "affiliation": "Department of Surgery and Oncology, Graduate School of Medical Sciences, Kyushu University, Fukuoka, Japan."
+      },
+      {
+        "name": "Nao Fujimori",
+        "affiliation": "Department of Medicine and Bioregulatory Science, Graduate School of Medical Sciences, Kyushu University, Fukuoka, Japan."
+      }
+    ],
+    "journal": "Surgery today",
+    "publishedDate": "2026-11-30",
+    "fetchedDate": "2026-12-01",
+    "category": "Farmacologia",
+    "tags": [
+      "therapeutic"
+    ],
+    "isHighlight": false,
+    "readTime": 9,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pBW4A7a-2kFHot-a63167d11d9546de\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: a83bf5a4-c599-4767-91ae-166f931b488a)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-41923549",
     "pmid": "41923549",
     "doi": "10.1097/ANA.0000000000001110",
@@ -12283,49 +12323,5 @@
     "readTime": 4,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p1UJjc8-2kFHot-a3bd91579f41c948\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: \"Api key is invalid\" | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42741654",
-    "pmid": "42741654",
-    "doi": "10.1002/trc2.70287",
-    "title": "Alzheimer's disease heterogeneity and co-pathologies: Defining novel targets, biomarkers, modalities, and research methodologies.",
-    "titlePt": "Alzheimer's disease heterogeneity and co-pathologies: Defining novel targets, biomarkers, modalities, and research methodologies.",
-    "abstract": "Alzheimer's disease (AD) is a biologically heterogeneous condition with vascular, proteinopathic, metabolic, and immune processes jointly shaping its clinical expression, trajectory of progression, and response to therapeutic intervention. Common AD co-pathologies such as cerebral amyloid angiopathy, Lewy body pathology, &#x3b1;-synuclein, and transactive response DNA-binding protein of 43&#xa0;kDa (TDP-43)/limbic-predominant age-related TDP-43 encephalopathy are also increasingly connected with cognitive decline and therapeutic response. Significant advances in biomarkers, including seed amplification assays, proteomic signatures, and emerging positron emission tomography tracers bolster the field's understanding of a biological staging model and discovery of previously unrecognized co-pathologies. The Fall 2025 Alzheimer's Association Research Roundtable (AARR) brought together academic, clinical, and industry leaders to discuss and explore the current advances in the heterogeneity a",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42741654",
-    "authors": [
-      {
-        "name": "Mal&#xfa; G&#xe1;mez Tansey",
-        "affiliation": "Department of Neurology Indiana University School of Medicine Indianapolis Indiana USA."
-      },
-      {
-        "name": "Sasha Bozeat",
-        "affiliation": "Stark Neurosciences Research Institute Indiana University School of Medicine Indianapolis Indiana USA."
-      },
-      {
-        "name": "Peter Ackerman",
-        "affiliation": "F. Hoffman-La Roche AG Basel Switzerland."
-      },
-      {
-        "name": "Alireza Atri",
-        "affiliation": "Clinical Development Biohaven Pharmaceuticals New Haven Connecticut USA."
-      }
-    ],
-    "journal": "Alzheimer's &amp; dementia (New York, N. Y.)",
-    "publishedDate": "2026-09-15",
-    "fetchedDate": "2026-09-15",
-    "category": "Neurologia",
-    "tags": [
-      "alzheimer",
-      "cognitive",
-      "gene",
-      "dna",
-      "therapeutic"
-    ],
-    "isHighlight": false,
-    "readTime": 9,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.6-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p1Qp5VV-2kFHot-a3b9cbfccef54c92\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: \"Api key is invalid\" | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
