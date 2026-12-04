@@ -1,5 +1,46 @@
 [
   {
+    "id": "pubmed-43138276",
+    "pmid": "43138276",
+    "doi": "10.1371/journal.pone.0363988",
+    "title": "Behavioral research on acculturation and moderating and mediating variables observed specifically among Latinos (BRAVOS): Study protocol for a longitudinal cohort study.",
+    "titlePt": "Behavioral research on acculturation and moderating and mediating variables observed specifically among Latinos (BRAVOS): Study protocol for a longitudinal cohort study.",
+    "abstract": "Low-income Latino preschool-aged children (PSAC) in the United States (US) experience disproportionate obesity rates, with US Latino children (2-5 years-old) nearly 3 times more likely to be obese compared to non-Latino white peers. Parental acculturation is associated with dietary shifts where greater acculturation is related to more obesogenic dietary behaviors. However, longitudinal research examining shifts in parental acculturation and how those shifts may impact changes in PSAC's dietary behaviors and BMI-for-age trajectories is limited. The Behavioral Research on Acculturation and moderating and mediating Variables Observed Specifically among Latinos (BRAVOS) study is a three-year longitudinal cohort study of 251 Latino parent-child dyads in Nevada. The study aims to: 1) examine the longitudinal association between parental acculturation and PSAC fruit and vegetable intake (FVI) and BMI-for-age trajectories; 2) assess the acceptability and feasibility of the Veggie Meter&#xae;-a",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138276",
+    "authors": [
+      {
+        "name": "Christopher Johansen",
+        "affiliation": "Department of Social and Behavioral Health, School of Public Health, University of Nevada, Las Vegas (UNLV), Las Vegas, Nevada, United States of America."
+      },
+      {
+        "name": "Miguel Fudolig",
+        "affiliation": "Department of Epidemiology and Biostatistics, School of Public Health, University of Nevada, Las Vegas (UNLV), Las Vegas, Nevada, United States of America."
+      },
+      {
+        "name": "Stephanie Jilcott Pitts",
+        "affiliation": "Department of Public Health, East Carolina University, Greenville, North Carolina, United States of America."
+      },
+      {
+        "name": "Liliana Davalos",
+        "affiliation": "Department of Social and Behavioral Health, School of Public Health, University of Nevada, Las Vegas (UNLV), Las Vegas, Nevada, United States of America."
+      }
+    ],
+    "journal": "PloS one",
+    "publishedDate": "2026-12-04",
+    "fetchedDate": "2026-12-04",
+    "category": "Pediatria",
+    "tags": [
+      "children",
+      "obesity"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pByBBTv-2kFHot-a64eace02d769200\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4d0fab63-69d9-4519-b5eb-641975a0dc37)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43137449",
     "pmid": "43137449",
     "doi": "10.1002/alz71965_001791",
@@ -12267,47 +12308,5 @@
     "readTime": 6,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p2pGRNa-2kFHot-a411b4492c21f4ef\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 3296e500-4164-4b60-980f-be3db8545e65)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42797369",
-    "pmid": "42797369",
-    "doi": "10.3390/pharmaceutics18091194",
-    "title": "Population Pharmacokinetics and Extrapolation of NP-011 from Animal to Humans: A Novel Therapeutic Candidate Protein for Metabolic Dysfunction-Associated Steatohepatitis.",
-    "titlePt": "Population Pharmacokinetics and Extrapolation of NP-011 from Animal to Humans: A Novel Therapeutic Candidate Protein for Metabolic Dysfunction-Associated Steatohepatitis.",
-    "abstract": "Background/Objective: Metabolic dysfunction-associated steatohepatitis (MASH), an advanced stage of metabolic dysfunction-associated steatotic liver disease (MASLD), is characterized by progressive liver fibrosis and represents an important therapeutic target. NP-011 is a truncated recombinant human milk fat globule EGF factor 8 protein developed for the treatment of MASH-associated liver fibrosis. This study extrapolated the pharmacokinetics of NP-011 from animals to humans and retrospectively evaluated the predictions using Phase I clinical data. Methods: Population pharmacokinetic models were developed using plasma concentration-time data following the intravenous administration of NP-011 in mice, rats, and monkeys. Model performance was evaluated using goodness-of-fit diagnostics, visual predictive checks, and nonparametric bootstrap analyses. The human pharmacokinetic parameters were predicted using simple allometric scaling. The maximum lifespan potential-corrected scaling was ev",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42797369",
-    "authors": [
-      {
-        "name": "Hyunjung Lee",
-        "affiliation": "College of Pharmacy, Chungnam National University, Daejeon 34134, Republic of Korea."
-      },
-      {
-        "name": "Quyen Thi Tran",
-        "affiliation": "Department of Bio-AI Convergence, Chungnam National University, Daejeon 34134, Republic of Korea."
-      },
-      {
-        "name": "Bui Thi Tham",
-        "affiliation": "Faculty of Pharmacy, PHENIKAA University, Nguyen Trac, Duong Noi, Hanoi 12116, Vietnam."
-      },
-      {
-        "name": "Min-Kyoung Kim",
-        "affiliation": "Faculty of Pharmacy, Haiphong University of Medicine and Pharmacy, Haiphong 18000, Vietnam."
-      }
-    ],
-    "journal": "Pharmaceutics",
-    "publishedDate": "2026-09-26",
-    "fetchedDate": "2026-09-26",
-    "category": "Farmacologia",
-    "tags": [
-      "therapeutic",
-      "pharmacokinetics",
-      "metabolic"
-    ],
-    "isHighlight": false,
-    "readTime": 7,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p2pGgW2-2kFHot-a411b5874e68f7a3\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 99d68401-5b18-4849-aa78-1b70b7b763f5)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
