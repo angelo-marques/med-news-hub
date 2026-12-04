@@ -1,5 +1,117 @@
 [
   {
+    "id": "pubmed-43137449",
+    "pmid": "43137449",
+    "doi": "10.1002/alz71965_001791",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+    "titlePt": "Abstract Supplement: Basic Science and Pathogenesis.",
+    "abstract": "Cystathionine &#x3b3;-lyase (CSE), which has been identified as a longevity-associated gene in several screens, is the biosynthetic enzyme for the semi-essential amino acid, cysteine and the primary source of neuronal hydrogen sulfide (H&#x2082;S), a gaseous signaling molecule that supports redox balance, neurovascular integrity, and stress responses. H2S acts through sulfhydration/persulfidation, a post-translational modification that occurs on reactive cysteine residues, which regulates numerous signaling pathways. Using a multipronged approach involving biochemical studies, global proteomics, epigenetics, bioinformatics, immunohistochemical and behavioral analyses, using mouse models lacking CSE as well as the 3xTg-AD mice and postmortem brain samples from Alzheimer's disease (AD) patients, we analyzed the role of the H2S/cysteine axis in brain resilience and wellness. Our studies demonstrate that genetic loss of CSE triggers AD-relevant pathology. Mice lacking CSE exhibit reduced s",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43137449",
+    "authors": [
+      {
+        "name": "Bindu D Paul",
+        "affiliation": "Johns Hopkins Medicine, Department of Physiology, Pharmacology &amp; Therapeutics, Baltimore, USA."
+      }
+    ],
+    "journal": "Alzheimer's &amp; dementia : the journal of the Alzheimer's Association",
+    "publishedDate": "2026-12-04",
+    "fetchedDate": "2026-12-04",
+    "category": "Neurologia",
+    "tags": [
+      "brain",
+      "alzheimer",
+      "genetic",
+      "gene"
+    ],
+    "isHighlight": false,
+    "readTime": 8,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pBxYR2B-2kFHot-a64dfdbe0b2977fa\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: b192a38d-9573-4be3-a4b7-3aa824577630)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43136215",
+    "pmid": "43136215",
+    "doi": "10.5603/pjnns.112520",
+    "title": "Mechanical thrombectomy in the late window for stroke patients with large vessel occlusion: a single-center experience.",
+    "titlePt": "Mechanical thrombectomy in the late window for stroke patients with large vessel occlusion: a single-center experience.",
+    "abstract": "Acute ischemic stroke caused by large vessel occlusion (LVO) is a leading cause of disability and mortality worldwide. Mechanical thrombectomy (MT) has become the standard of care for selected patients within the early therapeutic window; however, recent studies have shown that some patients may also benefit from treatment in an extended time window when appropriate imaging selection is applied. Nevertheless, the clinical factors influencing the effectiveness of late window MT in real-world clinical settings remain insufficiently characterized. To analyze the clinical determinants of MT outcomes in patients with stroke treated in the late therapeutic window. A retrospective review of the medical records of patients treated with MT in the extended therapeutic time window, 6 to 24 hours after stroke onset, at the Comprehensive Stroke Center in 2025 was conducted. Selected demographic, clinical and neuroimaging factors were analyzed to identify factors influencing the efficacy of MT in th",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136215",
+    "authors": [
+      {
+        "name": "Michalina Skrzypczyk",
+        "affiliation": "Students' Scientific Organization of the Department of Neurology, Medical University of Silesia, Katowice, Poland."
+      },
+      {
+        "name": "Aleksandra Sowa",
+        "affiliation": "Students' Scientific Organization of the Department of Neurology, Medical University of Silesia, Katowice, Poland."
+      },
+      {
+        "name": "Magdalena Fabian",
+        "affiliation": "Students' Scientific Organization of the Department of Neurology, Medical University of Silesia, Katowice, Poland."
+      },
+      {
+        "name": "Marcin Cwynar",
+        "affiliation": "Students' Scientific Organization of the Department of Neurology, Medical University of Silesia, Katowice, Poland."
+      }
+    ],
+    "journal": "Neurologia i neurochirurgia polska",
+    "publishedDate": "2026-12-04",
+    "fetchedDate": "2026-12-04",
+    "category": "Neurologia",
+    "tags": [
+      "stroke",
+      "therapeutic"
+    ],
+    "isHighlight": false,
+    "readTime": 10,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pBxYZsw-2kFHot-a64dfe782d3efc2f\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: ea67c6d9-85ef-47f6-89f1-abba0bc8bc94)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43135347",
+    "pmid": "43135347",
+    "doi": "10.7759/cureus.119022",
+    "title": "Benchmarking Sepsis Severity: Evaluating Acute Physiology and Chronic Health Evaluation II (APACHE II) and Sequential Organ Failure Assessment (SOFA) Scores Against Biomarkers, Comorbidities, and Outcomes in Rural Intensive Care Unit (ICU) Patients.",
+    "titlePt": "Benchmarking Sepsis Severity: Evaluating Acute Physiology and Chronic Health Evaluation II (APACHE II) and Sequential Organ Failure Assessment (SOFA) Scores Against Biomarkers, Comorbidities, and Outcomes in Rural Intensive Care Unit (ICU) Patients.",
+    "abstract": "&#xa0;Sepsis and septic shock remain major contributors to morbidity and mortality in intensive care units (ICUs), with these challenges being amplified in rural settings, where limited resources and delayed access to specialized care can affect patient outcomes. The Acute Physiology and Chronic Health Evaluation II (APACHE II) score and the Sequential Organ Failure Assessment (SOFA) score are currently considered crucial tools for assessing illness severity. However, comparative analyses linking these scores to specific clinical variables in rural ICUs remain scarce. &#xa0;This study evaluates the relationships between APACHE II and SOFA scores and a broad range of clinical parameters in septic ICU patients. Associations with demographic characteristics, comorbidities, inflammatory markers of sepsis (CRP, WBC count, and PCT), lactate levels, vasopressor requirements, and 28-day mortality were examined, with particular attention to factors influencing score performance in resource-limi",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43135347",
+    "authors": [
+      {
+        "name": "Mohamad Omar",
+        "affiliation": "Intensive Care Unit, Hatta Hospital - Dubai Health, Dubai, ARE."
+      },
+      {
+        "name": "Hesham Kewan",
+        "affiliation": "Intensive Care Unit, Hatta Hospital - Dubai Health, Dubai, ARE."
+      },
+      {
+        "name": "Hussein Kandeel",
+        "affiliation": "Intensive Care Unit, Hatta Hospital - Dubai Health, Dubai, ARE."
+      },
+      {
+        "name": "Mahmod Makhlof",
+        "affiliation": "Intensive Care Unit, Hatta Hospital - Dubai Health, Dubai, ARE."
+      }
+    ],
+    "journal": "Cureus",
+    "publishedDate": "2026-12-04",
+    "fetchedDate": "2026-12-04",
+    "category": "Infectologia",
+    "tags": [
+      "sepsis"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pBxZ5uB-2kFHot-a64e00eeeaaff8d5\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 9b64b568-2d71-4567-8696-0f266ff2a1a4)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43136031",
     "pmid": "43136031",
     "doi": "10.1002/psc.70153",
@@ -12197,127 +12309,5 @@
     "readTime": 7,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p2pGgW2-2kFHot-a411b5874e68f7a3\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 99d68401-5b18-4849-aa78-1b70b7b763f5)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-41093158",
-    "pmid": "41093158",
-    "doi": "10.1016/j.hrthm.2025.10.011",
-    "title": "Impact of vagal effect on atrial and ventricular refractoriness and atrial fibrillation: A comparative analysis before and after cardioneuroablation.",
-    "titlePt": "Impact of vagal effect on atrial and ventricular refractoriness and atrial fibrillation: A comparative analysis before and after cardioneuroablation.",
-    "abstract": "Extracardiac vagal stimulation (ECVS) provides a simple, reproducible method to study human vagal effects. Although vagus nerve clearly modulates atrial electrophysiology, its influence on human ventricular refractoriness remains uncertain. Likewise, the impact of cardioneuroablation (CNA) on atrial and ventricular refractoriness has not been evaluated in a paired human study OBJECTIVE: This study aimed to quantify the impact of ECVS on atrial (AERP) and ventricular effective refractory periods (VERP) before and after CNA and evaluate a practical atrial fibrillation (AF) ablation functional endpoint. 89 consecutive patients were enrolled (76 paroxysmal AF undergoing pulmonary vein isolation plus CNA; 13 reflex syncope undergoing CNA alone). AERP and VERP were measured at 4 stages: baseline, during ECVS, after CNA, and after CNA during ECVS. AF inducibility was tested at each stage with a single extrastimulus (vagal AF induction test). ECVS produced marked AERP shortening (right atrium ",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41093158",
-    "authors": [
-      {
-        "name": "Jose Carlos Pachon-M",
-        "affiliation": "S&#xe3;o Paulo University, S&#xe3;o Paulo, Brazil; S&#xe3;o Paulo Heart Hospital, S&#xe3;o Paulo, Brazil. Electronic address: pachon@usp.br."
-      },
-      {
-        "name": "Enrique I Pachon-M",
-        "affiliation": "S&#xe3;o Paulo University, S&#xe3;o Paulo, Brazil; S&#xe3;o Paulo Heart Hospital, S&#xe3;o Paulo, Brazil."
-      },
-      {
-        "name": "Carlos Thiene C Pachon",
-        "affiliation": "S&#xe3;o Paulo Heart Hospital, S&#xe3;o Paulo, Brazil."
-      },
-      {
-        "name": "Tomas G Santillana-P",
-        "affiliation": "S&#xe3;o Paulo Heart Hospital, S&#xe3;o Paulo, Brazil."
-      }
-    ],
-    "journal": "Heart rhythm",
-    "publishedDate": "2026-09-25",
-    "fetchedDate": "2026-09-26",
-    "category": "Cardiologia",
-    "tags": [
-      "cardiac",
-      "atrial"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p2pFk4A-2kFHot-a411b10e88fd9dfc\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: e5a3710e-6201-4f66-86b8-d94e9d24befd)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42790449",
-    "pmid": "42790449",
-    "doi": "10.1016/S1470-2045(26)00432-8",
-    "title": "Global uptake of essential cancer medicines with and without complex genomic diagnostics: a retrospective observational study.",
-    "titlePt": "Global uptake of essential cancer medicines with and without complex genomic diagnostics: a retrospective observational study.",
-    "abstract": "New cancer medicines increasingly depend on molecular testing, from low-cost immunohistochemistry to expensive genomic diagnostics. The WHO Model List of Essential Medicines (EML) guides access to priority medicines. We aimed to analyse uptake trends for essential cancer medicines in 71 countries and two world regions with lower, middle, and high gross domestic product (GDP) per capita, distinguishing medicines that require immunohistochemistry, complex genomic diagnostics, or neither. In this retrospective observation study, we identified all cancer medicines newly included in the EML between 2002 and 2023 and categorised them into those for which immunohistochemistry is indicated, those for which complex genomics is indicated, and those for which neither immunohistochemistry or complex genomics is indicated. Uptake quantities for each medicine were extracted at the country-level from IQVIA MIDAS (Jan 1, 2002, to Dec 31, 2023). Given limited IQVIA coverage of low-income countries per ",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42790449",
-    "authors": [
-      {
-        "name": "Kerstin Noelle Vokinger",
-        "affiliation": "Academic Chair for Regulation in Law, Medicine and Technology, Faculty of Law, University of Zurich, Zurich, Switzerland; Academic Chair for Regulation in Law, Medicine and Technology, Department of Health Sciences and Technology, ETH Zurich, Zurich, Switzerland. Electronic address: lst.vokinger@ius.uzh.ch."
-      },
-      {
-        "name": "Simon Hediger",
-        "affiliation": "Academic Chair for Regulation in Law, Medicine and Technology, Faculty of Law, University of Zurich, Zurich, Switzerland; Academic Chair for Regulation in Law, Medicine and Technology, Department of Health Sciences and Technology, ETH Zurich, Zurich, Switzerland."
-      },
-      {
-        "name": "Raffaella Casolino",
-        "affiliation": "School of Cancer Science, University of Glasgow, Glasgow, UK."
-      },
-      {
-        "name": "Dario Trapani",
-        "affiliation": "European Institute of Oncology, IRCCS, Milan, Italy."
-      }
-    ],
-    "journal": "The Lancet. Oncology",
-    "publishedDate": "2026-09-25",
-    "fetchedDate": "2026-09-26",
-    "category": "Oncologia",
-    "tags": [
-      "cancer",
-      "genomic"
-    ],
-    "isHighlight": false,
-    "readTime": 8,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p2pFziy-2kFHot-a411b242f8dd9dfc\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: c103dea4-1e5d-44ac-a729-882a08709b4a)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42142855",
-    "pmid": "42142855",
-    "doi": "10.1016/j.hrthm.2026.05.018",
-    "title": "Durability of pulmonary vein isolation: Does the pulsed field ablation system matter?",
-    "titlePt": "Durability of pulmonary vein isolation: Does the pulsed field ablation system matter?",
-    "abstract": "Durable pulmonary vein isolation (PVI) is considered the \"Achilles' heel\" of atrial fibrillation ablation. Although pulsed field ablation (PFA) is increasingly used owing to its nonthermal, tissue-selective properties, comparative data regarding chronic lesion durability across different PFA platforms remain limited. This study aimed to compare chronic PVI durability and pulmonary vein (PV) reconnection patterns after index ablation with FARAPULSE (pentaspline) and Volt (balloon-in-basket) catheters. We retrospectively reviewed consecutive patients undergoing repeat ablation at 2 centers (between May 2023 and September 2025) after a de novo PFA procedure using either a pentaspline (n = 86) or a balloon-in-basket catheter (n = 46). High-density voltage mapping was used to assess the PV and posterior wall. Endpoints included lesion durability and vein reconnection rates. A propensity score-matched sensitivity analysis (n = 34 pairs) addressed baseline imbalances to compare clinical outco",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42142855",
-    "authors": [
-      {
-        "name": "Saikiran Kakarla",
-        "affiliation": "Centre for Heart Rhythm Disorders, Adelaide University and Royal Adelaide Hospital, Adelaide, South Australia, Australia."
-      },
-      {
-        "name": "Hidehiro Iwakawa",
-        "affiliation": "Centre for Heart Rhythm Disorders, Adelaide University and Royal Adelaide Hospital, Adelaide, South Australia, Australia."
-      },
-      {
-        "name": "Jonathan P Ariyaratnam",
-        "affiliation": "Centre for Heart Rhythm Disorders, Adelaide University and Royal Adelaide Hospital, Adelaide, South Australia, Australia."
-      },
-      {
-        "name": "Jason Varzaly",
-        "affiliation": "Centre for Heart Rhythm Disorders, Adelaide University and Royal Adelaide Hospital, Adelaide, South Australia, Australia."
-      }
-    ],
-    "journal": "Heart rhythm",
-    "publishedDate": "2026-09-25",
-    "fetchedDate": "2026-09-26",
-    "category": "Cardiologia",
-    "tags": [
-      "atrial"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p2o8xj7-2kFHot-a4107c78ad2850ba\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 58069706-c90b-408b-8455-0201018bb7ef)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
