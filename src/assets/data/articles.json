@@ -1,5 +1,89 @@
 [
   {
+    "id": "pubmed-43136031",
+    "pmid": "43136031",
+    "doi": "10.1002/psc.70153",
+    "title": "To Aib or Not to Aib? The Case of Aib-Substituted Esculentin-1-Derived Antimicrobial Peptides.",
+    "titlePt": "To Aib or Not to Aib? The Case of Aib-Substituted Esculentin-1-Derived Antimicrobial Peptides.",
+    "abstract": "Antimicrobial peptides (AMPs) are emerging as promising alternatives to conventional antibiotics owing to their broad-spectrum antimicrobial activity, multimodal mechanisms of action, and reduced propensity to induce resistance. Among the numerous strategies developed to optimize the biological properties of AMPs, incorporation of the non-proteinogenic amino acid &#x3b1;-aminoisobutyric acid (Aib) has traditionally been exploited to modulate the following: (i) &#x3b1;-helicity, (ii) proteolytic stability, and (iii) membrane activity. This review examines the impact of single and multiple Aib substitutions in the primary structure of the frog skin-derived AMP Esc(1-21). Comparison of these modification strategies highlights that extensive helix stabilization through multiple Aib substitutions not only broadens the antimicrobial spectrum but also increases cytotoxicity. In contrast, a single Gly8&#x2009;&#x2192;&#x2009;Aib8 substitution induces local conformational remodeling, generating",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136031",
+    "authors": [
+      {
+        "name": "Bruno Casciaro",
+        "affiliation": "Department of Biochemical Sciences \"A. Rossi Fanelli\", Laboratory affiliated to Pasteur Italia-Fondazione Cenci Bolognetti, Sapienza University of Rome, Rome, Italy."
+      },
+      {
+        "name": "Carlo Vetrano",
+        "affiliation": "Department of Biochemical Sciences \"A. Rossi Fanelli\", Laboratory affiliated to Pasteur Italia-Fondazione Cenci Bolognetti, Sapienza University of Rome, Rome, Italy."
+      },
+      {
+        "name": "Giacomo Cappella",
+        "affiliation": "Department of Biochemical Sciences \"A. Rossi Fanelli\", Laboratory affiliated to Pasteur Italia-Fondazione Cenci Bolognetti, Sapienza University of Rome, Rome, Italy."
+      },
+      {
+        "name": "Eeva Tortellini",
+        "affiliation": "Department of Biochemical Sciences \"A. Rossi Fanelli\", Laboratory affiliated to Pasteur Italia-Fondazione Cenci Bolognetti, Sapienza University of Rome, Rome, Italy."
+      }
+    ],
+    "journal": "Journal of peptide science : an official publication of the European Peptide Society",
+    "publishedDate": "2026-12-04",
+    "fetchedDate": "2026-12-04",
+    "category": "Genômica",
+    "tags": [
+      "antimicrobial",
+      "gene",
+      "rna"
+    ],
+    "isHighlight": false,
+    "readTime": 9,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pBvxMi8-2kFHot-a64c473aba63f075\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: f8c97127-8a98-4561-90c2-7f528521fb1a)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43135204",
+    "pmid": "43135204",
+    "doi": "10.1016/j.adro.2026.102244",
+    "title": "Initial Clinical Experience With Upright Image-Guided Proton Therapy for Pediatric Central Nervous System, Pericranial, and Ocular Malignancies.",
+    "titlePt": "Initial Clinical Experience With Upright Image-Guided Proton Therapy for Pediatric Central Nervous System, Pericranial, and Ocular Malignancies.",
+    "abstract": "To report early clinical experience with upright image guided proton therapy (IGPT) delivered using a gantry-less system in pediatric patients with central nervous system, pericranial, and ocular malignancies. This retrospective observational single-institution study with data taken prospectively included 10 pediatric patients (&#x2264;18 years) treated with upright IGPT between January 2024 and December 2025. Treatments were delivered using a fixed horizontal beamline combined with robotic 6-degree-of-freedom positioning and vertical computed tomography-based image guidance. Feasibility, setup reproducibility, acute toxicity (National Cancer Institute Common Terminology Criteria for Adverse Events version 5.0), and early clinical outcomes were evaluated. Target coverage and organ-at-risk doses were assessed using dose-volume histogram analysis relative to prescription. Positioning accuracy was quantified using archived 3-dimensional/3-dimensional and 2-dimensional/3-dimensional image ",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43135204",
+    "authors": [
+      {
+        "name": "Philip Blumenfeld",
+        "affiliation": "Sharett Institute of Oncology, Hadassah Medical Center, Hebrew University of Jerusalem, Jerusalem, Israel."
+      },
+      {
+        "name": "Alexander Pryanichnikov",
+        "affiliation": "Institute of Biomedical Engineering (IBT), Karlsruhe Institute of Technology (KIT), Karlsruhe, Germany."
+      },
+      {
+        "name": "Zelig Tochner",
+        "affiliation": "Division of Biomedical Physics in Radiation Oncology, German Cancer Research Center (DKFZ), Heidelberg, Germany."
+      },
+      {
+        "name": "Marcel Fang",
+        "affiliation": "Department of Radiation Oncology, Hospital of the University of Pennsylvania, Philadelphia, Pennsylvania."
+      }
+    ],
+    "journal": "Advances in radiation oncology",
+    "publishedDate": "2026-12-04",
+    "fetchedDate": "2026-12-04",
+    "category": "Oncologia",
+    "tags": [
+      "cancer",
+      "hiv",
+      "pediatric"
+    ],
+    "isHighlight": false,
+    "readTime": 9,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pBvxr4e-2kFHot-a64c498edd04cd43\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: e8018eae-7685-44f1-b9c0-ec9c5ac5eee7)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43133434",
     "pmid": "43133434",
     "doi": "10.1186/s40359-026-05611-1",
@@ -12235,85 +12319,5 @@
     "readTime": 6,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p2o8xj7-2kFHot-a4107c78ad2850ba\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 58069706-c90b-408b-8455-0201018bb7ef)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-41135625",
-    "pmid": "41135625",
-    "doi": "10.1016/j.hrthm.2025.10.037",
-    "title": "Cardioversion of atrial fibrillation and flutter: Trends, outcomes, and rhythm management strategies over 2 decades.",
-    "titlePt": "Cardioversion of atrial fibrillation and flutter: Trends, outcomes, and rhythm management strategies over 2 decades.",
-    "abstract": "Direct current cardioversion (DCCV) is commonly performed for atrial fibrillation and flutter (AF/AFL). However, temporal trends and contemporary practices surrounding DCCV are poorly characterized. This study aimed to analyze a large multi-institutional experience of DCCV over 2 decades, quantifying trends, outcomes, and management strategies. For case-level analyses, we identified all DCCVs for AF/AFL between 2000 and 2024 and assessed annual volumes and patient status at the time of DCCV (ie, outpatient, inpatient, or emergency/observation). For patient-level analyses, we focused on individuals who underwent their first (index) DCCV between 2000 and 2022. We evaluated baseline characteristics and outcomes after index DCCV, including AF/AFL recurrence, stroke, heart failure (HF), HF hospitalization, and catheter ablation. We identified 44,043 DCCVs with annual cases increasing substantially from 857 in 2000 to 3999 in 2024. Most DCCVs were performed with an outpatient status (n = 21,",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41135625",
-    "authors": [
-      {
-        "name": "Keisuke Usuda",
-        "affiliation": "Cardiovascular Disease Initiative, Broad Institute of MIT and Harvard, Cambridge, Massachusetts; Cardiovascular Research Center, Heart and Vascular Institute, Mass General Brigham, Boston, Massachusetts."
-      },
-      {
-        "name": "William J Hucker",
-        "affiliation": "Cardiovascular Research Center, Heart and Vascular Institute, Mass General Brigham, Boston, Massachusetts; Telemachus and Irene Demoulas Family Foundation Center for Cardiac Arrhythmias, Heart and Vascular Institute, Mass General Brigham, Boston, Massachusetts."
-      },
-      {
-        "name": "Shilpi Epstein",
-        "affiliation": "Bayer AG, Research &amp; Development, Pharmaceuticals, Wuppertal, Germany."
-      },
-      {
-        "name": "David de la Puente Bethencourt",
-        "affiliation": "Bayer AG, Research &amp; Development, Pharmaceuticals, Wuppertal, Germany."
-      }
-    ],
-    "journal": "Heart rhythm",
-    "publishedDate": "2026-09-25",
-    "fetchedDate": "2026-09-26",
-    "category": "Cardiologia",
-    "tags": [
-      "heart",
-      "atrial",
-      "stroke"
-    ],
-    "isHighlight": false,
-    "readTime": 9,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p2o91CF-2kFHot-a4107cac3cf65d5c\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: aefbd250-6207-4bc8-999e-7989f9b92b41)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42669382",
-    "pmid": "42669382",
-    "doi": "10.1016/j.jad.2026.122443",
-    "title": "Antidepressant effects of facial botulinum toxin a injections: Insights from randomized controlled trials.",
-    "titlePt": "Antidepressant effects of facial botulinum toxin a injections: Insights from randomized controlled trials.",
-    "abstract": "Depressive disorders cause significant global disability, yet oral antidepressants often have systemic side effects and delayed onset. This systematic review and meta-analysis evaluated the efficacy and safety of facial injections of Botulinum toxin A (BoNT/A) compared with placebo and the active antidepressant sertraline. We searched PubMed, Embase, Cochrane CENTRAL, Web of Science, and PsycINFO for randomized controlled trials (RCTs) from inception to December 2025. Eight RCTs comprising 636 participants were included. Facial BoNT/A injection was associated with a significant reduction in depressive symptoms compared with control conditions (SMD&#xa0;=&#xa0;-0.81; 95% CI, -1.23 to -0.38; p&#xa0;&lt;&#xa0;0.001). Subgroup analysis revealed that BoNT/A was superior to placebo (SMD&#xa0;=&#xa0;-1.04) and demonstrated efficacy comparable to sertraline (SMD&#xa0;=&#xa0;-0.23). Regarding injection strategies, while standard glabellar protocols demonstrated significant antidepressant effica",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42669382",
-    "authors": [
-      {
-        "name": "Zhengyu Gao",
-        "affiliation": "Department of Rehabilitation Medicine, The Affiliated Hospital of Qingdao University, Qingdao, China. Electronic address: drgaozy@qdu.edu.cn."
-      },
-      {
-        "name": "Xiaoqin Chen",
-        "affiliation": "Department of Psychiatry, Qingdao Mental Health Center, Qingdao, China. Electronic address: chenxiaoqin566@126.com."
-      },
-      {
-        "name": "Xiaoming Yu",
-        "affiliation": "Department of Rehabilitation Medicine, Qingdao Women and Children's Hospital, Qingdao, China. Electronic address: yuxaoming@126.com."
-      },
-      {
-        "name": "Luoman Hu",
-        "affiliation": "Department of Rehabilitation Medicine, The Affiliated Hospital of Qingdao University, Qingdao, China. Electronic address: huolele2009@sina.com."
-      }
-    ],
-    "journal": "Journal of affective disorders",
-    "publishedDate": "2026-09-25",
-    "fetchedDate": "2026-09-26",
-    "category": "Farmacologia",
-    "tags": [],
-    "isHighlight": false,
-    "readTime": 8,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p2o9c3C-2kFHot-a4107f891aabf7cf\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 279b21ca-3e64-4577-8421-b506c23fb7ab)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
