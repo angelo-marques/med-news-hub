@@ -1,5 +1,45 @@
 [
   {
+    "id": "pubmed-43132635",
+    "pmid": "43132635",
+    "doi": "10.1016/j.acra.2026.11.022",
+    "title": "Thrombectomy Versus Best Medical Management for Basilar Artery Occlusion with Very Mild Deficits: A Multicenter Cohort Study.",
+    "titlePt": "Thrombectomy Versus Best Medical Management for Basilar Artery Occlusion with Very Mild Deficits: A Multicenter Cohort Study.",
+    "abstract": "The optimal treatment for acute basilar artery occlusion (BAO) with National Institutes of Health Stroke Scale (NIHSS) scores of 0-5 remains uncertain. We compared initial endovascular thrombectomy (EVT) with best medical management (BMM). This four-center retrospective cohort included consecutive adults with imaging-confirmed acute BAO and NIHSS scores of 0-5 treated within 24&#x202f;h between January 2020 and December 2025. The primary outcome was an excellent 90-day outcome (modified Rankin Scale [mRS] score 0-1). Secondary outcomes included functional independence (mRS 0-2), mortality, early neurological deterioration (END), and hemorrhagic events. Inverse probability of treatment weighting (IPTW) was used to improve balance in measured baseline characteristics. Sensitivity analyses addressed rescue EVT and treatment crossover. Among 257 patients (mean age, 66.0 years; 169 men [65.8%]), 81 underwent initial EVT and 176 received initial BMM. After IPTW, an excellent outcome was more",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43132635",
+    "authors": [
+      {
+        "name": "Guodong Li",
+        "affiliation": "Department of Neurology, Affiliated Lianyungang Clinical College of Nantong University, Lianyungang, Jiangsu, China (G.L., B.F., Z.G., H.Z., J.G., Z.T.); Department of Neurology, The Second People's Hospital of Lianyungang Affiliated to Kangda College of Nanjing Medical, Lianyungang, Jiangsu, China (G.L., B.F., Z.G., H.Z., J.G., Z.T.); Department of Neurology, Lianyungang Clinical College, Bengbu Medical University, Lianyungang, Jiangsu, China (G.L., B.F., Z.G., H.Z., J.G., Z.T.)."
+      },
+      {
+        "name": "Bing Fu",
+        "affiliation": "Department of Neurology, Affiliated Lianyungang Clinical College of Nantong University, Lianyungang, Jiangsu, China (G.L., B.F., Z.G., H.Z., J.G., Z.T.); Department of Neurology, The Second People's Hospital of Lianyungang Affiliated to Kangda College of Nanjing Medical, Lianyungang, Jiangsu, China (G.L., B.F., Z.G., H.Z., J.G., Z.T.); Department of Neurology, Lianyungang Clinical College, Bengbu Medical University, Lianyungang, Jiangsu, China (G.L., B.F., Z.G., H.Z., J.G., Z.T.)."
+      },
+      {
+        "name": "Guodong Xiao",
+        "affiliation": "Neurology, The Second Affiliated Hospital of Suzhou University, Jiangsu, China (G.X.)."
+      },
+      {
+        "name": "Jiaxin Chen",
+        "affiliation": "Kangda College of Nanjing Medical University, Lianyungang, Jiangsu, China (J.C., Y.J., S.M.)."
+      }
+    ],
+    "journal": "Academic radiology",
+    "publishedDate": "2026-12-03",
+    "fetchedDate": "2026-12-04",
+    "category": "Neurologia",
+    "tags": [
+      "stroke"
+    ],
+    "isHighlight": false,
+    "readTime": 10,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pBu6zVt-2kFHot-a64a47cb2ada316d\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 36851944-0c10-4d77-a289-78783c63faf9)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-42988678",
     "pmid": "42988678",
     "doi": "10.1016/j.clcc.2026.09.003",
@@ -12274,48 +12314,5 @@
     "readTime": 6,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p2fXQed-2kFHot-a4084524de9fc8de\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: a065779f-5f38-4384-a19f-fec3aa16f768)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42785333",
-    "pmid": "42785333",
-    "doi": "10.1016/S1474-4422(26)00284-X",
-    "title": "Dynamic changes in plasma biomarkers of Alzheimer's disease in patients treated with lecanemab: a longitudinal cohort study.",
-    "titlePt": "Dynamic changes in plasma biomarkers of Alzheimer's disease in patients treated with lecanemab: a longitudinal cohort study.",
-    "abstract": "Anti-amyloid antibodies slow cognitive and functional decline in individuals with early symptomatic Alzheimer's disease, but few studies have examined changes associated with these treatments in plasma biomarkers linked to neurodegeneration. We analysed changes in a panel of 130 plasma proteins and their associations with conversion to amyloid PET negative status and cognitive changes in patients receiving lecanemab infusions as part of their clinical care. This longitudinal cohort study included patients with early symptomatic Alzheimer's disease and positive amyloid biomarkers who were identified as candidates for biweekly lecanemab infusions based on the US Food and Drug Administration label and consented to blood collection at the Washington University Memory Diagnostic Center (St Louis, MO, USA) between July 17, 2023, and Oct 10, 2025. Lecanemab was administered as a 10 mg/kg intravenous infusion every 2 weeks. Patients underwent clinical assessments and blood draws approximately ",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42785333",
-    "authors": [
-      {
-        "name": "Rui Mu",
-        "affiliation": "Department of Psychiatry, Washington University School of Medicine, St Louis, MO, USA; NeuroGenomics and Informatics Center, Washington University School of Medicine, St Louis, MO, USA; Division of Biology and Biomedical Sciences, Washington University School of Medicine, St Louis, MO, USA."
-      },
-      {
-        "name": "Anna Hofmann",
-        "affiliation": "Department of Neurology, Washington University School of Medicine, St Louis, MO, USA; Knight Alzheimer Disease Research Center, Washington University School of Medicine, St Louis, MO, USA."
-      },
-      {
-        "name": "Katherine Gong",
-        "affiliation": "Department of Psychiatry, Washington University School of Medicine, St Louis, MO, USA; NeuroGenomics and Informatics Center, Washington University School of Medicine, St Louis, MO, USA."
-      },
-      {
-        "name": "Menghan Liu",
-        "affiliation": "Department of Psychiatry, Washington University School of Medicine, St Louis, MO, USA; NeuroGenomics and Informatics Center, Washington University School of Medicine, St Louis, MO, USA."
-      }
-    ],
-    "journal": "The Lancet. Neurology",
-    "publishedDate": "2026-09-24",
-    "fetchedDate": "2026-09-25",
-    "category": "Neurologia",
-    "tags": [
-      "alzheimer",
-      "cognitive",
-      "gene",
-      "drug"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p2fXTak-2kFHot-a408456279dceb28\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4e2a99f8-000e-4da4-b3a9-664cd0c3ea0c)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
