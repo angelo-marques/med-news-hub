@@ -1,5 +1,88 @@
 [
   {
+    "id": "pubmed-43143625",
+    "pmid": "43143625",
+    "doi": "10.1002/pd.70320",
+    "title": "Management and Perinatal Outcomes in Hemolytic Disease of the Fetus and Newborn: A Single-Center Cohort Study.",
+    "titlePt": "Management and Perinatal Outcomes in Hemolytic Disease of the Fetus and Newborn: A Single-Center Cohort Study.",
+    "abstract": "To evaluate the perinatal management of hemolytic disease of the fetus and newborn (HDFN) at University Hospital (UZ) Leuven (2006-2025) and to assess outcomes in relation to clinical characteristics and current evidence. All diagnosed HDFN cases requiring at least one fetal or neonatal intervention were reviewed, quality-controlled, and entered into a pre-existing database, supplemented with newly identified cases. Descriptive and comparative analyses were performed. Among 223 pregnancies, 129 (58%) received at least 1 intrauterine transfusion (IUT), with a median of 3 procedures per treated patient. Median gestational age (GA) at birth was 36&#xa0;+&#xa0;2&#xa0;weeks in the IUT group and 37&#xa0;+&#xa0;3&#xa0;weeks in non-IUT pregnancies. IUT-related complications were very low (0.5%). Phototherapy was the most frequent neonatal treatment (60.1%), and 24.3% required combined perinatal therapy (phototherapy, IUT, neonatal (exchange) transfusion). Mean hospitalization duration after bi",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43143625",
+    "authors": [
+      {
+        "name": "Nina Embo",
+        "affiliation": "Faculty of Medicine, KU Leuven, Leuven, Belgium."
+      },
+      {
+        "name": "Emma Van den Eede",
+        "affiliation": "Department of Obstetrics and Gynecology, UZ Leuven, Leuven, Belgium."
+      },
+      {
+        "name": "Hannes Van der Merwe",
+        "affiliation": "Department of Development and Regeneration, KU Leuven, Leuven, Belgium."
+      },
+      {
+        "name": "Francesca Maria Russo",
+        "affiliation": "Department of Obstetrics and Gynecology, UZ Antwerpen, Edegem, Belgium."
+      }
+    ],
+    "journal": "Prenatal diagnosis",
+    "publishedDate": "2026-12-06",
+    "fetchedDate": "2026-12-06",
+    "category": "Pediatria",
+    "tags": [
+      "neonatal"
+    ],
+    "isHighlight": false,
+    "readTime": 5,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pCBkqf3-2kFHot-a65c40968d77ffd3\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: bf2afa43-eecf-4651-9ed0-5c4414a04071)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43141578",
+    "pmid": "43141578",
+    "doi": "10.32604/or.2026.090647",
+    "title": "Dacomitinib Responsiveness in Rare EGFR L833V/H835L Compound Mutation in Metastatic Lung Adenocarcinoma: A Case Report and Computational Insights.",
+    "titlePt": "Dacomitinib Responsiveness in Rare EGFR L833V/H835L Compound Mutation in Metastatic Lung Adenocarcinoma: A Case Report and Computational Insights.",
+    "abstract": "Background: Evidence guiding the treatment of non-small-cell lung cancer (NSCLC) harbouring rare co-occurring epidermal growth factor receptor (EGFR) variants remains limited, particularly for the exon 21 L833V/H835L combination. Clinical data on dacomitinib in this molecular context are especially sparse, and the biological basis of treatment sensitivity and subsequent resistance remains incompletely defined. Case Description: We report a 53-year-old man with metastatic lung adenocarcinoma harbouring co-occurring EGFR exon 21 L833V and H835L variants. After one cycle of pemetrexed-carboplatin, dacomitinib was initiated at 45 mg once daily on 15 February 2023. The primary lesion decreased from 2.7 cm to 1.8 cm, with near-complete resolution of the pleural effusion. The interval from dacomitinib initiation to first unequivocal progression on 08 January 2025 was 22.8 months. Dacomitinib was subsequently continued beyond progression in combination with local radiotherapy and chemotherapy ",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43141578",
+    "authors": [
+      {
+        "name": "Leichong Chen",
+        "affiliation": "Cancer Center, Hubei Key Laboratory of Precision Radiation Oncology, Institute of Radiation Oncology, Hubei International Scientific and Technological Cooperation Base of Precision Radiation Oncology, Union Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+      },
+      {
+        "name": "Xudong Liu",
+        "affiliation": "Key Laboratory of Biological Targeted Therapy (Huazhong University of Science and Technology), Ministry of Education, Wuhan, China."
+      },
+      {
+        "name": "Sijia Zhang",
+        "affiliation": "School of Physics, Huazhong University of Science and Technology, Wuhan, China."
+      },
+      {
+        "name": "Qiang Luo",
+        "affiliation": "Cancer Center, Hubei Key Laboratory of Precision Radiation Oncology, Institute of Radiation Oncology, Hubei International Scientific and Technological Cooperation Base of Precision Radiation Oncology, Union Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China."
+      }
+    ],
+    "journal": "Oncology research",
+    "publishedDate": "2026-12-05",
+    "fetchedDate": "2026-12-06",
+    "category": "Oncologia",
+    "tags": [
+      "cancer",
+      "carcinoma",
+      "chemotherapy",
+      "mutation"
+    ],
+    "isHighlight": false,
+    "readTime": 8,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pCBk1je-2kFHot-a65c3ca71ece534f\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4263639f-e212-4341-9121-a25a7e910fb1)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43142389",
     "pmid": "43142389",
     "doi": "10.1007/s00590-026-05022-3",
@@ -12231,87 +12314,5 @@
     "readTime": 11,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p38zvG1-2kFHot-a425ebcb1a7abae6\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 497c40d0-7a80-476b-989b-d3ce3c58f814)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42802877",
-    "pmid": "42802877",
-    "doi": "10.1016/j.eclinm.2026.104116",
-    "title": "Safety, tolerability, and immunogenicity of SPVX02, a room temperature-stabilised tetanus-diphtheria vaccine, compared to two established tetanus-diphtheria booster vaccines: a multicentre, single-blind, randomised, first-in-human phase 1 trial in the UK.",
-    "titlePt": "Safety, tolerability, and immunogenicity of SPVX02, a room temperature-stabilised tetanus-diphtheria vaccine, compared to two established tetanus-diphtheria booster vaccines: a multicentre, single-blind, randomised, first-in-human phase 1 trial in the UK.",
-    "abstract": "Cold chain requirements limit vaccine accessibility and deployment. SPVX02, is a lyophilised, fridge-free version of Tetadif tetanus-diphtheria vaccine, stable for at least 24 months at temperatures up to 30 &#xb0;C. This multicentre, first-in-human phase 1, single-blind, randomised clinical trial was conducted at three sites in the UK to evaluate the safety and tolerability of SPVX02 compared to existing approved tetanus-diphtheria (Td) vaccines. Healthy adults (aged 18-55 years; body-mass index (BMI) &#x2264;32 kg/m2) who had received Td vaccination &#x2265;10 years previously were randomly assigned (1:1:1) to receive a single 0.5 mL intramuscular deltoid injection of SPVX02, Tetadif, or diTeBooster, and were followed for 28 days after vaccination. Participants and all investigatory staff were blinded to treatment allocation. Primary outcomes were incidence of unsolicited adverse events (AEs) during the trial period and incidence of predefined, solicited AEs reported in participant d",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42802877",
-    "authors": [
-      {
-        "name": "Thomas A N Reed",
-        "affiliation": "NIHR Southampton Clinical Research Facility and Biomedical Research Centre, University Hospital Southampton NHS Foundation Trust, Southampton, UK."
-      },
-      {
-        "name": "Patrick Clarke",
-        "affiliation": "NIHR Southampton Clinical Research Facility and Biomedical Research Centre, University Hospital Southampton NHS Foundation Trust, Southampton, UK."
-      },
-      {
-        "name": "Juana de la Torre Arrieta",
-        "affiliation": "Stablepharma Ltd, 90 Victoria Street, Bristol, UK."
-      },
-      {
-        "name": "Moona Razzaque",
-        "affiliation": "NIHR Southampton Clinical Research Facility and Biomedical Research Centre, University Hospital Southampton NHS Foundation Trust, Southampton, UK."
-      }
-    ],
-    "journal": "EClinicalMedicine",
-    "publishedDate": "2026-09-28",
-    "fetchedDate": "2026-09-28",
-    "category": "Farmacologia",
-    "tags": [
-      "clinical trial",
-      "vaccine"
-    ],
-    "isHighlight": false,
-    "readTime": 11,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p36CEw4-2kFHot-a422e4e12cb5fc89\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 139213f2-5043-4cef-98d7-f1942a14879c)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42802014",
-    "pmid": "42802014",
-    "doi": "10.1111/ijpo.70158",
-    "title": "Effects of Teleintervention Maintenance Programs for Children (Age 6-12) and Adolescents (Age 13-18) With Overweight or Obesity-Promoting a Healthy Lifestyle: A Systematic Review.",
-    "titlePt": "Effects of Teleintervention Maintenance Programs for Children (Age 6-12) and Adolescents (Age 13-18) With Overweight or Obesity-Promoting a Healthy Lifestyle: A Systematic Review.",
-    "abstract": "Weight management and maintenance of healthy habits are crucial in combating paediatric obesity. This systematic review examines outcomes beyond BMI in teleintervention maintenance programmes, with a focus on sustaining a healthy lifestyle. A PubMed, LIVIVO and Web of Science search was conducted for publications between 2012 and 4 November 2025 to identify primary studies evaluating teleintervention maintenance programmes of at least 12&#x2009;weeks' duration, delivered to children and adolescents with overweight or obesity following structured obesity treatment. We extracted healthy lifestyle parameters (e.g., quality of life), behaviour change (e.g., diet) and clinician-reported outcomes (e.g., BMI). Quality assessment was tailored to study type. As data did not permit meta-analysis, we performed a narrative synthesis. Screening 2543 articles yielded 6 RCTs and 2 pre-post studies. Findings highlight improvements in psychosocial outcomes (e.g., social well-being), lifestyle modificat",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42802014",
-    "authors": [
-      {
-        "name": "Anna Wittmann",
-        "affiliation": "Institute for Medical Management and Health Sciences, University of Bayreuth, Bayreuth, Germany."
-      },
-      {
-        "name": "Pia Sp&#xe4;th",
-        "affiliation": "Institute for Medical Management and Health Sciences, University of Bayreuth, Bayreuth, Germany."
-      },
-      {
-        "name": "Feline Zocher",
-        "affiliation": "Deutsche Rentenversicherung Nordbayern, Bayreuth, Germany."
-      },
-      {
-        "name": "Eckard Nagel",
-        "affiliation": "Institute for Medical Management and Health Sciences, University of Bayreuth, Bayreuth, Germany."
-      }
-    ],
-    "journal": "Pediatric obesity",
-    "publishedDate": "2026-09-27",
-    "fetchedDate": "2026-09-28",
-    "category": "Pediatria",
-    "tags": [
-      "children",
-      "obesity"
-    ],
-    "isHighlight": false,
-    "readTime": 9,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p36CjZi-2kFHot-a422e73b3e454ca2\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 56aff0d2-c7f8-4a13-84ba-bd9e9cc5839e)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
