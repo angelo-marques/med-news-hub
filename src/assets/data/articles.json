@@ -1,5 +1,80 @@
 [
   {
+    "id": "pubmed-43145603",
+    "pmid": "43145603",
+    "doi": "10.1111/dom.71645",
+    "title": "Weight and Body-Composition Outcomes in a Nurse-Led Weight-Management Service: A Real-World Retrospective Evaluation.",
+    "titlePt": "Weight and Body-Composition Outcomes in a Nurse-Led Weight-Management Service: A Real-World Retrospective Evaluation.",
+    "abstract": "Incretin-based therapies can produce substantial weight loss, and semaglutide is now recommended for cardiovascular risk reduction in the United Kingdom. However, 25%-45% of the weight lost in trials can be lean tissue, and the largest UK real-world tirzepatide cohorts have not measured body composition. We evaluated both in a nurse-led service. Retrospective service evaluation of 136 consecutive adults at a nurse-led clinic in Jersey, Channel Islands (February 2025-July 2026; mean BMI 32.9&#x2009;kg/m2; 96% tirzepatide, 4% semaglutide). Weight and multi-frequency bioelectrical impedance (InBody 580) were measured at each visit. Outcomes were percentage total body-weight loss (%TBWL) at 6&#x2009;months and the fat-versus-fat-free composition of weight lost between paired assessments. Of 119 patients able to reach the 6-month window before data-lock, 74 attended: mean %TBWL was -12.9% (95% CI: -14.3 to -11.6) and 93% lost &#x2265;&#x2009;5%. Among 123 patients with paired composition da",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145603",
+    "authors": [
+      {
+        "name": "Imogen G Mitchell",
+        "affiliation": "Department of Physics, University of Bath, Bath, UK."
+      },
+      {
+        "name": "Angela Hall",
+        "affiliation": "Department of Cardiology, Jersey General Hospital, St Helier, Jersey."
+      },
+      {
+        "name": "John A Henry",
+        "affiliation": "Department of Cardiology, Jersey General Hospital, St Helier, Jersey."
+      },
+      {
+        "name": "Oliver J Rider",
+        "affiliation": "Department of Cardiology, Jersey General Hospital, St Helier, Jersey."
+      }
+    ],
+    "journal": "Diabetes, obesity &amp; metabolism",
+    "publishedDate": "2026-12-07",
+    "fetchedDate": "2026-12-07",
+    "category": "Cardiologia",
+    "tags": [
+      "cardiovascular"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pCLPcyF-2kFHot-a665920c3b254a33\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 18af1015-0db5-475f-b498-1bc9ae937a85)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43062464",
+    "pmid": "43062464",
+    "doi": "10.1080/17435889.2026.2762904",
+    "title": "Advancing intracerebral hemorrhage therapy: current landscape and future perspectives in repurposed drugs and nanocarrier-based formulations.",
+    "titlePt": "Advancing intracerebral hemorrhage therapy: current landscape and future perspectives in repurposed drugs and nanocarrier-based formulations.",
+    "abstract": "Intracerebral hemorrhage (ICH) is the deadliest subtype of stroke, with an average mortality rate of 43-51%. Due to the limitations of currently available treatment, repurposed drugs can pave the path for new therapies to prevent, manage, and treat ICH cases. We have searched repurposed drugs under clinical trials for ICH and have identified 45 drugs; among them 40% still remain in pre-clinical studies. Constrained physicochemical and pharmacokinetic properties, lack of site targeting, and a suboptimal safety and efficacy profile are some of the limitations of these repurposed agents. To mitigate such limitations, novel formulation-based or nanocarrier&#x2011;based approaches have been warranted. We have searched some of the reputed indexing and journal databases to find recent (2021-2025) developments in nanocarrier&#x2011;based systems. Our analysis shows significant potential to alleviate primary and secondary injury after ICH by using nanocarrier&#x2011;based options. However, a ga",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43062464",
+    "authors": [
+      {
+        "name": "Soumyadip Mukherjee",
+        "affiliation": "Department of Pharmaceutics, National Institute of Pharmaceutical Education and Research, Guwahati, India."
+      },
+      {
+        "name": "Arvind Gulbake",
+        "affiliation": "Department of Pharmaceutics, National Institute of Pharmaceutical Education and Research, Guwahati, India."
+      }
+    ],
+    "journal": "Nanomedicine (London, England)",
+    "publishedDate": "2026-12-07",
+    "fetchedDate": "2026-12-07",
+    "category": "Farmacologia",
+    "tags": [
+      "stroke",
+      "rna",
+      "drug",
+      "clinical trial"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pCLQHxb-2kFHot-a665953fdb6f08c7\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 5d999cf5-bfb3-4182-93ca-88a57dcbb0c8)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43138617",
     "pmid": "43138617",
     "doi": "10.1097/EJA.0000000000002452",
@@ -12241,83 +12316,5 @@
     "readTime": 9,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p3cRPaD-2kFHot-a44383f6f87452af\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 142b052f-d8be-4e11-b741-7cd4ce61bcab)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42681987",
-    "pmid": "42681987",
-    "doi": "10.1097/MCO.0000000000001253",
-    "title": "Micronutrients in adult critically ill patients: lessons learned and the path toward precision.",
-    "titlePt": "Micronutrients in adult critically ill patients: lessons learned and the path toward precision.",
-    "abstract": "Despite strong biological plausibility, empiric high-dose micronutrient supplementation has failed to improve outcomes in critically ill patients. This review synthesizes evidence from the past 18&#x200a;months and outlines the necessary transition toward biomarker-guided precision nutrition. Recent evidence has further challenged routine high-dose micronutrient therapy. High-dose intravenous vitamin C failed to improve outcomes and was associated with potential harm in patients with sepsis, COVID-19, severe burns, and post-cardiac arrest syndrome. In contrast, a 2025 meta-analysis reported reduced short-term mortality and shorter ICU stay with vitamin D supplementation in patients on mechanical ventilation. Thiamine may shorten the duration of shock without affecting mortality. Observational studies suggest that carnitine deficiency is common during critical illness, and both deficiency and excess may be associated with adverse outcomes in critically ill patients. Selenium supplementa",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42681987",
-    "authors": [
-      {
-        "name": "Christian Stoppe",
-        "affiliation": "Department of Anesthesiology, Intensive Care, Emergency and Pain Medicine, University Hospital Wuerzburg, Wuerzburg."
-      },
-      {
-        "name": "Kursat Gundogan",
-        "affiliation": "Department of Cardiac Anesthesiology and Intensive Care Medicine, Deutsches Herzzentrum der Charit&#xe9;, Berlin, Germany."
-      },
-      {
-        "name": "Stefano Marelli",
-        "affiliation": "Division of Medical Intensive Care, Department of Internal Medicine, Erciyes University Faculty of Medicine."
-      }
-    ],
-    "journal": "Current opinion in clinical nutrition and metabolic care",
-    "publishedDate": "2026-10-01",
-    "fetchedDate": "2026-11-18",
-    "category": "Infectologia",
-    "tags": [
-      "cardiac",
-      "sepsis",
-      "covid"
-    ],
-    "isHighlight": false,
-    "readTime": 10,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p9pGjbS-2kFHot-a5c7e020bdd6a5d9\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: a7a137ae-341d-49cb-92e1-a52c75ade424)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42821840",
-    "pmid": "42821840",
-    "doi": "10.1212/CPJ.0000000000200669",
-    "title": "Digital Health Technologies for Risk Factor Management and Secondary Prevention After Stroke: A Systematic Review and Meta-Analysis.",
-    "titlePt": "Digital Health Technologies for Risk Factor Management and Secondary Prevention After Stroke: A Systematic Review and Meta-Analysis.",
-    "abstract": "Digital health interventions are increasingly used in medicine to manage chronic conditions. However, the effectiveness, feasibility, and consistency of these interventions in poststroke risk factor management and secondary prevention remain uncertain. We conducted a systematic review and meta-analysis to evaluate the effect of digital health-supported interventions on vascular risk factor control among stroke survivors. We systematically searched MEDLINE, Embase, and Cochrane CENTRAL from inception through September 2025 for randomized, single-arm, and observational studies evaluating digital health interventions, defined as mobile health applications, wearable devices, or combined platforms, among adults with ischemic stroke, hemorrhagic stroke, or transient ischemic attack. Outcomes of interest included systolic and diastolic blood pressure, lipid levels, weight, physical activity, medication adherence, quality of life, and clinical events. Random-effects meta-analyses were performe",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42821840",
-    "authors": [
-      {
-        "name": "Shervin Badihian",
-        "affiliation": "Department of Neurology, Neurological Institute, Cleveland Clinic, Cleveland, OH."
-      },
-      {
-        "name": "Margarita Fedorova",
-        "affiliation": "Department of Neurology, Neurological Institute, Cleveland Clinic, Cleveland, OH."
-      },
-      {
-        "name": "Bradley Ashley Ong",
-        "affiliation": "Department of Neurology, Neurological Institute, Cleveland Clinic, Cleveland, OH."
-      },
-      {
-        "name": "Nicolas R Thompson",
-        "affiliation": "Education Institute, Floyd D. Loop Alumni Library, Cleveland Clinic, Cleveland, OH."
-      }
-    ],
-    "journal": "Neurology. Clinical practice",
-    "publishedDate": "2026-10-01",
-    "fetchedDate": "2026-10-02",
-    "category": "Neurologia",
-    "tags": [
-      "stroke"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p3bDq1W-2kFHot-a442389c4f2b75b0\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: af71e1c4-9661-4cfb-a964-4df270518d4b)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
