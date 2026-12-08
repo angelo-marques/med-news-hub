@@ -5026,6 +5026,46 @@
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p9QqW5d-2kFHot-a5ae95744f718736\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 9362424c-6da2-4136-9d8c-2460efc3f45a)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   },
   {
+    "id": "pubmed-42826575",
+    "pmid": "42826575",
+    "doi": "10.1016/j.compbiolchem.2026.109448",
+    "title": "AI-driven transcriptomics for neurodegenerative disease research: A systematic review.",
+    "titlePt": "AI-driven transcriptomics for neurodegenerative disease research: A systematic review.",
+    "abstract": "Neurodegenerative diseases (NDDs), including Alzheimer's disease (AD), Parkinson's disease (PD), and Amyotrophic Lateral Sclerosis (ALS), present a growing global health challenge, with traditional diagnostic and therapeutic approaches facing significant limitations in early detection and mechanistic resolution. Innovations in transcriptomic technologies-spanning bulk RNA sequencing, single-cell RNA-seq (scRNA-seq), and spatially resolved transcriptomics-provide unprecedented insights into cellular heterogeneity and microenvironmental dysregulation. This systematic review synthesizes recent applications of artificial intelligence (AI), machine learning (ML), and deep learning (DL) across transcriptomic tiers to benchmark computational models for biomarker identification, disease diagnosis, patient subtyping, and drug repurposing. Following PRISMA 2020 guidelines for qualitative systematic reviews, literature published between 2016 and 2025 was systematically searched across PubMed/MEDL",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42826575",
+    "authors": [
+      {
+        "name": "Anushree Tripathi",
+        "affiliation": "Department of Computer Science and Engineering, National Institute of Technology Patna, Bihar, India. Electronic address: anushree.cs@nitp.ac.in."
+      },
+      {
+        "name": "Anoop Kumar Yadav",
+        "affiliation": "Department of Computer Science and Engineering, National Institute of Technology Patna, Bihar, India."
+      },
+      {
+        "name": "Nilesh Kumar",
+        "affiliation": "IRCP, Biological Data Sciences, University of Alabama at Birmingham, Birmingham, AL, USA."
+      }
+    ],
+    "journal": "Computational biology and chemistry",
+    "publishedDate": "2026-11-14",
+    "fetchedDate": "2026-12-08",
+    "category": "Genômica",
+    "tags": [
+      "alzheimer",
+      "parkinson",
+      "gene",
+      "rna",
+      "sequencing"
+    ],
+    "isHighlight": false,
+    "readTime": 5,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pCPU4uV-2kFHot-a668e4131b423bb9\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 10bcb7f8-c118-4a9f-97dd-d99f98019e52)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-42616314",
     "pmid": "42616314",
     "doi": "10.1007/s10840-026-02417-4",
@@ -12278,45 +12318,5 @@
     "readTime": 9,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p41sEr7-2kFHot-a45cd1934daaa1dd\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 7203e419-8541-4c12-9d62-52d9d480e35f)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42829105",
-    "pmid": "42829105",
-    "doi": "10.1016/j.jvir.2026.109109",
-    "title": "Wireless Tenzing Crossing of Large Vessel-Occlusions - Feasibility of a Technique After Failed Stroke Thrombectomy with Traditional Approaches.",
-    "titlePt": "Wireless Tenzing Crossing of Large Vessel-Occlusions - Feasibility of a Technique After Failed Stroke Thrombectomy with Traditional Approaches.",
-    "abstract": "To test feasibility of Tenzingplasty as bailout technique for resistant large vessel occlusion (LVO). LVO is primarily treated with endovascular thrombectomy (EVT). Up to 10% of cases fail to achieve reperfusion, often due to resistant clot characteristics, intracranial atherosclerotic disease (ICAD), or technical challenges. This study presents a case-series evaluating a bailout crossing technique-wireless \"Tenzingplasty\" using the Tenzing delivery catheter-for failed conventional EVT approaches with aspiration catheters and microwire crossing. A retrospective review was performed between October 2025 and February 2026 at a single comprehensive stroke center, including adult patients who underwent EVT within 24 hours of stroke onset who had failed multiple aspiration and microwire crossing attempts. Wireless crossing with Tenzing catheter and subsequent Tenzingplasty was employed as a \"last hope\" technique to traverse and disrupt resistant occlusions in select cases (all cases include",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42829105",
-    "authors": [
-      {
-        "name": "Faraz Behzadi",
-        "affiliation": "Department of Neurology, University of Arizona College of Medicine Phoenix. Electronic address: Behzadi.Faraz1@gmail.com."
-      },
-      {
-        "name": "Kenneth Zurcher",
-        "affiliation": "Department of Interventional Radiology, University of Arizona College of Medicine Phoenix."
-      },
-      {
-        "name": "Isabel L Bauer",
-        "affiliation": "Department of Neurological Surgery, University of Arizona College of Medicine Phoenix."
-      },
-      {
-        "name": "Cameron M McDougall",
-        "affiliation": "Division of Neurointerventional Radiology, University of Arizona College of Medicine Phoenix."
-      }
-    ],
-    "journal": "Journal of vascular and interventional radiology : JVIR",
-    "publishedDate": "2026-10-03",
-    "fetchedDate": "2026-10-04",
-    "category": "Neurologia",
-    "tags": [
-      "stroke"
-    ],
-    "isHighlight": false,
-    "readTime": 9,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p3sRpjx-2kFHot-a453b641988274f9\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 41ee9f96-e112-41d9-9267-0f245ed71976)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
