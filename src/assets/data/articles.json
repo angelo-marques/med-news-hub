@@ -1,5 +1,45 @@
 [
   {
+    "id": "pubmed-42811067",
+    "pmid": "42811067",
+    "doi": "10.1038/s41409-026-03057-y",
+    "title": "Consolidative allogeneic HCT vs. a watch-and-wait approach for B-cell acute lymphoblastic leukemia patients with early loss of B-cell aplasia after CAR T-cell therapy.",
+    "titlePt": "Consolidative allogeneic HCT vs. a watch-and-wait approach for B-cell acute lymphoblastic leukemia patients with early loss of B-cell aplasia after CAR T-cell therapy.",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42811067",
+    "authors": [
+      {
+        "name": "Sergi Camarillas",
+        "affiliation": "Department of Hematology, Vall d'Hebron University Hospital, Barcelona, Spain."
+      },
+      {
+        "name": "Anna Alonso-Saladrigues",
+        "affiliation": "Spanish Transplant and Cell Therapy Group (GETH-TC), Madrid, Spain."
+      },
+      {
+        "name": "V&#xed;ctor Navarro",
+        "affiliation": "Spanish Transplant and Cell Therapy Group (GETH-TC), Madrid, Spain."
+      },
+      {
+        "name": "J&#xfa;lia Marsal",
+        "affiliation": "Hospital Sant Joan de D&#xe9;u Department of Pediatric Hematology and Oncology, Barcelona, Spain."
+      }
+    ],
+    "journal": "Bone marrow transplantation",
+    "publishedDate": "2026-12-07",
+    "fetchedDate": "2026-12-08",
+    "category": "Oncologia",
+    "tags": [
+      "leukemia",
+      "gene"
+    ],
+    "isHighlight": false,
+    "readTime": 9,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"pCTNb5N-2kFHot-a66d1b191d941a0b\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 6547fbd8-7c4d-4e15-9e11-5b403dd5e0ba)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43147450",
     "pmid": "43147450",
     "doi": "10.1007/s11060-026-05874-z",
@@ -12280,39 +12320,5 @@
     "readTime": 9,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p4DDQqN-2kFHot-a46910c38934f85a\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: d23add5d-956d-4450-b14f-62716ed5c7d4)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42834430",
-    "pmid": "42834430",
-    "doi": "10.1186/s40842-026-00336-x",
-    "title": "Cardiometabolic diseases in transgender populations.",
-    "titlePt": "Cardiometabolic diseases in transgender populations.",
-    "abstract": "The number of people seeking gender-affirming medical care and gender-affirming hormone therapy (GAHT) is increasing. As sex steroids shape cardiometabolic physiology, GAHT is expected to meaningfully alter cardiometabolic risk. The aim of this review was to systematically determine and narratively synthesize evidence on the cardiometabolic effects of GAHT and identify clinically relevant knowledge gaps. We searched PubMed for English-language primary human studies published through November 26, 2025. Of 346 screened records, 96 unique original investigations were included. Most studies had less than 3 years of follow-up, the longest being 20 years in one electronic health record-based study. In transgender women, BMI was often reported as stable with higher fat and lower lean mass compared to baseline; insulin resistance tended to increase while fasting glucose and HbA1c were usually longitudinally stable. Lipid changes often showed reductions in total and low-density lipoprotein chol",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42834430",
-    "authors": [
-      {
-        "name": "Mattia Fienga",
-        "affiliation": "Division of Clinical Chemistry, Department of Laboratory Medicine (LABMED), Karolinska Institutet, H5, Alfred Nobels Alle 8, Stockholm, S-141 83, Sweden."
-      },
-      {
-        "name": "Uwe J F Tietge",
-        "affiliation": "Division of Clinical Chemistry, Department of Laboratory Medicine (LABMED), Karolinska Institutet, H5, Alfred Nobels Alle 8, Stockholm, S-141 83, Sweden. uwe.tietge@ki.se."
-      }
-    ],
-    "journal": "Cardiovascular diabetology. Endocrinology reports",
-    "publishedDate": "2026-10-06",
-    "fetchedDate": "2026-10-06",
-    "category": "Endocrinologia",
-    "tags": [
-      "insulin",
-      "hormone",
-      "metabolic"
-    ],
-    "isHighlight": false,
-    "readTime": 8,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p4BHhjo-2kFHot-a466fca40840ad14\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 04b51972-bdb7-4fda-b089-5fda728a85da)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
