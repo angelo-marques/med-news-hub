@@ -1,5 +1,48 @@
 [
   {
+    "id": "pubmed-43124717",
+    "pmid": "43124717",
+    "doi": "10.1021/acs.jmedchem.6c02398",
+    "title": "Discovery of an Orally Bioavailable 2-Pyridyl Amide Lead with Intracellular Potency and In Vivo Efficacy against Mycobacterium tuberculosis with Favorable Safety.",
+    "titlePt": "Discovery of an Orally Bioavailable 2-Pyridyl Amide Lead with Intracellular Potency and In Vivo Efficacy against Mycobacterium tuberculosis with Favorable Safety.",
+    "abstract": "Multidrug-resistant tuberculosis (MDR-TB) poses significant challenges to effective treatment and the discovery of novel anti-tuberculosis agents. Herein, we report a systematic modification of the GSK hit, GSK1750922A, to generate a lead effective against MDR-TB. The detailed SAR study identified 29l as a potent and selective inhibitor of Mycobacterium tuberculosis H37Rv with an MIC of 0.39 &#x3bc;g/mL. This compound retained excellent activity across a panel of MDR-TB clinical isolates with MICs as low as 0.0695-0.55 &#x3bc;g/mL. Compound 29l exhibited potent intracellular efficacy against M. tuberculosis-infected macrophages, and oral administration of 29l reduced the pulmonary and splenic bacterial burden by &#x223c;2-fold to 3-fold in a murine tuberculosis infection model. In a repeated-dose toxicity study, 29l showed no mortality at the tested dosage of 125 mg/kg and 250 mg/kg. Collectively, the potent antimycobacterial activity, favorable preclinical developability, in vivo effi",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43124717",
+    "authors": [
+      {
+        "name": "Shivani P Maykalwar",
+        "affiliation": "Department of Natural Products and Medicinal Chemistry, CSIR-Indian Institute of Chemical Technology, Hyderabad500007, India."
+      },
+      {
+        "name": "Azger Dusthackeer",
+        "affiliation": "Academy of Scientific and Innovative Research (AcSIR) , Ghaziabad201002, India."
+      },
+      {
+        "name": "Abhisheik Eedara",
+        "affiliation": "Department of Bacteriology, National Institute for Research in Tuberculosis, Chennai600031, India."
+      },
+      {
+        "name": "Pinkilata Pradhan",
+        "affiliation": "Academy of Scientific and Innovative Research (AcSIR) , Ghaziabad201002, India."
+      }
+    ],
+    "journal": "Journal of medicinal chemistry",
+    "publishedDate": "2026-12-10",
+    "fetchedDate": "2026-12-10",
+    "category": "Infectologia",
+    "tags": [
+      "infection",
+      "bacterial",
+      "gene",
+      "drug"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 7b0cf0f1-b5ff-41c9-8848-2e1dd8dabb45)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43164035",
     "pmid": "43164035",
     "doi": "10.1055/a-2951-4763",
@@ -12307,47 +12350,5 @@
     "readTime": 10,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p5Rhv77-2kFHot-a4b524424eee6a44\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 7dc83f70-694d-4ae5-9845-3fc7f80ca548)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42880054",
-    "pmid": "42880054",
-    "doi": "10.1016/j.tjpad.2026.100685",
-    "title": "Updated Italian intersocietal recommendations for the appropriate use of anti-amyloid monoclonal antibodies in Alzheimer's disease.",
-    "titlePt": "Updated Italian intersocietal recommendations for the appropriate use of anti-amyloid monoclonal antibodies in Alzheimer's disease.",
-    "abstract": "With the European authorisation of lecanemab and donanemab, Italy is entering the era of disease-modifying therapy for early symptomatic Alzheimer's disease. The Italian Expert Panel on Alzheimer (EPA), which convened 21 scientific societies and patient associations and published a first set of intersocietal recommendations in 2025, was reconvened in Rome on 24 January 2026 (EPA2) to address the operational gaps that had emerged during the implementation of that document. A modified Delphi process was adopted to formalise consensus on the most controversial points raised during the meeting. Thirty-six declarative statements covering five domains, namely the tiered organisation of the Centres for Cognitive Disorders and Dementia (CDCD), clinical staging and treatment monitoring, eligibility considerations in mild cognitive impairment and atypical phenotypes, composition of the multidisciplinary team, and magnetic resonance imaging thresholds, ARIA monitoring and biomarker pathway, were ",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42880054",
-    "authors": [
-      {
-        "name": "Alberto Benussi",
-        "affiliation": "Neurology Unit, Department of Medical, Surgical and Health Sciences, University of Trieste, Trieste, Italy; Neurology Clinic, Department of Medicine, Surgery and Health Sciences, Azienda Sanitaria Universitaria Giuliano Isontina, Trieste, Italy. Electronic address: alberto.benussi@units.it."
-      },
-      {
-        "name": "Federica Agosta",
-        "affiliation": "Neuroimaging Research Unit, Division of Neuroscience, IRCCS San Raffaele Scientific Institute, Milan, Italy; Neurology Unit, IRCCS San Raffaele Scientific Institute, Milan, Italy; Vita-Salute San Raffaele University, Milan, Italy."
-      },
-      {
-        "name": "Luisa Agnello",
-        "affiliation": "Department of Biomedicine, Neurosciences and Advanced Diagnostics, Institute of Clinical Biochemistry, Clinical Molecular Medicine, and Clinical Laboratory Medicine, University of Palermo, Palermo, Italy; Department of Laboratory Medicine, University Hospital \"Paolo Giaccone\", Palermo, Italy."
-      },
-      {
-        "name": "Alba Rosa Alfano",
-        "affiliation": "Unit of Geriatrics, Medical Department, San Giovanni-Addolorata Hospital, Rome, Italy."
-      }
-    ],
-    "journal": "The journal of prevention of Alzheimer's disease",
-    "publishedDate": "2026-10-15",
-    "fetchedDate": "2026-10-16",
-    "category": "Neurologia",
-    "tags": [
-      "alzheimer",
-      "dementia",
-      "cognitive"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p5Ri2Yb-2kFHot-a4b524c98a0ea212\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 27a6538e-9e78-47d9-8f5c-5666eb782d17)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
