@@ -1,5 +1,82 @@
 [
   {
+    "id": "pubmed-43164035",
+    "pmid": "43164035",
+    "doi": "10.1055/a-2951-4763",
+    "title": "International Consensus Conference for Advanced Breast Cancer (ABC8): Discussion of the ABC8 Consensus in the Context of German Recommendations.",
+    "titlePt": "International Consensus Conference for Advanced Breast Cancer (ABC8): Discussion of the ABC8 Consensus in the Context of German Recommendations.",
+    "abstract": "The \"International Consensus Conference for Advanced Breast Cancer\" was initiated with the rationale to standardize treatment of advanced breast cancer (ABC) based on available evidence. The aim is to ensure that all advanced breast cancer patients worldwide receive adequate treatment and get access to new diagnostic, therapeutic and supportive options. The 8th International Consensus Conference for ABC (ABC8) took place in Lisbon from November 4th to 8th, 2025 and focused not only on metastatic disease but also on locally advanced or inflammatory breast cancer. Of special interest was the systemic treatment. As in previous years, patient advocates from around the world were integrated into the ABC conference and had a major input to the consensus. A German breast cancer expert panel comments on the voting results of the ABC8 consensus regarding their relevance for routine clinical practice in Germany. As with previous meetings, the ABC8 votes focused on modified or new statements. The",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43164035",
+    "authors": [
+      {
+        "name": "Michael Untch",
+        "affiliation": "Department of Gynecology and Obstetrics, Multidisciplinary Breast Cancer and Gynecologic Oncology Center, HELIOS Klinikum Berlin BuchBerlinGermany."
+      },
+      {
+        "name": "Nina Ditsch",
+        "affiliation": "Medical School Berlin, University of Health and Medicine [Hochschule f&#xfc;r Gesundheit und Medizin]BerlinGermany."
+      },
+      {
+        "name": "Peter A Fasching",
+        "affiliation": "Gynecology, Obstetrics and Senology, Faculty of Medicine, University of Augsburg, Breast Center, University Hospital Augsburg, CCC Alliance WERAAugsburgGermany."
+      },
+      {
+        "name": "Susanne Briest",
+        "affiliation": "Bavarian Cancer Research Center (BZKF)AugsburgGermany."
+      }
+    ],
+    "journal": "Geburtshilfe und Frauenheilkunde",
+    "publishedDate": "2026-12-10",
+    "fetchedDate": "2026-12-10",
+    "category": "Oncologia",
+    "tags": [
+      "cancer",
+      "rna",
+      "therapeutic"
+    ],
+    "isHighlight": false,
+    "readTime": 8,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4edba843-1761-4d77-b882-f011ceeb955e)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43161392",
+    "pmid": "43161392",
+    "doi": "10.1038/s41390-026-05703-z",
+    "title": "Pediatric weight and obesity trends before, during, and following the COVID-19 pandemic.",
+    "titlePt": "Pediatric weight and obesity trends before, during, and following the COVID-19 pandemic.",
+    "abstract": "The COVID-19 pandemic of 2020-2021 was associated with rapid and acute increases in pediatric weight and obesity rates. The study aim was to examine whether post-pandemic weight and obesity remained elevated several years after the pandemic. Data from 131,563 children aged 2-18 years (mean age 9.0&#x2009;&#xb1;&#x2009;4.9 years, 57% males) visiting a tertiary care pediatric emergency department at Sheba Medical Center in 2017-2025 were analyzed. Weight was transformed to standard deviation scores (SDS) using CDC charts. Due to the absence of height measurements in the emergency department setting, weight-for-age was utilized as a validated surrogate marker. Based on previous research, obesity was operationally defined for this study as weight-for-age percentile &#x2265;90, corresponding to SDS&#x2009;&#x2265;&#x2009;1.28. Mean weight-SDS was stable in 2017-2019 (pre-COVID; 0.00&#x2009;&#xb1;&#x2009;1.17), rose significantly to 0.06&#x2009;&#xb1;&#x2009;1.19 during 2020-2021 (COVID peri",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43161392",
+    "authors": [
+      {
+        "name": "Liron Marcovitch",
+        "affiliation": "The Edmond and Lily Safra Children's Hospital, Sheba Medical Center, Ramat Gan, Israel."
+      },
+      {
+        "name": "Gal Dubnov-Raz",
+        "affiliation": "Gray School of Medicine, Gray Faculty of Medical and Health Sciences, Tel Aviv University, Tel Aviv, Israel."
+      }
+    ],
+    "journal": "Pediatric research",
+    "publishedDate": "2026-12-09",
+    "fetchedDate": "2026-12-10",
+    "category": "Pediatria",
+    "tags": [
+      "covid",
+      "pediatric",
+      "children",
+      "obesity"
+    ],
+    "isHighlight": false,
+    "readTime": 8,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 40bbdc93-8329-411a-a3b1-5039e31a2cec)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43161040",
     "pmid": "43161040",
     "doi": "10.3174/ajnr.A9754",
@@ -12272,86 +12349,5 @@
     "readTime": 6,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p5Ri2Yb-2kFHot-a4b524c98a0ea212\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 27a6538e-9e78-47d9-8f5c-5666eb782d17)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42878638",
-    "pmid": "42878638",
-    "doi": "10.1177/10781552261498404",
-    "title": "Development, implementation, and evaluation of a mentorship program within hematology/oncology pharmacy association (HOPA) - a professional oncology pharmacy organization.",
-    "titlePt": "Development, implementation, and evaluation of a mentorship program within hematology/oncology pharmacy association (HOPA) - a professional oncology pharmacy organization.",
-    "abstract": "BackgroundFormal mentorship programs are important for the pharmacy profession. In 2019, the Hematology/Oncology Pharmacy Association (HOPA) launched their Mentorship Program aimed at pairing early-career pharmacists with senior HOPA members. Following an initial pilot program, the program was further expanded with supportive infrastructure as an annual offering from HOPA to eligible members.ObjectiveTo assess the impact of the HOPA Mentorship Program on involvement in the organization and to evaluate changes in self-reported professional and leadership perceptions following participation in the Mentorship Program.MethodsWe retrospectively analyzed HOPA-level membership data of participants going through the Mentorship Program to assess their involvement in HOPA following program participation in domains including committee membership, committee leadership, conference attendance, and advocacy event participation. Mentees in the program also completed pre- and post-program surveys as pa",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42878638",
-    "authors": [
-      {
-        "name": "Eno Inyang",
-        "affiliation": "Department of Pharmacy, Dana-Farber Cancer Institute, Boston, MA, USA.1855"
-      },
-      {
-        "name": "Morgan P Randolph",
-        "affiliation": "Department of PA Studies, Randolph-Macon College, Ashland, VA, USA.1342"
-      },
-      {
-        "name": "Mark N Sorial",
-        "affiliation": "Department of Pharmacy, Dana-Farber Cancer Institute, Boston, MA, USA.1855"
-      },
-      {
-        "name": "Kristin Adler",
-        "affiliation": "Hematology/Oncology Pharmacy Association, Milwaukee, WI, USA.481910"
-      }
-    ],
-    "journal": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners",
-    "publishedDate": "2026-10-15",
-    "fetchedDate": "2026-10-16",
-    "category": "Oncologia",
-    "tags": [
-      "oncology"
-    ],
-    "isHighlight": false,
-    "readTime": 8,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p5RiEZb-2kFHot-a4b525c56fc3a212\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: ea02c033-4853-4c62-b600-c052faf7adda)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42875927",
-    "pmid": "42875927",
-    "doi": "10.1111/pace.70472",
-    "title": "Pulsed Field Versus Radiofrequency Ablation of Atrial Fibrillation: Esophageal Lesions and Suspected Gastroparesis.",
-    "titlePt": "Pulsed Field Versus Radiofrequency Ablation of Atrial Fibrillation: Esophageal Lesions and Suspected Gastroparesis.",
-    "abstract": "Esophageal mucosal injury and gastroparesis are clinically important complications of radiofrequency ablation (RFA) of atrial fibrillation (AF). Pulsed-field ablation (PFA) is a non-thermal modality that may spare these complications due to its myocardial tissue selectivity. We aimed to compare the incidence of endoscopically detected esophageal lesions (EDELs) and suspected gastroparesis between RFA and PFA as the primary endpoints. Secondary endpoints included perioperative complications, procedural parameters, and 365-day clinical outcomes. Between July 2023 and July 2025, patients undergoing a first-time AF ablation with RFA or PFA were enrolled. RFA was performed using either a QDOT MICRO catheter (Biosense Webster, Inc., Irvine, CA, USA) or a TactiFlex Ablation Catheter, Sensor Enabled (Abbott, Abbott Park, IL, USA), while PFA was performed using the FARAPULSE system or the PulseSelect system. All patients underwent upper gastrointestinal endoscopy on the day after ablation. An E",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42875927",
-    "authors": [
-      {
-        "name": "Atsushi Murakami",
-        "affiliation": "Department of Internal Medicine, Division of Cardiovascular Medicine, Kobe University Graduate School of Medicine, Hyogo, Japan."
-      },
-      {
-        "name": "Koji Fukuzawa",
-        "affiliation": "Department of Internal Medicine, Division of Cardiovascular Medicine, Kobe University Graduate School of Medicine, Hyogo, Japan."
-      },
-      {
-        "name": "Mitsuru Takami",
-        "affiliation": "Section of Arrhythmia, Department of Internal Medicine, Division of Cardiovascular Medicine, Kobe University Graduate School of Medicine, Hyogo, Japan."
-      },
-      {
-        "name": "Kimitake Imamura",
-        "affiliation": "Department of Internal Medicine, Division of Cardiovascular Medicine, Kobe University Graduate School of Medicine, Hyogo, Japan."
-      }
-    ],
-    "journal": "Pacing and clinical electrophysiology : PACE",
-    "publishedDate": "2026-10-15",
-    "fetchedDate": "2026-10-15",
-    "category": "Cardiologia",
-    "tags": [
-      "myocardial",
-      "atrial"
-    ],
-    "isHighlight": false,
-    "readTime": 8,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p5LP6dy-2kFHot-a4af6535dd6212a1\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: c8d8d043-1321-443b-b58a-987121de0e49)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
