@@ -12323,44 +12323,45 @@
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p5gZVW5-2kFHot-a4c52c5b28df6150\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: ebe38ce7-156b-41a3-818e-82731ba70d1b)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   },
   {
-    "id": "pubmed-42887471",
-    "pmid": "42887471",
-    "doi": "10.1016/j.medcli.2026.107656",
-    "title": "Disease progression in transthyretin cardiac amyloidosis treated with disease-modifying therapies: a multicenter real-world experience.",
-    "titlePt": "Disease progression in transthyretin cardiac amyloidosis treated with disease-modifying therapies: a multicenter real-world experience.",
-    "abstract": "Transthyretin cardiac amyloidosis (ATTR-CM) is a progressive disease associated with substantial cardiovascular morbidity and mortality. The multimodal progression criteria proposed in 2025 integrate clinical, biomarker, and functional parameters to improve disease monitoring. However, evidence regarding their applicability in real-world practice remains limited. We conducted a multicenter ambispective observational cohort study including 68 consecutive patients with ATTR-CM receiving disease-modifying therapies across hospitals in Castilla-La Mancha, Spain. Disease progression was assessed by comparing baseline status with the follow-up assessment available within the first 12 months after treatment initiation; no data obtained after month 12 were used to establish progression status. Progression was defined as abnormalities in at least two domains (clinical, biomarker, and functional). To assess the temporal association with subsequent cardiovascular events, a 12-month landmark analy",
+    "id": "pubmed-42886550",
+    "pmid": "42886550",
+    "doi": "10.1080/19932820.2026.2749899",
+    "title": "Pharmacy students' knowledge and attitudes regarding GLP-1 receptor agonist adverse effects in obesity management: a cross-sectional study.",
+    "titlePt": "Pharmacy students' knowledge and attitudes regarding GLP-1 receptor agonist adverse effects in obesity management: a cross-sectional study.",
+    "abstract": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) are important therapeutic options for obesity and type 2 diabetes mellitus. Despite their increasing use, safety concerns remain, and pharmacy students' knowledge of their adverse effects is unclear. This study evaluated pharmacy students' knowledge and attitudes regarding GLP-1 RA adverse effects in obesity management. A cross-sectional questionnaire-based study was conducted among undergraduate Doctor of Pharmacy (Pharm.D.) students (1st-7th year) at Umm Al-Qura University, Saudi Arabia, between November and December 2025. A newly developed questionnaire, reviewed by two experts and pilot-tested among 10 students, assessed 17 knowledge and five attitude items covering indications, mechanisms, adverse effects, and clinical scenarios. Of 1,118 eligible students, 296 completed the survey (response rate: 26.5%). Descriptive statistics and multivariable regression analyses were performed using RStudio (version 2024.9.1.394). Among part",
     "imagePlaceholder": true,
     "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42887471",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42886550",
     "authors": [
       {
-        "name": "Alba L&#xf3;pez-Calles",
-        "affiliation": "Servicio de Cardiolog&#xed;a, Hospital General Universitario de Ciudad Real, Ciudad Real, Espa&#xf1;a."
+        "name": "Alaa A Khojah",
+        "affiliation": "Pharmaceutical Sciences Department, College of Pharmacy, Umm Al-Qura University, Makkah, Saudi Arabia."
       },
       {
-        "name": "Daniel Aguila-Gordo",
-        "affiliation": "Servicio de Cardiolog&#xed;a, Hospital General Universitario de Ciudad Real, Ciudad Real, Espa&#xf1;a."
+        "name": "Malaz J Gazzaz",
+        "affiliation": "Pharmaceutical practices Department, College of Pharmacy, Umm Al-Qura University, Makkah, Saudi Arabia."
       },
       {
-        "name": "Jorge Mart&#xed;nez-Del R&#xed;o",
-        "affiliation": "Servicio de Cardiolog&#xed;a, Hospital General Universitario de Ciudad Real, Ciudad Real, Espa&#xf1;a."
+        "name": "Mohammed M Aldurdunji",
+        "affiliation": "Pharmaceutical practices Department, College of Pharmacy, Umm Al-Qura University, Makkah, Saudi Arabia."
       },
       {
-        "name": "Mar&#xed;a Del Pilar Redondo-Gal&#xe1;n",
-        "affiliation": "Servicio de Medicina Interna, Complejo Hospitalario Universitario de Toledo, Toledo, Espa&#xf1;a."
+        "name": "Ahmad E Safiraldeen",
+        "affiliation": "College of Pharmacy, Umm Al-Qura University, Makkah, Saudi Arabia."
       }
     ],
-    "journal": "Medicina clinica",
+    "journal": "The Libyan journal of medicine",
     "publishedDate": "2026-10-16",
-    "fetchedDate": "2026-10-17",
-    "category": "Cardiologia",
+    "fetchedDate": "2026-12-11",
+    "category": "Endocrinologia",
     "tags": [
-      "cardiac",
-      "cardiovascular"
+      "therapeutic",
+      "diabetes",
+      "obesity"
     ],
     "isHighlight": false,
-    "readTime": 11,
+    "readTime": 6,
     "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: deepseek/deepseek-r1\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p5YJjSw-2kFHot-a4bc43cb9a84e942\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 08a0defa-3a4d-41d9-b69e-8b340570c135)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 3f324b7a-6a38-4f9d-a915-8c751e391196)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
