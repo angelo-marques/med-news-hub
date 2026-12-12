@@ -1,5 +1,201 @@
 [
   {
+    "id": "pubmed-43173040",
+    "pmid": "43173040",
+    "doi": "10.1136/svn-2026-005734",
+    "title": "Clinical outcomes and exploratory subgroup analyses among patients treated with intravenous tenecteplase for acute ischaemic stroke in China: a large prospective multicentre real-world study.",
+    "titlePt": "Clinical outcomes and exploratory subgroup analyses among patients treated with intravenous tenecteplase for acute ischaemic stroke in China: a large prospective multicentre real-world study.",
+    "abstract": "Large prospective multicentre real-world data on clinical outcomes among patients receiving tenecteplase for acute ischaemic stroke (AIS) in China remain limited. We aimed primarily to describe clinical outcomes and explore outcomes across selected subgroups after intravenous tenecteplase in real-world practice. This multicentre, prospective, real-world study enrolled adult patients with AIS treated with intravenous tenecteplase at 174 stroke centres across China between May 2024 and June 2025. 11&#x2009;490 patients were included and followed up for 90 days. The primary functional outcome was defined as a modified Rankin Scale (mRS) score of 0-1 at 90 days. The primary safety outcome was symptomatic intracranial haemorrhage (sICH) within 72 hours. Among 11&#x2009;490 included patients (median age, 68 years (IQR, 59-75 years); 7349 (64.0%) were male), the median baseline National Institutes of Health Stroke Scale score was 5 (IQR, 3-9). At 90 days, 8328 of 11&#x2009;403 patients (73.0%",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43173040",
+    "authors": [
+      {
+        "name": "Fengyuan Che",
+        "affiliation": "Department of Neurology, Linyi People's Hospital, Linyi, Shandong, China wangzr0806@sina.cn che1971@126.com xiongyunyun@bjtth.org."
+      },
+      {
+        "name": "Dawei Shan",
+        "affiliation": "Department of Neurology, Beijing Tiantan Hospital, Capital Medical University, Beijing, China."
+      },
+      {
+        "name": "Guangjian Zhao",
+        "affiliation": "Department of Neurology, Linyi People's Hospital, Linyi, Shandong, China."
+      },
+      {
+        "name": "Shirui Zhang",
+        "affiliation": "Department of Neurology, Linyi People's Hospital, Linyi, Shandong, China."
+      }
+    ],
+    "journal": "Stroke and vascular neurology",
+    "publishedDate": "2026-12-11",
+    "fetchedDate": "2026-12-12",
+    "category": "Neurologia",
+    "tags": [
+      "stroke"
+    ],
+    "isHighlight": false,
+    "readTime": 6,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 45bb3fe6-610e-46b4-b066-bc8c86d40cb9)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43173031",
+    "pmid": "43173031",
+    "doi": "10.1136/jnis-2026-026228",
+    "title": "Pre-interventional reperfusion in medium or distal vessel occlusion: post hoc DISTAL trial analysis.",
+    "titlePt": "Pre-interventional reperfusion in medium or distal vessel occlusion: post hoc DISTAL trial analysis.",
+    "abstract": "In medium or distal vessel occlusion (MDVO), pre-interventional reperfusion may complicate the interpretation of angiographic outcomes. We examined its prevalence, associated factors, and clinical relevance in DISTAL. A post hoc analysis of 244 patients randomized to endovascular treatment plus best medical treatment. Cross-sectional pre-interventional expanded Thrombolysis in Cerebral Infarction (cs-pre-eTICI) score related the first angiogram to the territory at risk on qualifying imaging. Logistic and ordinal regression assessed associated factors, and 90-day modified Rankin Scale (mRS) models were unadjusted and age/NIHSS (National Institutes of Health Stroke Scale) adjusted. Pre-interventional reperfusion as measured by cs-pre-eTICI &#x2265;2a occurred in 37/244 patients (15.2%), and 20/37 (54.1%) underwent no thrombectomy pass. Smaller vessel diameter at the original occlusion site, measured predominantly by digital subtraction angiography (237/244, OR 0.14 per mm, 95%&#x2009;CI ",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43173031",
+    "authors": [
+      {
+        "name": "Johannes Kaesmacher",
+        "affiliation": "University Institute of Diagnostic and Interventional Neuroradiology, Inselspital, Bern University Hospital, University of Bern, Bern, Switzerland johannes.kaesmacher@insel.ch."
+      },
+      {
+        "name": "Nikolaos Ntoulias",
+        "affiliation": "Department of Diagnostic and Interventional Neuroradiology, Clinic of Radiology and Nuclear Medicine, University Hospital Basel, University of Basel, Basel, Switzerland."
+      },
+      {
+        "name": "Vera Aebischer",
+        "affiliation": "Department of Diagnostic and Interventional Neuroradiology, Clinic of Radiology and Nuclear Medicine, University Hospital Basel, University of Basel, Basel, Switzerland."
+      },
+      {
+        "name": "Nikki Rommers",
+        "affiliation": "Department of Clinical Research, University of Basel, University Hospital Basel, Basel, Switzerland."
+      }
+    ],
+    "journal": "Journal of neurointerventional surgery",
+    "publishedDate": "2026-12-11",
+    "fetchedDate": "2026-12-12",
+    "category": "Neurologia",
+    "tags": [
+      "stroke"
+    ],
+    "isHighlight": false,
+    "readTime": 11,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: d6b7d518-f350-461e-b078-84e0745fff0b)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43172671",
+    "pmid": "43172671",
+    "doi": "10.5435/JAAOSGlobal-D-26-00169",
+    "title": "Assessing the Effects of Preoperative Optimization Using GLP-1 Agonists on Perioperative Outcomes After Spinal Surgery: A Systematic Review.",
+    "titlePt": "Assessing the Effects of Preoperative Optimization Using GLP-1 Agonists on Perioperative Outcomes After Spinal Surgery: A Systematic Review.",
+    "abstract": "This is a systematic review. The aim of this study was to review the existing literature examining the effect of glucagon-like peptide-1 receptor agonist (GLP-1RA) medications on postoperative outcomes such as infections, pseudarthrosis, length of stay (LOS), and complication rates after spine surgery. Following the PRISMA guidelines and using PubMed/MEDLINE, ScienceDirect, and Cochrane, studies that were published between December 1, 2016, and September 27, 2025, were assessed. Keywords included \"spine,\" \"spine surgery,\" \"lumbar,\" \"thoracic,\" \"cervical,\" \"GLP-1,\" \"glucagon-like peptide-1,\" and \"semaglutide.\" Of the 379 clinical studies identified, 14 met the inclusion criteria. Evidence regarding the use of GLP-1RAs in spine surgery is conflicting. Seven clinical studies reported a lowered risk of postoperative complications, such as reduced pseudarthrosis rates, LOS, and infection rates, as well as lower readmission and revision surgery rates. Four lumbar spine studies and one cervic",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43172671",
+    "authors": [
+      {
+        "name": "Nathan Markos",
+        "affiliation": "From the Universidad Central del Caribe (UCC) (Markos, Del Rio Montesinos), Bayamon, PR; the Medstar Orthopaedic Institute at Washington Hospital Center (Yoon, Dr. Ehioghae, Japa, Khalif, Dr. Mesfin), Washington, D.C.; the Georgetown University School of Medicine (Dr. Quan, Dr. Mesfin), Washington, D.C; the Department of Orthopaedics, George Washington University, Washington, D.C.; and the Body Wise Health LLC (Dr. Hom), Bethesda, MD."
+      },
+      {
+        "name": "Gonzalo F Del Rio Montesinos"
+      },
+      {
+        "name": "Kevin Yoon"
+      },
+      {
+        "name": "Theodore Quan"
+      }
+    ],
+    "journal": "Journal of the American Academy of Orthopaedic Surgeons. Global research &amp; reviews",
+    "publishedDate": "2026-12-11",
+    "fetchedDate": "2026-12-12",
+    "category": "Infectologia",
+    "tags": [
+      "infection"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: ae5bf3e8-dee7-4cfe-9282-f6bcdf8ca761)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-42880137",
+    "pmid": "42880137",
+    "doi": "10.1016/j.tice.2026.104044",
+    "title": "Mitochondrial-derived peptides in female reproduction: Emerging regulators of oocyte competence and novel therapeutic opportunities for infertility.",
+    "titlePt": "Mitochondrial-derived peptides in female reproduction: Emerging regulators of oocyte competence and novel therapeutic opportunities for infertility.",
+    "abstract": "Female infertility affects approximately 17.5% of adults worldwide. Mitochondria are central to oocyte developmental competence, and a novel class of mitochondrial genome-encoded peptides, mitochondrial-derived peptides(MDPs) comprising MOTS-c, Humanin and small Humanin-like peptide2(SHLP2), regulates cellular metabolism, oxidative stress and apoptosis. This hypothesis-driven perspective aims to:(i) synthesize indirect evidence to construct a mechanistic framework for MDP involvement in oocyte physiology and female infertility;(ii) propose prioritized research questions; and(iii) delineate translational paths toward MDP-based biomarkers and therapeutics in assisted reproductive technology(ART). PubMed, Scopus and Web of Science were searched up to May 2025 using terms related to MDPs, oocytes, follicular fluid, ovarian aging and IVF. Bibliographies were hand-searched. The search yielded 312 records, of which 87 were retained. The three principal MDPs decline with age in humans, mirrori",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42880137",
+    "authors": [
+      {
+        "name": "Zahra Rostami",
+        "affiliation": "Social Determinants of Health Research Center, Health Research Institute, Babol University of Medical Sciences, Babol, Iran."
+      },
+      {
+        "name": "Mina Galeshi",
+        "affiliation": "Clinical Research Development Center, Ayatollah Rohani Hospital, Babol University of Medical Sciences, Babol, Iran."
+      },
+      {
+        "name": "Abbas Mosapour",
+        "affiliation": "Cellular and Molecular Biology Research Center, Health Research Institute, Babol University of Medical Sciences, Babol, Iran. Electronic address: a.mousapour@mubabol.ac.ir."
+      }
+    ],
+    "journal": "Tissue &amp; cell",
+    "publishedDate": "2026-12-11",
+    "fetchedDate": "2026-12-12",
+    "category": "Farmacologia",
+    "tags": [
+      "therapeutic"
+    ],
+    "isHighlight": false,
+    "readTime": 6,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 509e697b-38a4-4838-9b00-f0b0f1d0ebe8)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43172078",
+    "pmid": "43172078",
+    "doi": "10.1016/j.soncn.2026.152434",
+    "title": "Safety and Patient Outcomes of Venous Access Devices in Adult Cancer: Systematic Review.",
+    "titlePt": "Safety and Patient Outcomes of Venous Access Devices in Adult Cancer: Systematic Review.",
+    "abstract": "Safe and effective venous access management is essential in oncology care, as vascular access-related complications may compromise treatment continuity, patient safety, and quality of life. Nurses play a central role in device selection, maintenance, monitoring, and patient education. This systematic review aimed to identify evidence-based recommendations to optimize venous access management in adult cancer patients. A systematic review was conducted according to PRISMA 2020 guidelines and registered in PROSPERO (CRD420251070508). The search was performed in PubMed, Scopus, and CINAHL for studies published between 2020 and 2025 using MeSH terms. Original studies involving adult oncology patients were included, while pediatric populations and review articles were excluded. Methodological quality was assessed using CASPe and certainty of evidence using GRADE. Due to study heterogeneity, a narrative synthesis was performed. Nine studies published between 2020 and 2024 met the inclusion cr",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43172078",
+    "authors": [
+      {
+        "name": "Diego Jos&#xe9; Geniz-Rubio",
+        "affiliation": "Health Sciences Department , Comillas Pontifical University, Madrid, Spain; San Juan de Dios Foundation, Madrid, Spain; Department of Nursing, Hospital San Juan de Dios del Aljarafe, Seville, Spain. Electronic address: djgeniz@comillas.edu."
+      },
+      {
+        "name": "Julio C&#xe9;sar de la Torre-Montero",
+        "affiliation": "Health Sciences Department , Comillas Pontifical University, Madrid, Spain; San Juan de Dios Foundation, Madrid, Spain."
+      },
+      {
+        "name": "Alba D&#xed;az-Carrasco",
+        "affiliation": "Department of Nursing, Andalusian Health Service (SAS), Seville, Spain."
+      },
+      {
+        "name": "Almudena Arroyo-Rodr&#xed;guez",
+        "affiliation": "Health Sciences Department , Comillas Pontifical University, Madrid, Spain; San Juan de Dios Foundation, Madrid, Spain."
+      }
+    ],
+    "journal": "Seminars in oncology nursing",
+    "publishedDate": "2026-12-11",
+    "fetchedDate": "2026-12-12",
+    "category": "Oncologia",
+    "tags": [
+      "cancer",
+      "oncology",
+      "gene",
+      "pediatric"
+    ],
+    "isHighlight": false,
+    "readTime": 6,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 95735d0f-40ad-434d-8e05-06fbc2ebd7c0)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43170416",
     "pmid": "43170416",
     "doi": "10.1080/03007995.2026.2774527",
@@ -12164,210 +12360,5 @@
     "readTime": 4,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-r1:free.\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p67FnG7-2kFHot-a4dfd307ccfca375\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 6341653d-013a-45e0-bb74-4a1ca9d7f8cf)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42898852",
-    "pmid": "42898852",
-    "doi": "10.1016/j.xagr.2026.100693",
-    "title": "Prevalence and spectrum of variants in homologous recombination repair genes in ovarian cancer in Latin America: a systematic review and meta-analysis.",
-    "titlePt": "Prevalence and spectrum of variants in homologous recombination repair genes in ovarian cancer in Latin America: a systematic review and meta-analysis.",
-    "abstract": "Ovarian cancer is a major cause of gynecologic cancer mortality worldwide, with disproportionately poor outcomes in Latin America (LATAM). Variants in homologous recombination repair genes, especially BRCA1/2, are predictive biomarkers for platinum-based chemotherapy and PARP inhibitors. However, data on the prevalence and spectrum of homologous recombination repair variants in LATAM populations remain limited. To synthesize the prevalence and spectrum of pathogenic and likely pathogenic variants in homologous recombination repair pathway genes among LATAM ovarian cancer patients and highlight clinical and research implications. The review protocol was developed in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) and was registered in the international prospective register of systematic reviews (PROSPERO; registration number CRD420251019706). We systematically searched MEDLINE, EMBASE, Scopus, Web of Science, LILACS, Cochrane, and Epistemo",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42898852",
-    "authors": [
-      {
-        "name": "Elizabeth Vargas-Castellanos",
-        "affiliation": "Hospital Universitario Mayor-M&#xe9;deri (Vargas-Castellanos and Murcia-Sonaiano), Universidad del Rosario. Bogot&#xe1; D.C., Colombia."
-      },
-      {
-        "name": "Natalia Santiago-Tovar",
-        "affiliation": "Faculty of Medicine. Universidad Cooperativa de Colombia (Santiago-Tovar and Riano-Moreno), Villavicencio, Colombia."
-      },
-      {
-        "name": "Luisa Murcia-Soriano",
-        "affiliation": "Hospital Universitario Mayor-M&#xe9;deri (Vargas-Castellanos and Murcia-Sonaiano), Universidad del Rosario. Bogot&#xe1; D.C., Colombia."
-      },
-      {
-        "name": "Ariana Patino-Herrera",
-        "affiliation": "Faculty of Medicine. Universidad Nacional de Colombia (Patino-Herrera), Bogot&#xe1; D.C., Colombia."
-      }
-    ],
-    "journal": "AJOG global reports",
-    "publishedDate": "2026-10-20",
-    "fetchedDate": "2026-10-20",
-    "category": "Oncologia",
-    "tags": [
-      "cancer",
-      "chemotherapy",
-      "gene",
-      "rna"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-r1:free.\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p61rFEs-2kFHot-a4d9fd8399c590b3\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 1ea87b7b-43d9-4d25-9431-f8067c8ec9f6)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42898128",
-    "pmid": "42898128",
-    "doi": "10.1016/j.vas.2026.100892",
-    "title": "Dietary licorice improves carcass yield, hepatocellular protection, gut health, oxidative status, and cecal bacterial balance in broiler chickens.",
-    "titlePt": "Dietary licorice improves carcass yield, hepatocellular protection, gut health, oxidative status, and cecal bacterial balance in broiler chickens.",
-    "abstract": "Over the past decade, phytotherapy such as licorice has attracted research as an alternative to antibiotic growth promoters in broiler production, driven by rising concerns over antimicrobial resistance. However, the consistency of its effects across productive, physiological, and health outcomes remains inconsistent. This meta-analysis quantitatively synthesized published experimental evidence on the effects of dietary licorice on growth performance, carcass yield, blood indices, visceral organs, oxidative status, intestinal morphology, and cecal bacterial balance in broiler chickens. A systematic literature search identified studies published between 2010 and 2025, and effect sizes were computed (Hedges' g; 95% confidence interval). Pooled estimates were derived under the random-effects model using the restricted maximum likelihood estimator, with between-study heterogeneity characterized by I&#xb2; and the Q-statistic. Univariable mixed-effects meta-regression was conducted to ident",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42898128",
-    "authors": [
-      {
-        "name": "Chidozie F Egbu",
-        "affiliation": "Department of Agriculture and Animal Health, College of Agriculture and Environmental Sciences, University of South Africa, Florida Park, Roodepoort, 1709, South Africa."
-      },
-      {
-        "name": "Christiaan J Smit",
-        "affiliation": "Department of Agricultural Science, Faculty of Vocational and Technology Education, Alvan Ikoku Federal University of Education, Owerri, P.M.B. 1033, Nigeria."
-      }
-    ],
-    "journal": "Veterinary and animal science",
-    "publishedDate": "2026-10-20",
-    "fetchedDate": "2026-10-20",
-    "category": "Infectologia",
-    "tags": [
-      "bacterial",
-      "antimicrobial",
-      "gene",
-      "rna"
-    ],
-    "isHighlight": false,
-    "readTime": 8,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-r1:free.\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p5yD1vX-2kFHot-a4d7239bde5c6a44\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4bd196ea-3847-49ae-a3e1-30718d8f79d4)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42753279",
-    "pmid": "42753279",
-    "doi": "10.1016/j.ijporl.2026.113018",
-    "title": "Continuous oximetry monitoring in children admitted after adenotonsillectomy, an observational study.",
-    "titlePt": "Continuous oximetry monitoring in children admitted after adenotonsillectomy, an observational study.",
-    "abstract": "Children undergoing adenotonsillectomy (AT) are frequently admitted overnight because of concerns regarding postoperative respiratory events. The current admission guidelines are largely based on retrospective data. Continuous overnight oximetry may better define the incidence and severity of clinically meaningful postoperative desaturation. We sought to determine the incidence of significant overnight oxygen desaturation (SpO2 &lt;85% for &gt;30&#x202f;s) or supplemental oxygen requirement in non-syndromic children admitted for AT. This prospective observational study was conducted at the Texas Children's Hospital, a tertiary freestanding pediatric hospital. Consecutive patients admitted following AT between July 26, 2024, and May 27, 2025, were assessed for eligibility. Patients with fewer than 4&#x202f;h of overnight oximetry data were excluded. The final analysis included 147 non-syndromic children, including those younger than 3 years, those with severe obstructive sleep apnea con",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42753279",
-    "authors": [
-      {
-        "name": "Adam C Adler",
-        "affiliation": "Department of Anesthesiology, Perioperative and Pain Medicine, Texas Children's Hospital, Houston, TX, USA; Baylor College of Medicine, Houston, TX, USA. Electronic address: adam.adler@bcm.edu."
-      },
-      {
-        "name": "Robert C Vernick",
-        "affiliation": "Department of Anesthesiology, Critical Care, and Pain Medicine, UTHealth-Houston, Texas, USA."
-      },
-      {
-        "name": "Hye Min Kim",
-        "affiliation": "Texas A&amp;M School of Medicine, College Station, TX, USA."
-      },
-      {
-        "name": "Arvind Chandrakantan",
-        "affiliation": "Department of Anesthesiology, Perioperative and Pain Medicine, Texas Children's Hospital, Houston, TX, USA; Baylor College of Medicine, Houston, TX, USA."
-      }
-    ],
-    "journal": "International journal of pediatric otorhinolaryngology",
-    "publishedDate": "2026-10-19",
-    "fetchedDate": "2026-10-20",
-    "category": "Pediatria",
-    "tags": [
-      "pediatric",
-      "children"
-    ],
-    "isHighlight": false,
-    "readTime": 4,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-r1:free.\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p5yYsPo-2kFHot-a4d7822d7fa1a1bb\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: ce8f1e85-938d-4219-987a-705735d538fd)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42833234",
-    "pmid": "42833234",
-    "doi": "10.1016/S2665-9913(26)00249-3",
-    "title": "CAR T cells for autoimmune diseases: 2026 update of the EBMT-ISCT-JACIE practice harmonisation and consensus recommendations.",
-    "titlePt": "CAR T cells for autoimmune diseases: 2026 update of the EBMT-ISCT-JACIE practice harmonisation and consensus recommendations.",
-    "abstract": "Autoimmune diseases are a heterogeneous group of chronic diseases characterised by loss of immune tolerance with substantial morbidity and mortality. Since 2021, chimeric antigen receptor (CAR) T cells have recently emerged as a promising treatment option for patients with severe, refractory autoimmune diseases. In 2024, an international expert panel from the European Society for Blood and Marrow Transplantation (EBMT), the International Society for Cell and Gene Therapy (ISCT), and the Joint Accreditation Committee of ISCT and EBMT (JACIE) released the first best-practice recommendations on CAR T cells for autoimmune diseases. Using the same consensus methodology, these living recommendations were updated thereafter. The 2026 consensus reviews current evidence and expert practices on CAR T cells for rheumatic, neurological, haematological, other autoimmune diseases, and paediatric indications, providing updated, expert-based recommendations on patient selection, diagnostic investigati",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42833234",
-    "authors": [
-      {
-        "name": "Raffaella Greco",
-        "affiliation": "Unit of Hematology and Bone Marrow Transplantation, IRCCS San Raffaele Hospital, Vita-Salute San Raffaele University, Milan, Italy. Electronic address: greco.raffaella@hsr.it."
-      },
-      {
-        "name": "Fabian M&#xfc;ller",
-        "affiliation": "Department of Internal Medicine 5-Hematology and Oncology, University Hospital of Erlangen, Erlangen, Germany; Bayrisches Zentrum f&#xfc;r Krebsforschung Erlangen, Erlangen, Germany; Deutsches Zentrum f&#xfc;r Immuntherapie Erlangen, Erlangen, Germany."
-      },
-      {
-        "name": "Aiden Haghikia",
-        "affiliation": "Department of Neurology and Clinical Neurophysiology, Hannover Medical School, Medizinische Hochschule Hannover, Hannover, Germany."
-      },
-      {
-        "name": "Franco Locatelli",
-        "affiliation": "Department of Hematology/Oncology, Cell and Gene Therapy-IRCCS, Bambino Ges&#xf9; Children's Hospital, Rome, Italy; Department of Life Sciences and Public Health, Catholic University of the Sacred Heart, Rome, Italy."
-      }
-    ],
-    "journal": "The Lancet. Rheumatology",
-    "publishedDate": "2026-10-19",
-    "fetchedDate": "2026-10-20",
-    "category": "Genômica",
-    "tags": [
-      "gene",
-      "rna",
-      "immune",
-      "autoimmune"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-r1:free.\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p5wMmmD-2kFHot-a4d524c10d91f596\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 06347bff-806e-411c-8bbd-82c85cd33e5f)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42897095",
-    "pmid": "42897095",
-    "doi": "10.1002/cam4.72395",
-    "title": "Transcriptome Analysis Identifies a Myeloid-Like Signature in Relapsed or Refractory B-Cell Acute Lymphoblastic Leukemia Patients With Poor Response to CD19 Chimeric Antigen Receptor T Cell Therapy.",
-    "titlePt": "Transcriptome Analysis Identifies a Myeloid-Like Signature in Relapsed or Refractory B-Cell Acute Lymphoblastic Leukemia Patients With Poor Response to CD19 Chimeric Antigen Receptor T Cell Therapy.",
-    "abstract": "Relapsed or refractory B-cell acute lymphoblastic leukemia (R/R B-ALL) patients exhibit heterogeneous responses to CD19 chimeric antigen receptor T-cell (CAR-T) therapy. However, current studies primarily focus on the CAR-T cells or the leukemia blasts, and the patient's intrinsic molecular characteristics before treatment remain poorly understood. Fifteen R/R B-ALL patients enrolled in a phase II, single-arm clinical trial (NCT04684147) were stratified at a three-month landmark into 8 good responders and 7 poor responders. Clinical characteristics, genetic alterations and pre-treatment bone marrow transcriptomics were compared between groups, and an exploratory gene-expression score was derived. Differential expression and enrichment analyses identified a myeloid-like signature and upregulation of myeloid-related genes in poor responders. Seven myeloid-related genes were examined in independent patient cohorts, in B-ALL cell lines and at single-cell resolution in one patient; three we",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42897095",
-    "authors": [
-      {
-        "name": "Shisen Wang",
-        "affiliation": "State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Tianjin Key Laboratory of Cell Therapy for Blood Diseases, Haihe Laboratory of Cell Ecosystem, Institute of Hematology and Blood Diseases Hospital, Tianjin Institutes of Health Science, Chinese Academy of Medical Sciences &amp; Peking Union Medical College, Tianjin, China."
-      },
-      {
-        "name": "Wenbing Liu",
-        "affiliation": "State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Tianjin Key Laboratory of Cell Therapy for Blood Diseases, Haihe Laboratory of Cell Ecosystem, Institute of Hematology and Blood Diseases Hospital, Tianjin Institutes of Health Science, Chinese Academy of Medical Sciences &amp; Peking Union Medical College, Tianjin, China."
-      },
-      {
-        "name": "Ying Wang",
-        "affiliation": "State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Tianjin Key Laboratory of Cell Therapy for Blood Diseases, Haihe Laboratory of Cell Ecosystem, Institute of Hematology and Blood Diseases Hospital, Tianjin Institutes of Health Science, Chinese Academy of Medical Sciences &amp; Peking Union Medical College, Tianjin, China."
-      },
-      {
-        "name": "Yingxi Xu",
-        "affiliation": "State Key Laboratory of Experimental Hematology, National Clinical Research Center for Blood Diseases, Tianjin Key Laboratory of Cell Therapy for Blood Diseases, Haihe Laboratory of Cell Ecosystem, Institute of Hematology and Blood Diseases Hospital, Tianjin Institutes of Health Science, Chinese Academy of Medical Sciences &amp; Peking Union Medical College, Tianjin, China."
-      }
-    ],
-    "journal": "Cancer medicine",
-    "publishedDate": "2026-10-19",
-    "fetchedDate": "2026-10-20",
-    "category": "Genômica",
-    "tags": [
-      "leukemia",
-      "genetic",
-      "gene",
-      "clinical trial"
-    ],
-    "isHighlight": false,
-    "readTime": 10,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-r1:free.\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p5wMpdS-2kFHot-a4d524fd3809142d\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 3ad9f4b6-5e8c-4fb1-9ed7-df9ab1481451)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
