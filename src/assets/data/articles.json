@@ -1,5 +1,45 @@
 [
   {
+    "id": "pubmed-43173244",
+    "pmid": "43173244",
+    "doi": "10.1038/s41390-026-05726-6",
+    "title": "Closing the research gaps in pediatric heart failure: from the 2025 ISHLT guideline to an actionable research roadmap.",
+    "titlePt": "Closing the research gaps in pediatric heart failure: from the 2025 ISHLT guideline to an actionable research roadmap.",
+    "abstract": "Pediatric heart failure (PHF) remains associated with substantial morbidity and mortality. Despite important biological and developmental diff erences, management relies largely on extrapolation from adult studies. This narrative review compares the 2024 international PHF research agenda with the 2025 International Society for Heart and Lung Transplantation (ISHLT) guideline to identify advances, persistent evidence gaps, and actionable research priorities. The guideline advances disease classifi cation, genetic evaluation, biomarker assessment, pharmacotherapy, acute heart failure management, comorbidity assessment, health equity, and collaborative learning. However, most recommendations remain supported by low-level evidence. PANORAMA-HF did not demonstrate superiority of sacubitril/valsartan over enalapril for its primary endpoint, while the pediatric ivabradine trial primarily assessed heart rate reduction rather than clinical outcomes. Adult ejection fraction categories may inadeq",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43173244",
+    "authors": [
+      {
+        "name": "Bibhuti B Das",
+        "affiliation": "Department of Pediatrics, Methodist Children's Hospital, San Antonio, TX, USA. bbdas001@gmail.com."
+      },
+      {
+        "name": "Neha Bansal",
+        "affiliation": "Department of Pediatrics, NYU Grossman School of Medicine, New York, NY, USA."
+      },
+      {
+        "name": "Shriprasad R Deshpande",
+        "affiliation": "Department of Pediatrics, Rady Children's Hospital, University of California San Diego, San Diego, CA, USA."
+      }
+    ],
+    "journal": "Pediatric research",
+    "publishedDate": "2026-12-11",
+    "fetchedDate": "2026-12-12",
+    "category": "Genômica",
+    "tags": [
+      "heart",
+      "genetic",
+      "gene",
+      "rna",
+      "pediatric"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 8f25fd93-8006-42f4-bb25-d14b0e18b488)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43173040",
     "pmid": "43173040",
     "doi": "10.1136/svn-2026-005734",
@@ -12318,47 +12358,5 @@
     "readTime": 4,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6LFBbD-2kFHot-a4edd7d7db079200\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: b8970ce3-2e1e-4eee-9a29-ba2fb19abc44)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42102090",
-    "pmid": "42102090",
-    "doi": "10.1213/ANE.0000000000008077",
-    "title": "Respiratory Depression after Perioperative Methadone Administration: A Systematic Review and Meta-analysis.",
-    "titlePt": "Respiratory Depression after Perioperative Methadone Administration: A Systematic Review and Meta-analysis.",
-    "abstract": "Despite evidence supporting methadone analgesic efficacy, perioperative methadone use remains limited due to concerns regarding respiratory depression. The aim of this systematic review and meta-analysis is to objectively evaluate the current evidence on the association between perioperative intravenous methadone administration and postoperative respiratory depression, compared with other opioids. 1. Ovid MEDLINE, Ovid Embase, Cochrane Central Register of Controlled Trials (CENTRAL), and Scopus were searched from January 1, 1970 to April 5, 2025. Eligible studies were randomized clinical trials (RCT) and retrospective studies comparing perioperative intravenous methadone administration with other opioids in adult or pediatric surgical patients and reporting postoperative respiratory depression events. Summary estimates were calculated as relative risks with a 95% confidence interval for the main analysis. The primary outcome was postoperative respiratory depression, defined as naloxone",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42102090",
-    "authors": [
-      {
-        "name": "Eduardo Nunez-Rodriguez",
-        "affiliation": "From the Department of Anesthesiology and Perioperative Medicine, MD Anderson Cancer Center, Houston, Texas."
-      },
-      {
-        "name": "Guido Mazzinari",
-        "affiliation": "Anesthesiology and Surgical Oncology Research Group, Houston, Texas."
-      },
-      {
-        "name": "Sarah Lumsden",
-        "affiliation": "Department of Anesthesiology and Critical Care, Hospital la Fe, Valencia, Spain."
-      },
-      {
-        "name": "Nicolas A Cortes-Mejia",
-        "affiliation": "Department of Statistics and Operational Research, Universidad de Valencia, Valencia, Spain."
-      }
-    ],
-    "journal": "Anesthesia and analgesia",
-    "publishedDate": "2026-10-20",
-    "fetchedDate": "2026-10-21",
-    "category": "Farmacologia",
-    "tags": [
-      "clinical trial",
-      "depression",
-      "pediatric"
-    ],
-    "isHighlight": false,
-    "readTime": 4,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"No endpoints found for deepseek/deepseek-r1:free.\",\"code\":404},\"user_id\":\"user_3CMaOAX2Bha9ztzdwkLkDsv3WHO\"} | Together: HTTP 401: {\n  \"id\": \"p67FnG7-2kFHot-a4dfd307ccfca375\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 6341653d-013a-45e0-bb74-4a1ca9d7f8cf)\",\"type\":\"unknown_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
