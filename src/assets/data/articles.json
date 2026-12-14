@@ -1,5 +1,88 @@
 [
   {
+    "id": "pubmed-43183242",
+    "pmid": "43183242",
+    "doi": "10.1111/jce.70595",
+    "title": "Contact Index Guidance as an Adjunct to Intracardiac Echocardiography During Pentaspline Pulsed Field Ablation: Procedural, Safety and 12-Month Recurrence Outcomes.",
+    "titlePt": "Contact Index Guidance as an Adjunct to Intracardiac Echocardiography During Pentaspline Pulsed Field Ablation: Procedural, Safety and 12-Month Recurrence Outcomes.",
+    "abstract": "Adequate electrode-tissue apposition is important for effective pulsed field ablation (PFA), but objective contact-assessment tools are limited. The EnSite X contact index (CI) estimates spline-tissue proximity from impedance changes and may complement intracardiac echocardiography (ICE). To evaluate the association of adjunctive CI guidance with procedural efficiency and 12-month atrial tachyarrhythmia recurrence after first-time pentaspline PFA. We retrospectively analyzed consecutive patients from a prospective registry who underwent first-time PFA-based pulmonary vein isolation, with or without posterior wall isolation, using the Farawave catheter and EnSite X between October 2024 and August 2025. Before CI implementation, contact was assessed with ICE alone; afterward, CI was used adjunctively. Recurrence was defined as atrial fibrillation, flutter, or tachycardia lasting &gt;&#x2009;30&#x2009;s after an 8-week blanking period. Weighted Cox models incorporating inverse probability",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43183242",
+    "authors": [
+      {
+        "name": "Daniel Villarreal",
+        "affiliation": "Division of Cardiovascular Medicine, Harvard-Thorndike Arrhythmia Institute, Beth Israel Deaconess Medical Center, Boston, Massachusetts, USA."
+      },
+      {
+        "name": "Andre d'Avila",
+        "affiliation": "Division of Cardiovascular Medicine, Harvard-Thorndike Arrhythmia Institute, Beth Israel Deaconess Medical Center, Boston, Massachusetts, USA."
+      },
+      {
+        "name": "Francinny Alves Kelly",
+        "affiliation": "Division of Cardiovascular Medicine, Harvard-Thorndike Arrhythmia Institute, Beth Israel Deaconess Medical Center, Boston, Massachusetts, USA."
+      },
+      {
+        "name": "Julia M Fernandes",
+        "affiliation": "Division of Cardiovascular Medicine, Harvard-Thorndike Arrhythmia Institute, Beth Israel Deaconess Medical Center, Boston, Massachusetts, USA."
+      }
+    ],
+    "journal": "Journal of cardiovascular electrophysiology",
+    "publishedDate": "2026-12-14",
+    "fetchedDate": "2026-12-14",
+    "category": "Cardiologia",
+    "tags": [
+      "cardiac",
+      "atrial"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 6547188c-50bd-4ada-b002-e7d8d35d5eae)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43181799",
+    "pmid": "43181799",
+    "doi": "10.1186/s13045-026-01879-3",
+    "title": "Management of high-risk multiple myeloma: an evidence-based clinical practice guideline.",
+    "titlePt": "Management of high-risk multiple myeloma: an evidence-based clinical practice guideline.",
+    "abstract": "High-risk newly diagnosed multiple myeloma (HR-NDMM) affects approximately 20%-30% of patients and remains associated with early relapse and inferior survival despite major therapeutic advances. Existing international guidelines address High-risk multiple myeloma (HR-MM) within broader multiple myeloma recommendations, without dedicated evidence synthesis or consistent incorporation of immunotherapy-era data. We therefore developed an evidence-based clinical practice guideline specifically focused on the management of HR-MM. This guideline was developed by a multidisciplinary guideline development group using the Grading of Recommendations, Assessment, Development, and Evaluations (GRADE) framework in accordance with the Guideline International Network (GIN)-McMaster Guideline Development Checklist (GDC). Systematic literature searches were conducted across seven databases through June 2025. Evidence certainty was assessed using standard GRADE domains, and recommendations were formulat",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43181799",
+    "authors": [
+      {
+        "name": "Gang An",
+        "affiliation": "National Clinical Research Center for Blood Diseases, State Key Laboratory of Blood Sciences, Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Tianjin, 300020, China. angang@ihcams.ac.cn."
+      },
+      {
+        "name": "Jieqiong Zhou",
+        "affiliation": "National Clinical Research Center for Blood Diseases, State Key Laboratory of Blood Sciences, Institute of Hematology and Blood Diseases Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Tianjin, 300020, China."
+      },
+      {
+        "name": "Weijun Fu",
+        "affiliation": "Department of Hematology, Shanghai Fourth People's Hospital, School of Medicine, Tongji University, Shanghai, 200434, China."
+      },
+      {
+        "name": "Jun Xia",
+        "affiliation": "Nottingham Ningbo GRADE Centre, School of Economics, University of Nottingham Ningbo China, Ningbo, 315100, China."
+      }
+    ],
+    "journal": "Journal of hematology &amp; oncology",
+    "publishedDate": "2026-12-13",
+    "fetchedDate": "2026-12-14",
+    "category": "Oncologia",
+    "tags": [
+      "immunotherapy",
+      "rna",
+      "therapeutic"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: d849ecc3-7b25-4b93-83cd-bdb9275d2ac7)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-42246765",
     "pmid": "42246765",
     "doi": "10.1097/IAE.0000000000004898",
@@ -12263,90 +12346,5 @@
     "readTime": 8,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6ShChn-2kFHot-a4f4cd79fe4698a2\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 186e70e6-ad19-4b94-9652-f6a81259352b)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42911706",
-    "pmid": "42911706",
-    "doi": "10.1021/acs.jmedchem.6c01446",
-    "title": "Discovery of 4-Aminoquinazoline Derivatives as Potent PKMYT1 Inhibitors via Hydrogen Bond Donor-To-Acceptor Conversion for CCNE1-Amplified Cancers.",
-    "titlePt": "Discovery of 4-Aminoquinazoline Derivatives as Potent PKMYT1 Inhibitors via Hydrogen Bond Donor-To-Acceptor Conversion for CCNE1-Amplified Cancers.",
-    "abstract": "PKMYT1 is a critical regulator of the cell cycle and has emerged as a promising synthetic lethal target for CCNE1-amplified cancers. In this study, we report the design, synthesis, and biological evaluation of a novel series of 4-aminoquinazoline-based PKMYT1 inhibitors. A hydrogen bond donor-to-acceptor conversion strategy was successfully employed to reduce the hydrogen bond donor (HBD) count, thereby improving the drug-likeness of this series. Among them, compound 12f exhibited nanomolar inhibitory activity against PKMYT1 and potent antiproliferative activity in the OVCAR-3 ovarian cancer cell line. Furthermore, compound 12f demonstrated synergistic antiproliferative effects when combined with PARP inhibitors. Along with an acceptable oral pharmacokinetic profile, compound 12f demonstrated robust in vivo efficacy in OVCAR-3 xenograft models. Notably, compound 12f was well-tolerated, demonstrating no significant body weight loss or apparent toxicity to major organs. Collectively, the",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42911706",
-    "authors": [
-      {
-        "name": "Haixiang Qi",
-        "affiliation": "State Key Laboratory of Bioactive Substance and Function of Natural Medicines, Institute of Materia Medica, Chinese Academy of Medical Sciences &amp; Peking Union Medical College, Beijing100050, China."
-      },
-      {
-        "name": "Rui Lu",
-        "affiliation": "Beijing Key Laboratory of Small Molecule Immuno-Oncology Drug Discovery and Translational Development, Institute of Materia Medica, Chinese Academy of Medical Sciences &amp; Peking Union Medical College, Beijing100050, China."
-      },
-      {
-        "name": "Yifei Zhu",
-        "affiliation": "State Key Laboratory of Bioactive Substance and Function of Natural Medicines, Institute of Materia Medica, Chinese Academy of Medical Sciences &amp; Peking Union Medical College, Beijing100050, China."
-      },
-      {
-        "name": "Shuang Shang",
-        "affiliation": "Beijing Key Laboratory of New Drug Mechanisms and Pharmacological Evaluation Study (BZ0150), Institute of Materia Medica, Chinese Academy of Medical Sciences &amp; Peking Union Medical College, Beijing100050, P. R. China."
-      }
-    ],
-    "journal": "Journal of medicinal chemistry",
-    "publishedDate": "2026-10-23",
-    "fetchedDate": "2026-10-24",
-    "category": "Oncologia",
-    "tags": [
-      "cancer",
-      "drug"
-    ],
-    "isHighlight": false,
-    "readTime": 8,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6Shu4L-2kFHot-a4f4d0ca3b11edb1\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: d5c74127-8a80-4ace-b5ce-5de8cc61783c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42910585",
-    "pmid": "42910585",
-    "doi": "10.1080/14622416.2026.2752197",
-    "title": "Bridging drug labels and precision medicine: pharmacogenomic opportunities in recent US-FDA drug approvals.",
-    "titlePt": "Bridging drug labels and precision medicine: pharmacogenomic opportunities in recent US-FDA drug approvals.",
-    "abstract": "Pharmacogenomics (PGx) information in US-FDA drug labels supports precision prescribing. This study aimed to quantify the proportion of recent US-FDA-approved drug labels containing PGx information, identify additional drugs with potential PGx relevance through mechanistic pathway analysis, and assess the availability of US-FDA-approved companion diagnostic tests. Novel systemic drugs approved by the US-FDA between 1 January 2021 and 31 December 2025 were identified. Drug labels were evaluated using the FDA Table of Pharmacogenomic Biomarkers in Drug Labeling. Drugs without labeled PGx information were assessed for potential PGx relevance through evaluation of metabolic enzymes and transporter pathways using CPIC, DPWG, and PharmGKB. Availability of US-FDA-approved companion diagnostic tests was recorded. Of the 206 novel drugs included, 85 (41%) contained PGx information, with oncology representing the largest therapeutic area. Mechanistic pathway analysis identified an additional 13 ",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42910585",
-    "authors": [
-      {
-        "name": "Shubhkarman Jit Singh Dhillon",
-        "affiliation": "Department of Pharmacology, Government Medical College and Hospital, Chandigarh, India."
-      },
-      {
-        "name": "Harmanjit Singh",
-        "affiliation": "Department of Pharmacology, Government Medical College and Hospital, Chandigarh, India."
-      },
-      {
-        "name": "Jasmine Kaur",
-        "affiliation": "Department of Pharmacology, Government Medical College and Hospital, Chandigarh, India."
-      },
-      {
-        "name": "Farideh Javid",
-        "affiliation": "Department of Pharmacology, School of Applied Sciences, University of Huddersfield, Huddersfield, UK."
-      }
-    ],
-    "journal": "Pharmacogenomics",
-    "publishedDate": "2026-10-23",
-    "fetchedDate": "2026-10-24",
-    "category": "Farmacologia",
-    "tags": [
-      "oncology",
-      "genomic",
-      "drug",
-      "therapeutic",
-      "metabolic"
-    ],
-    "isHighlight": false,
-    "readTime": 7,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6ShwVQ-2kFHot-a4f4d0fd8a8279cf\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 202a01aa-4046-4b83-967f-53f9718bf4bc)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
