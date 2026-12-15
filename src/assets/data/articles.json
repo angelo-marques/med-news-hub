@@ -1,5 +1,132 @@
 [
   {
+    "id": "pubmed-43186232",
+    "pmid": "43186232",
+    "doi": "10.2196/102070",
+    "title": "Determining Categorical Lines of Therapy for Patients With Advanced Cancers in US and Canadian Real-World Oncology Databases: Retrospective Cohort Study.",
+    "titlePt": "Determining Categorical Lines of Therapy for Patients With Advanced Cancers in US and Canadian Real-World Oncology Databases: Retrospective Cohort Study.",
+    "abstract": "In oncology, lines of antineoplastic systemic therapy inform treatment eligibility. Manually deriving lines of therapy (LoTs) from medical records is resource-intensive, motivating the creation of automated algorithms frequently developed on single-jurisdiction data and evaluated in-domain. Ensuring cross-jurisdictional transportability of LoT algorithms is essential for consistent real-world evidence development. This study aimed to assess the transportability of 2 algorithms for determining categorical LoT using 2 real-world oncology databases from the United States and Canada. This retrospective cohort study used administrative data from the Flatiron Health Research Database (United States) and British Columbia (BC) Cancer (Canada). We included adults with advanced solid cancers who underwent genomic testing between 2011 and 2023 (Flatiron Health) and between 2012 and 2025 (BC Cancer), with LoT data available. LoT labels were defined algorithmically (Flatiron Health) or manually (BC",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43186232",
+    "authors": [
+      {
+        "name": "Leslie Brown",
+        "affiliation": "Regulatory Science Lab, BC Cancer Research Institute, Vancouver, BC, Canada."
+      },
+      {
+        "name": "Emanuel Krebs",
+        "affiliation": "Regulatory Science Lab, BC Cancer Research Institute, Vancouver, BC, Canada."
+      },
+      {
+        "name": "Bret Nestor",
+        "affiliation": "Academy of Translational Medicine, University of British Columbia, Vancouver, BC, Canada."
+      },
+      {
+        "name": "Dean A Regier",
+        "affiliation": "School of Population and Public Health, Faculty of Medicine, University of British Columbia, Vancouver, BC, Canada."
+      }
+    ],
+    "journal": "JMIR cancer",
+    "publishedDate": "2026-12-14",
+    "fetchedDate": "2026-12-15",
+    "category": "Oncologia",
+    "tags": [
+      "cancer",
+      "oncology",
+      "genomic"
+    ],
+    "isHighlight": false,
+    "readTime": 8,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 8f95170a-8c09-41fb-9649-649b42a1c403)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43185360",
+    "pmid": "43185360",
+    "doi": "10.1097/MPH.0000000000003340",
+    "title": "Clinical Profile, Management Strategies, and Outcomes of Pediatric Desmoid-Type Fibromatosis: A Retrospective Study From a Tertiary Care Center in India.",
+    "titlePt": "Clinical Profile, Management Strategies, and Outcomes of Pediatric Desmoid-Type Fibromatosis: A Retrospective Study From a Tertiary Care Center in India.",
+    "abstract": "Real-world data on pediatric desmoid-type fibromatosis (DTF) are limited, particularly from low- and middle-income countries; our study presents the clinical profile, diagnostic challenges, and treatment outcomes specifically for sorafenib. We retrospectively analyzed patients aged &#x2264;18 years with histologically confirmed DTF managed at our tertiary cancer center between 2018 and 2025. Forty-five patients were identified (median age: 12&#xa0;y; range: 2-18; 68.9% male). The most common primary site was the extremities (27/45, 60.0%), and the median baseline tumor size was 8.35&#xa0;cm. Pre-referral misdiagnosis occurred in 19/45 (42.2%) of cases, most commonly spindle cell tumor (11/19; 57.9%), including low-grade spindle cell tumor in 5/19 (26.3%). After presentation, systemic therapy included sorafenib, which was administered to 26/45 (median dose: 200&#xa0;mg/m2), with partial response (PR): 6/26, stable disease (SD): 18/26, progressive disease [PD]: 2/26 ( 12- and 24-mo progr",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43185360",
+    "authors": [
+      {
+        "name": "Akash Singh",
+        "affiliation": "Department of Medical Oncology, All India Institute of Medical Sciences."
+      },
+      {
+        "name": "Sameer Rastogi",
+        "affiliation": "Department of Medical Oncology, All India Institute of Medical Sciences."
+      },
+      {
+        "name": "Kinjal Singh",
+        "affiliation": "Department of Medical Oncology, All India Institute of Medical Sciences."
+      },
+      {
+        "name": "Simran Kaur",
+        "affiliation": "Department of Physiology, All India Institute of Medical Sciences."
+      }
+    ],
+    "journal": "Journal of pediatric hematology/oncology",
+    "publishedDate": "2026-12-14",
+    "fetchedDate": "2026-12-15",
+    "category": "Oncologia",
+    "tags": [
+      "cancer",
+      "tumor",
+      "pediatric"
+    ],
+    "isHighlight": false,
+    "readTime": 5,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: bbd65748-339c-450c-aa38-579d40192b8e)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43186231",
+    "pmid": "43186231",
+    "doi": "10.2196/99962",
+    "title": "Developmental Trajectory of Reinforcement Pathology as a Mechanism for the Development of Obesity During Childhood: Protocol for a Cohort Sequential Design.",
+    "titlePt": "Developmental Trajectory of Reinforcement Pathology as a Mechanism for the Development of Obesity During Childhood: Protocol for a Cohort Sequential Design.",
+    "abstract": "The percentage of children with obesity increases from preadolescence through adolescence, suggesting that energy imbalance increases during this period. Brain reward systems that drive the motivation to eat and be physically active, conceptualized as food and activity reinforcement, are developing through adolescence. Further, executive functions that allow youth to focus on long-term goals rather than immediate gratification are not fully developed until early adulthood. Reinforcer pathology theory considers the balance between the reinforcing value of food and physical activity and the need for immediate versus delayed gratification, as measured by delay discounting. The differential trajectories of reinforcement and delay discounting may be essential to understanding the increase in obesity from childhood through adolescence. Reinforcer pathology theory can be used to understand how changes in food and activity reinforcement drive eating and activity in the context of a developing ",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43186231",
+    "authors": [
+      {
+        "name": "Katelyn A Carr",
+        "affiliation": "Department of Pediatrics, Jacobs School of Medicine and Biomedical Sciences, University at Buffalo, State University of New York, Buffalo, NY, United States."
+      },
+      {
+        "name": "M Jo Hite",
+        "affiliation": "Center for Ingestive Behavior, University at Buffalo, State University of New York, Buffalo, NY, United States."
+      },
+      {
+        "name": "Olivia J Dobiesz",
+        "affiliation": "Department of Pediatrics, Jacobs School of Medicine and Biomedical Sciences, University at Buffalo, State University of New York, Buffalo, NY, United States."
+      },
+      {
+        "name": "Mary Gailor",
+        "affiliation": "Department of Pediatrics, Jacobs School of Medicine and Biomedical Sciences, University at Buffalo, State University of New York, Buffalo, NY, United States."
+      }
+    ],
+    "journal": "JMIR research protocols",
+    "publishedDate": "2026-12-14",
+    "fetchedDate": "2026-12-15",
+    "category": "Pediatria",
+    "tags": [
+      "brain",
+      "children",
+      "childhood",
+      "obesity"
+    ],
+    "isHighlight": false,
+    "readTime": 5,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: dca44fa2-3dad-4e5e-9761-8b51332928de)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43183242",
     "pmid": "43183242",
     "doi": "10.1111/jce.70595",
@@ -12217,134 +12344,5 @@
     "readTime": 6,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6VsgEQ-2kFHot-a4f83c378de2e178\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 21ecbdc8-b122-4106-88c4-d526a0869845)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42918778",
-    "pmid": "42918778",
-    "doi": "10.1038/s41467-026-78390-3",
-    "title": "Tau isoform mapping across tissues and biofluids reveals a signature distinguishing Alzheimer's disease from amyotrophic lateral sclerosis.",
-    "titlePt": "Tau isoform mapping across tissues and biofluids reveals a signature distinguishing Alzheimer's disease from amyotrophic lateral sclerosis.",
-    "abstract": "Blood phosphorylated tau 217&#xa0;(p-tau217) accurately detects Alzheimer's disease (AD) pathology but is also elevated in amyotrophic lateral sclerosis (ALS), likely reflecting peripheral (big) tau released from muscle. Assays selectively measuring brain-derived (BD-) tau and BD-p-tau217 are therefore needed. We analysed serum BD-tau and p-tau217 in ALS (n&#x2009;=&#x2009;139), AD (n&#x2009;=&#x2009;101) and controls (n&#x2009;=&#x2009;75) using direct immunoassays and after BD-Tau immunoprecipitation (BD-Tau-IP), and tau species in brain (n&#x2009;=&#x2009;16), spinal cord (n&#x2009;=&#x2009;11) and muscle (n&#x2009;=&#x2009;10) by targeted mass spectrometry. With the direct immunoassays, BD-tau and p-tau217 were increased in AD and ALS versus controls. After BD-Tau-IP, BD-tau and BD-p-tau217 were elevated in AD only, improving diagnostic accuracy. Mass spectrometry revealed a central-to-peripheral shift from BD-tau to big tau predominance, with exclusively big p-tau217 detected&#xa0",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42918778",
-    "authors": [
-      {
-        "name": "Samir Abu-Rumeileh",
-        "affiliation": "Department of Neurology, Martin-Luther-University Halle-Wittenberg, Halle (Saale), Germany."
-      },
-      {
-        "name": "Henning Gro&#xdf;kopf",
-        "affiliation": "Department of Neurology, Martin-Luther-University Halle-Wittenberg, Halle (Saale), Germany."
-      },
-      {
-        "name": "Arthur Guthknecht",
-        "affiliation": "Department of Neurology, Martin-Luther-University Halle-Wittenberg, Halle (Saale), Germany."
-      },
-      {
-        "name": "Alexander Mensch",
-        "affiliation": "Department of Neurology, Martin-Luther-University Halle-Wittenberg, Halle (Saale), Germany."
-      }
-    ],
-    "journal": "Nature communications",
-    "publishedDate": "2026-10-23",
-    "fetchedDate": "2026-10-24",
-    "category": "Neurologia",
-    "tags": [
-      "brain",
-      "alzheimer"
-    ],
-    "isHighlight": false,
-    "readTime": 7,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6UMsiE-2kFHot-a4f699f83b7da215\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 91b90434-d521-4e19-a96e-50279dedeed9)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42912973",
-    "pmid": "42912973",
-    "doi": "10.26635/6965.7288",
-    "title": "Molecular profiling of ovarian cancer is feasible and provides valuable therapeutic and research information to women in Aotearoa New Zealand.",
-    "titlePt": "Molecular profiling of ovarian cancer is feasible and provides valuable therapeutic and research information to women in Aotearoa New Zealand.",
-    "abstract": "Molecular profiling of ovarian cancer is feasible and provides valuable therapeutic and research information to women in Aotearoa New Zealand. Sixteen women consecutively diagnosed with apparent advanced ovarian, fallopian tube or primary peritoneal cancer underwent molecular profiling as part of INOVATe (Individualised Ovarian Cancer Treatment through Integration of Genomic Pathology into Multidisciplinary Care), an ovarian cancer precision medicine programme conducted in New South Wales, Australia. All eligible women who were approached agreed to participate in the study. Molecular profiling was successfully undertaken on tumour tissue samples stored after primary surgery and in two of three core biopsy samples. Six of 9 women (67%) with high-grade serous ovarian carcinoma had tumour samples classified as having homologous recombination deoxyribonucleic acid (DNA) repair deficiency, an alteration that predicts response to poly (ADP-ribose) polymerase inhibitors. Overall, 7/15 (47%) w",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42912973",
-    "authors": [
-      {
-        "name": "Bryony Simcock",
-        "affiliation": "Senior Lecturer, Department of Obstetrics and Gynaecology, University of Otago, Christchurch, New Zealand; Gynaecological Oncologist, Department of Obstetrics and Gynaecology, Health New Zealand - Te Whatu Ora Waitaha, Christchurch, New Zealand."
-      },
-      {
-        "name": "Michelle Wilson",
-        "affiliation": "Medical Oncologist, The University of Auckland, Auckland, New Zealand; Medical Oncologist, Department of Oncology, Health New Zealand - Te Whatu Ora Te Toka Tumai, Auckland, New Zealand."
-      },
-      {
-        "name": "Michelle Vaughan",
-        "affiliation": "Medical Oncologist, Department of Oncology, Health New Zealand - Te Whatu Ora Waitaha, Christchurch, New Zealand."
-      },
-      {
-        "name": "Pete Sykes",
-        "affiliation": "Senior Lecturer, Department of Obstetrics and Gynaecology, University of Otago, Christchurch, New Zealand; Gynaecological Oncologist, Department of Obstetrics and Gynaecology, Health New Zealand - Te Whatu Ora Waitaha, Christchurch, New Zealand."
-      }
-    ],
-    "journal": "The New Zealand medical journal",
-    "publishedDate": "2026-10-23",
-    "fetchedDate": "2026-10-24",
-    "category": "Oncologia",
-    "tags": [
-      "cancer",
-      "carcinoma",
-      "genomic",
-      "dna",
-      "therapeutic"
-    ],
-    "isHighlight": false,
-    "readTime": 7,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6ShAEX-2kFHot-a4f4cd461e4afb3e\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: d824fe8b-d6aa-4718-99cd-e65c3a4a7647)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42909684",
-    "pmid": "42909684",
-    "doi": "10.1007/s11033-026-13054-5",
-    "title": "Biomarkers and future directions for immunotherapy in microsatellite-stable colorectal cancer: a systematic review.",
-    "titlePt": "Biomarkers and future directions for immunotherapy in microsatellite-stable colorectal cancer: a systematic review.",
-    "abstract": "The mechanisms of resistance to immune checkpoint inhibitors (ICIs) in microsatellite-stable (MSS) colorectal cancer (CRC) have 3 interconnected levels, which provide information to guide different biomarker strategies. There is a critical clinical need, as objective response rates continue to be &lt;&#x2009;10%. We suggest a biomarker stratification model on the basis of clinical actionability. POLE/POLD1 mutations, recommended by the NCCN Clinical Practice Guidelines in Oncology for Colon Cancer (Version 1.2025), represent true genomic \"hard\" indicators. While the benefit of ICI-containing combination regimens was predicted by the Immunoscore-IC in the AtezoTRIBE trial, the ANICCA-class II study recently questioned the value of anti-PD-1 monotherapy. Defects in homologous recombination repair HRR), ctDNA kinetics and subtyping of CMS1 show promise but need to be prospectively validated. TMB, however, has shown no consistent value as a single biomarker, and MSIs, such as transcriptomi",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42909684",
-    "authors": [
-      {
-        "name": "Jiaju Xu",
-        "affiliation": "Department of Medical Oncology, Tai'an City Central Hospital, Tai'an, 271000, Shandong, China. jiajuxu1101@163.com."
-      },
-      {
-        "name": "Chunxiao Ni",
-        "affiliation": "Department of Minimally Invasive Oncology, Tai'an City Central Hospital, Tai'an, 271000, Shandong Province, China."
-      },
-      {
-        "name": "Ping Wang",
-        "affiliation": "Department of Medical Oncology, Tai'an City Central Hospital, Tai'an, 271000, Shandong, China."
-      },
-      {
-        "name": "Lidong Qin",
-        "affiliation": "Department of Medical Oncology, Tai'an City Central Hospital, Tai'an, 271000, Shandong, China."
-      }
-    ],
-    "journal": "Molecular biology reports",
-    "publishedDate": "2026-10-23",
-    "fetchedDate": "2026-10-24",
-    "category": "Oncologia",
-    "tags": [
-      "cancer",
-      "oncology",
-      "immunotherapy",
-      "genomic",
-      "dna"
-    ],
-    "isHighlight": false,
-    "readTime": 8,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6ShChn-2kFHot-a4f4cd79fe4698a2\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 186e70e6-ad19-4b94-9652-f6a81259352b)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
