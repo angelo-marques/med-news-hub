@@ -1,5 +1,41 @@
 [
   {
+    "id": "pubmed-43043976",
+    "pmid": "43043976",
+    "doi": "10.1002/pros.70276",
+    "title": "The 32nd Annual Prostate Cancer Foundation Scientific Retreat Report.",
+    "titlePt": "The 32nd Annual Prostate Cancer Foundation Scientific Retreat Report.",
+    "abstract": "The 32nd Annual Prostate Cancer Foundation (PCF) Scientific Retreat took place in Carlsbad, CA on October 23-25, 2025. The Annual PCF Scientific Retreat is a global forum for presenting the newest basic, translational, and clinical discoveries in prostate cancer, alongside work from related fields. Presentations highlight discoveries with strong potential to advance prostate cancer understanding, change clinical practice, and improve patient outcomes. The 2025 PCF Retreat featured research and special lectures from many disciplines, including: (i) next-generation theranostics; (ii) emerging immunotherapy approaches in prostate cancer; (iii) understanding and drugging the epigenome; (iv) clinical trial updates; (v) artificial intelligence (AI) and machine learning; (vi) circulating biomarkers; (vii) harnessing the host microbiome in cancer; (viii) exercise interventions for patients with prostate cancer; (ix) CYP17A1-independent androgen biosynthesis as a mechanism of persistent androge",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43043976",
+    "authors": [
+      {
+        "name": "Andrea K Miyahira",
+        "affiliation": "Medical &amp; Science Department, Prostate Cancer Foundation, Santa Monica, California, USA."
+      },
+      {
+        "name": "Phillip J Koo",
+        "affiliation": "Medical &amp; Science Department, Prostate Cancer Foundation, Santa Monica, California, USA."
+      }
+    ],
+    "journal": "The Prostate",
+    "publishedDate": "2026-12-15",
+    "fetchedDate": "2026-12-16",
+    "category": "Oncologia",
+    "tags": [
+      "cancer",
+      "immunotherapy",
+      "gene",
+      "drug",
+      "clinical trial"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: ee9c429c-8178-4dfe-9197-1a9188b04885)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43187853",
     "pmid": "43187853",
     "doi": "10.1007/s44470-026-00244-y",
@@ -12306,45 +12342,5 @@
     "readTime": 5,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6deFuc-2kFHot-a5009e8be8bbfc03\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 6b697270-3c69-4443-a845-86d9e82b170f)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42832826",
-    "pmid": "42832826",
-    "doi": "10.1016/j.euroneuro.2026.113881",
-    "title": "Nutraceuticals and phytoceuticals in the treatment of bipolar disorder: A systematic review and network meta-analysis.",
-    "titlePt": "Nutraceuticals and phytoceuticals in the treatment of bipolar disorder: A systematic review and network meta-analysis.",
-    "abstract": "Nutraceuticals and phytoceuticals are increasingly investigated for bipolar disorder (BD). We conducted a systematic review and network meta-analysis of randomized controlled trials (RCTs). PubMed/MEDLINE, EMBASE, Scopus, PsycINFO, and ClinicalTrials.gov were searched from inception to July 1, 2025. Co-primary outcomes were changes in depressive or manic symptoms (standardized mean difference [SMD]), treatment response, and acceptability (risk ratio [RR]); tolerability and remission (RR) were secondary outcomes. Heterogeneity, transitivity, inconsistency, small-study effects, risk of bias, and confidence in evidence (CINeMA) were assessed. Twenty-eight RCTs (n=2,222) evaluated 22 treatments. No treatment outperformed placebo for depressive symptoms; placebo outperformed palmitoylethanolamide (SMD=2.69, 95% CI 1.43-3.95), based on one trial, amid substantial heterogeneity (I&#xb2;=86%) but no global inconsistency. For manic symptoms, palmitoylethanolamide (SMD=-4.58, 95% CI -6.24 to -2.",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42832826",
-    "authors": [
-      {
-        "name": "Michele Fornaro",
-        "affiliation": "Department of Psychiatry, Federico II University of Naples, Naples, Italy. Electronic address: dott.fornaro@gmail.com."
-      },
-      {
-        "name": "Nicolas A Nunez",
-        "affiliation": "Department of Psychiatry &amp; Psychology, Mayo Clinic, Rochester, Minnesota, USA; Department of Psychiatry, University of Utah, Salt Lake City, Utah, USA."
-      },
-      {
-        "name": "Chiara Di Lorenzo",
-        "affiliation": "Department of Advanced Biomedical Science-Legal Medicine Section, University of Naples \"Federico II\", Naples, Italy."
-      },
-      {
-        "name": "Luca Steardo",
-        "affiliation": "Psychiatric Unit, Department of Health Sciences, University Magna Graecia of Catanzaro, Catanzaro, Italy."
-      }
-    ],
-    "journal": "European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology",
-    "publishedDate": "2026-10-24",
-    "fetchedDate": "2026-10-25",
-    "category": "Genômica",
-    "tags": [
-      "gene"
-    ],
-    "isHighlight": false,
-    "readTime": 7,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6deVA2-2kFHot-a5009fa2aaeec277\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: ff4a5bbf-3b3d-45ec-b8ae-92a4874dac35)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
