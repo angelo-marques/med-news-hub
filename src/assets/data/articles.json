@@ -1,5 +1,134 @@
 [
   {
+    "id": "pubmed-41370247",
+    "pmid": "41370247",
+    "doi": "10.1097/HEP.0000000000001641",
+    "title": "Spatiotemporal landscape of intrahepatic cholangiocarcinoma liver metastasis at the single-cell level.",
+    "titlePt": "Spatiotemporal landscape of intrahepatic cholangiocarcinoma liver metastasis at the single-cell level.",
+    "abstract": "Intrahepatic cholangiocarcinoma (iCCA) is a highly metastatic tumor type, and iCCA with intrahepatic metastasis is associated with poor prognosis. Previous studies have confirmed that the tumor microenvironment (TME) is closely related to tumor metastasis. However, the state of the TME during iCCA liver metastasis remains unknown. We profiled 28 specimens from 16 patients with iCCA (with and without intrahepatic metastasis) using integrated single-cell and spatial transcriptomics, bulk RNA sequencing, whole-exome sequencing, and in vivo and in vitro functional experiments to characterize the specific TME changes during iCCA liver metastasis. We identified the metastatic tumor cells, COL3A1 + epithelial cells, and revealed that COL3A1 + epithelial cells-endothelial-to-mesenchymal transition cells crosstalk promoted tumor invasion by inducing mesenchymal transformation of endothelial cells, while COL3A1 + epithelial cells-VEGFA + CCL4 + neutrophils crosstalk promoted tumor colonization b",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41370247",
+    "authors": [
+      {
+        "name": "Ziyu Xun",
+        "affiliation": "Department of Liver Surgery, State Key Laboratory of Complex Severe and Rare Disease, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College (CAMS &amp; PUMC), Beijing, China."
+      },
+      {
+        "name": "Hao Wang",
+        "affiliation": "Clinical Biobank, Institute of Clinical Medicine, National Infrastructures for Translational Medicine, State Key Laboratory of Complex Severe and Rare Disease, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College (CAMS &amp; PUMC), Beijing, China."
+      },
+      {
+        "name": "Zhengfeng Xuan",
+        "affiliation": "Hepatobiliary Center, The First Affiliated Hospital of Nanjing Medical University, Nanjing, Jiangsu, China."
+      },
+      {
+        "name": "Kexu Xiong",
+        "affiliation": "Department of Liver Surgery, State Key Laboratory of Complex Severe and Rare Disease, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College (CAMS &amp; PUMC), Beijing, China."
+      }
+    ],
+    "journal": "Hepatology (Baltimore, Md.)",
+    "publishedDate": "2026-12-16",
+    "fetchedDate": "2026-12-16",
+    "category": "Oncologia",
+    "tags": [
+      "tumor",
+      "carcinoma",
+      "rna",
+      "sequencing"
+    ],
+    "isHighlight": false,
+    "readTime": 11,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 1ad8638d-9d5a-41db-a0a0-9d5e4bb256bb)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43196754",
+    "pmid": "43196754",
+    "doi": "10.1097/CCM.0000000000007432",
+    "title": "Circulating Dipeptidyl Peptidase 3 Is Associated With Mortality and Time to Extubation in a Multicenter Acute Hypoxemic Respiratory Failure Cohort.",
+    "titlePt": "Circulating Dipeptidyl Peptidase 3 Is Associated With Mortality and Time to Extubation in a Multicenter Acute Hypoxemic Respiratory Failure Cohort.",
+    "abstract": "Dipeptidyl peptidase 3 (DPP3) is a zinc metalloprotease that is released into circulation upon cellular injury and degrades components of the renin-angiotensin-aldosterone system. A novel anti-DPP3 antibody improved cardiac and renal function in animal models of shock. We evaluated circulating DPP3 (cDPP3) as a prognostic biomarker and potential therapeutic target in severe acute hypoxemic respiratory failure (AHRF) and acute respiratory distress syndrome (ARDS) and tested its association with inflammatory subphenotypes. Secondary analysis of a multicenter, prospective, observational cohort study testing the association of serial cDPP3 measurement with clinical outcomes and inflammatory subphenotype. Fifteen U.S. hospitals that were part of the SubPhenotypes in ARDS using Rapid Prospective Classification (SPARC) observational cohort study. Two hundred seventy-seven hospitalized adult patients with severe AHRF or ARDS receiving advanced respiratory support, with cDPP3 measured at baseli",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196754",
+    "authors": [
+      {
+        "name": "Nancy Yang",
+        "affiliation": "School of Medicine, University of California San Francisco, San Francisco, CA."
+      },
+      {
+        "name": "D Clark Files",
+        "affiliation": "School of Medicine, University of California San Francisco, San Francisco, CA."
+      },
+      {
+        "name": "Derek W Russell",
+        "affiliation": "School of Medicine, University of California San Francisco, San Francisco, CA."
+      },
+      {
+        "name": "Andrew G Chapple",
+        "affiliation": "School of Medicine, University of California San Francisco, San Francisco, CA."
+      }
+    ],
+    "journal": "Critical care medicine",
+    "publishedDate": "2026-12-16",
+    "fetchedDate": "2026-12-16",
+    "category": "Cardiologia",
+    "tags": [
+      "cardiac",
+      "therapeutic",
+      "antibody"
+    ],
+    "isHighlight": false,
+    "readTime": 11,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 6d8bcfb5-54f4-4635-accd-5b29e59c6083)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43195409",
+    "pmid": "43195409",
+    "doi": "10.3389/fmed.2026.1950497",
+    "title": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025-2026).",
+    "titlePt": "From traditional to precise: advances in clinical application and laboratory medicine of sepsis biomarkers (2025-2026).",
+    "abstract": "Sepsis, precipitated by infection, leads to dysregulation of the host's immune response, culminating in potentially fatal organ dysfunction. It is characterized by insidious onset, rapid progression, and considerable heterogeneity. The global burden is profound, with many survivors experiencing enduring physical, cognitive, and psychological impairments. Biomarkers serve as quantitative and dynamic indicators of inflammatory response, endothelial damage, metabolic disturbances, and immune status, playing a pivotal role throughout early screening, differential diagnosis, targeted antimicrobial therapy, organ function monitoring, and prognostic stratification. They bridge pathological mechanisms with precise clinical decision-making. According to the 2026 Surviving Sepsis Campaign guidelines, sepsis is recognized as a comprehensive clinical diagnosis, and no single biomarker can independently confirm or exclude infection; all exhibit limitations in specificity and applicability across di",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43195409",
+    "authors": [
+      {
+        "name": "Yang Wang",
+        "affiliation": "Department of Intensive Care Unit, Zibo Central Hospital, Affiliated Hospital of Shandong Medical and Pharmaceutical University, Zibo, Shandong, China."
+      },
+      {
+        "name": "Chengjie Guo",
+        "affiliation": "Department of Clinical Laboratory, Zibo Central Hospital, Affiliated Hospital of Shandong Medical and Pharmaceutical University, Zibo, Shandong, China."
+      },
+      {
+        "name": "Wenqiang Chen",
+        "affiliation": "Department of Clinical Laboratory, Zibo Central Hospital, Affiliated Hospital of Shandong Medical and Pharmaceutical University, Zibo, Shandong, China."
+      },
+      {
+        "name": "Hongxia Wu",
+        "affiliation": "Department of Intensive Care Unit, Zibo Central Hospital, Affiliated Hospital of Shandong Medical and Pharmaceutical University, Zibo, Shandong, China."
+      }
+    ],
+    "journal": "Frontiers in medicine",
+    "publishedDate": "2026-12-16",
+    "fetchedDate": "2026-12-16",
+    "category": "Infectologia",
+    "tags": [
+      "cognitive",
+      "infection",
+      "sepsis",
+      "antimicrobial",
+      "gene"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: a6769191-17d4-42d0-ba15-8a5e0075d27a)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43190743",
     "pmid": "43190743",
     "doi": "10.1007/s00108-026-02213-2",
@@ -12211,127 +12340,5 @@
     "readTime": 11,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6qsY2M-2kFHot-a50dd12cd8ee983a\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: de2c987d-1604-4450-a066-45e2f06be90c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42932122",
-    "pmid": "42932122",
-    "doi": "10.1007/s12265-026-10860-x",
-    "title": "Admission Circulating microRNAs and Residual Congestion in Very Elderly Patients With Acute Decompensated Heart Failure: Associations With miR-223-3p and miR-423-5p.",
-    "titlePt": "Admission Circulating microRNAs and Residual Congestion in Very Elderly Patients With Acute Decompensated Heart Failure: Associations With miR-223-3p and miR-423-5p.",
-    "abstract": "MicroRNAs may provide information about decongestion in acute decompensated heart failure (ADHF). We examined associations with residual congestion and diuretic treatment intensity. In 145 adults with ADHF, seven admission serum miRNAs were quantified by RT-qPCR. Residual congestion at 48&#xa0;h required at least 2 of: VExUS score&#x2009;&#x2265;&#x2009;1, clinical congestion score&#x2009;&#x2265;&#x2009;3, or NT-proBNP ratio&#x2009;&#x2265;&#x2009;0.70. Logistic and robust log-linear models assessed residual congestion and intravenous loop-diuretic dose intensity. Residual congestion occurred in 69 patients (47.6%). In complete-case models (n&#x2009;=&#x2009;119), higher miR-223-3p expression was associated with lower odds (adjusted OR, 0.57; 95% CI, 0.36-0.91), whereas higher miR-423-5p expression was associated with higher odds (adjusted OR, 1.54; 95% CI, 1.00-2.38). Neither was independently associated with diuretic dose intensity. miR-223-3p showed the more consistent exploratory ",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42932122",
-    "authors": [
-      {
-        "name": "Amelia Campos-S&#xe1;enz de Santamar&#xed;a",
-        "affiliation": "Department of Medicine, School of Medicine, University of Zaragoza, Zaragoza, Spain."
-      },
-      {
-        "name": "Laura Mart&#xed;nez-Gimeno",
-        "affiliation": "Renal and Cardiovascular Pathophysiological Interactions (IFICAR), IIS Aragon, Zaragoza, Spain."
-      },
-      {
-        "name": "Laura Karla Esterellas-S&#xe1;nchez",
-        "affiliation": "Internal Medicine Department, Hospital Cl&#xed;nico Lozano Blesa, IIS Aragon, Zaragoza, Spain."
-      },
-      {
-        "name": "Marc G&#xf3;mez-Godos",
-        "affiliation": "Renal and Cardiovascular Pathophysiological Interactions (IFICAR), IIS Aragon, Zaragoza, Spain."
-      }
-    ],
-    "journal": "Journal of cardiovascular translational research",
-    "publishedDate": "2026-10-26",
-    "fetchedDate": "2026-10-27",
-    "category": "Cardiologia",
-    "tags": [
-      "heart",
-      "rna"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6qssaC-2kFHot-a50dd2c7dc6b5f12\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4ed302bd-91aa-497c-989e-2a27e2288fd0)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42930913",
-    "pmid": "42930913",
-    "doi": "10.3390/jcdd13100517",
-    "title": "Recurrence Rates and Outcomes After First Detected Atrial Fibrillation Episode in a Contemporary Hypertrophic Cardiomyopathy Center.",
-    "titlePt": "Recurrence Rates and Outcomes After First Detected Atrial Fibrillation Episode in a Contemporary Hypertrophic Cardiomyopathy Center.",
-    "abstract": "Atrial fibrillation (AF) is the most common sustained arrhythmia in hypertrophic cardiomyopathy (HCM), occurring in 20-25% of patients and associated with increased morbidity, stroke risk, and symptom burden. Despite this substantial clinical impact, the understanding of the short-term natural history of AF, including recurrence and the effectiveness of treatment strategies in HCM, remains poorly characterized. We assessed 2016 patients referred to Lahey Hospital and Medical Center for the diagnosis and subspecialty management of HCM, of whom 341 (17%) had a remote history of AF (&#x2265;5 years), and 149 (7%) had AF episodes initially detected between January 2020 and June 2025. These 149 patients were included in this retrospective analysis to allow comprehensive short-term assessment of AF recurrence, treatment interventions, and clinical outcomes from first detected AF utilizing contemporary treatments. AF was first detected at a median age of 63 years (IQR 54-70); 63% were male. M",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42930913",
-    "authors": [
-      {
-        "name": "Mauro Rogerio de Barros Wanderley",
-        "affiliation": "Internal Medicine Department, Lahey Hospital and Medical Center, Burlington, MA 01803, USA."
-      },
-      {
-        "name": "Martin S Maron",
-        "affiliation": "Hypertrophic Cardiomyopathy Center, Lahey Hospital and Medical Center, Burlington, MA 01803, USA."
-      },
-      {
-        "name": "Jonathan S Silver",
-        "affiliation": "Department of Electrophysiology, Lahey Hospital and Medical Center, Burlington, MA 01803, USA."
-      },
-      {
-        "name": "Paul Harnish",
-        "affiliation": "Department of Electrophysiology, Lahey Hospital and Medical Center, Burlington, MA 01803, USA."
-      }
-    ],
-    "journal": "Journal of cardiovascular development and disease",
-    "publishedDate": "2026-10-26",
-    "fetchedDate": "2026-10-27",
-    "category": "Cardiologia",
-    "tags": [
-      "atrial",
-      "stroke"
-    ],
-    "isHighlight": false,
-    "readTime": 10,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6qsxxf-2kFHot-a50dd3391ef35f12\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 3975bdc2-7956-4d88-88f7-3f4212f3a19a)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42803010",
-    "pmid": "42803010",
-    "doi": "10.1161/STROKEAHA.126.055666",
-    "title": "Current Evidence on Periprocedural Flat-Panel CT in Endovascular Stroke Treatment: A Systematic Review and Meta-Analysis.",
-    "titlePt": "Current Evidence on Periprocedural Flat-Panel CT in Endovascular Stroke Treatment: A Systematic Review and Meta-Analysis.",
-    "abstract": "Periprocedural flat-panel computed tomography (FPCT) may complement real-time decision-making during endovascular treatment for stroke. This study aims to summarize current evidence on diagnostic findings, prognostic associations, and clinical applications of periprocedural FPCT in the angiography suite. A systematic review and meta-analysis was preregistered (URL: https://www.crd.york.ac.uk/PROSPERO/; Unique identifier: CRD420251142156), conducted and reported according to MOOSE guidelines (Meta-Analysis of Observational Studies in Epidemiology). Medline, Embase, and Scopus were searched for studies published between January 2019 and September 2025 reporting on periprocedural FPCT in endovascular treatment patients (noncontrast FPCT, 3-dimensional-digital subtraction angiography/contrast-enhanced FPCT, or FPCT perfusion). Random-effects models were used to calculate pooled prevalences and odds ratios for associations with outcomes, primarily functional status assessed via the 90-day m",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42803010",
-    "authors": [
-      {
-        "name": "Lorenz Grunder",
-        "affiliation": "Department of Diagnostic and Interventional Neuroradiology, University Hospital Bern, Inselspital (L.G., P.C., D.O.W., A.M., J.G., E.P., T.D., J.K.), University of Bern, Switzerland."
-      },
-      {
-        "name": "Petra Cimflova",
-        "affiliation": "Department of Diagnostic and Interventional Neuroradiology, University Hospital Bern, Inselspital (L.G., P.C., D.O.W., A.M., J.G., E.P., T.D., J.K.), University of Bern, Switzerland."
-      },
-      {
-        "name": "Matthew M Zidan",
-        "affiliation": "Department of Diagnostic and Interventional Neuroradiology, University Hospital Bonn, Germany (M.M.Z., F. Dorn)."
-      },
-      {
-        "name": "Jeremy Hofmeister",
-        "affiliation": "Division of Neuroradiology, Geneva University Hospitals, Switzerland (J.H.)."
-      }
-    ],
-    "journal": "Stroke",
-    "publishedDate": "2026-10-26",
-    "fetchedDate": "2026-10-27",
-    "category": "Neurologia",
-    "tags": [
-      "stroke"
-    ],
-    "isHighlight": false,
-    "readTime": 5,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6qt4kT-2kFHot-a50dd3b2ae24d5d0\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 95e79a4d-8027-458c-a458-ac6b11b118b0)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
