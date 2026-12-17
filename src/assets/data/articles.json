@@ -1,5 +1,88 @@
 [
   {
+    "id": "pubmed-43197428",
+    "pmid": "43197428",
+    "doi": "10.1001/jamacardio.2026.5721",
+    "title": "Physical Activity and Cardiovascular Disease in Older Women: The WHISH Randomized Clinical Trial.",
+    "titlePt": "Physical Activity and Cardiovascular Disease in Older Women: The WHISH Randomized Clinical Trial.",
+    "abstract": "Physical inactivity and sedentary behavior are associated with increased cardiovascular disease (CVD). To the authors' knowledge, no randomized clinical trial has tested whether increasing walking and/or decreasing sitting reduces incident CVD in older adults. To test the safety and efficacy of a pragmatic, scalable intervention designed to increase physical activity and reduce sitting time in older women. The randomized consent design assigned participants (1:1) to a remotely delivered, light-touch physical activity intervention or to a usual activity comparison group. Proportional hazard models, stratified by age tertile, census region, and outcomes collection method, were used to compare outcomes. This trial included a community-dwelling cohort within the nationwide Women's Health Initiative Extension Study (WHI-ES). Participants aged 66 to 99 years without known dementia or self-reported inability to walk at randomization were included in this analysis. Study data were analyzed fro",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43197428",
+    "authors": [
+      {
+        "name": "Marcia L Stefanick",
+        "affiliation": "Department of Medicine (Stanford Prevention Research Center), School of Medicine, Stanford University, Stanford, California."
+      },
+      {
+        "name": "Michael J LaMonte",
+        "affiliation": "Department of Obstetrics and Gynecology, School of Medine, Stanford University, Stanford, California."
+      },
+      {
+        "name": "Mark A Hlatky",
+        "affiliation": "Department of Epidemiology, State University of New York at Buffalo, Buffalo."
+      },
+      {
+        "name": "Joseph C Larson",
+        "affiliation": "Department of Health Policy and Department of Medicine, School of Medicine, Stanford University, Stanford, California."
+      }
+    ],
+    "journal": "JAMA cardiology",
+    "publishedDate": "2026-12-16",
+    "fetchedDate": "2026-12-17",
+    "category": "Cardiologia",
+    "tags": [
+      "cardiovascular",
+      "dementia",
+      "clinical trial"
+    ],
+    "isHighlight": false,
+    "readTime": 10,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: bc948756-84f9-4e07-b3a7-88ed0119ccbe)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43197424",
+    "pmid": "43197424",
+    "doi": "10.1001/jamacardio.2026.5737",
+    "title": "Catheter Ablation for Asymptomatic Atrial Fibrillation: The ASYM Randomized Clinical Trial.",
+    "titlePt": "Catheter Ablation for Asymptomatic Atrial Fibrillation: The ASYM Randomized Clinical Trial.",
+    "abstract": "Prospective data on the efficacy and safety of catheter ablation for asymptomatic atrial fibrillation are limited. To evaluate the efficacy and safety of catheter ablation compared with conventional treatment in patients with asymptomatic atrial fibrillation. This prospective, multicenter, open-label, controlled, randomized, superiority clinical trial was conducted to evaluate the efficacy and safety of catheter ablation for asymptomatic atrial fibrillation. Patients with asymptomatic atrial fibrillation were randomly assigned to either catheter ablation (ablation group) or conventional treatment without catheter ablation (nonablation group) with a 1:1 allocation. The study took place at 8 centers in Japan from June 2022 to June 2025. In the ablation group, pulmonary vein isolation was mandatory. In the nonablation group, patients received conventional medical management based on shared decision-making. The primary end point was the occurrence of atrial tachyarrhythmias at 1 year with ",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43197424",
+    "authors": [
+      {
+        "name": "Koji Miyamoto",
+        "affiliation": "Department of Cardiovascular Medicine, National Cerebral and Cardiovascular Center, Suita, Japan."
+      },
+      {
+        "name": "Koshiro Kanaoka",
+        "affiliation": "Department of Medical and Health Information Management, Open Innovation Center, National Cerebral and Cardiovascular Center, Suita, Japan."
+      },
+      {
+        "name": "Shunsuke Kawai",
+        "affiliation": "Division of Cardiology, Fukuoka Red Cross Hospital, Fukuoka, Japan."
+      },
+      {
+        "name": "Masaki Tokutome",
+        "affiliation": "Division of Cardiology, Fukuoka Red Cross Hospital, Fukuoka, Japan."
+      }
+    ],
+    "journal": "JAMA cardiology",
+    "publishedDate": "2026-12-16",
+    "fetchedDate": "2026-12-17",
+    "category": "Cardiologia",
+    "tags": [
+      "atrial",
+      "clinical trial"
+    ],
+    "isHighlight": false,
+    "readTime": 11,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: fee271e4-bd3e-4972-9b37-abdffcd53ee8)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43197010",
     "pmid": "43197010",
     "doi": "10.2196/107050",
@@ -12262,85 +12345,5 @@
     "readTime": 11,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6waWYw-2kFHot-a513f9c37e4da1e9\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4f6f3cc9-a22f-4959-8d00-4214efe9374a)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42938782",
-    "pmid": "42938782",
-    "doi": "10.3390/antibiotics15101042",
-    "title": "Procalcitonin-Informed Decision-Making in Abdominal and Emergency Surgery: A WSES Position Paper.",
-    "titlePt": "Procalcitonin-Informed Decision-Making in Abdominal and Emergency Surgery: A WSES Position Paper.",
-    "abstract": "Background: Procalcitonin (PCT) may support decision-making in abdominal and emergency surgery when infection is difficult to distinguish from non-infectious inflammation. Its interpretation remains challenging because clinical settings, sampling schedules, and proposed thresholds vary. This WSES position paper examines the evidence across six clinical scenarios to provide a practical framework for PCT-informed decision-making. Methods: A structured literature review covering January 1980 to December 2025, with targeted updates through August 2026, informed six PICO-based clinical questions. Evidence appraisal drew on selected GRADE domains, including consistency, directness, and precision. Recommendations were developed through iterative expert review and consensus. Results: The panel formulated six conditional recommendations addressing intra-abdominal infection diagnosis, antibiotic discontinuation after source control, suspected source-control failure, infected pancreatic necrosis,",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42938782",
-    "authors": [
-      {
-        "name": "Fausto Catena",
-        "affiliation": "World Society of Emergency Surgery, Institute for Research in Emergency General Surgery (IREGS), Via Cracovia 23, 40139 Bologna, Italy."
-      },
-      {
-        "name": "Belinda De Simone",
-        "affiliation": "Department of Emergency and General Minimally Invasive Surgery, Level I Trauma Center, Bufalini Hospital, AUSL Romagna, Viale Ghirotti 286, 47521 Cesena, Italy."
-      },
-      {
-        "name": "Igor A Kryvoruchko",
-        "affiliation": "Department of Theoretical and Applied Sciences, eCampus University, Novedrate, 22060 Como, Italy."
-      },
-      {
-        "name": "Salomone Di Saverio",
-        "affiliation": "Department of Surgery No. 2, Kharkiv National Medical University, 61022 Kharkiv, Ukraine."
-      }
-    ],
-    "journal": "Antibiotics (Basel, Switzerland)",
-    "publishedDate": "2026-10-27",
-    "fetchedDate": "2026-10-27",
-    "category": "Infectologia",
-    "tags": [
-      "infection"
-    ],
-    "isHighlight": false,
-    "readTime": 11,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6waZf9-2kFHot-a513fa04cc284c9d\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 5c4ab014-88fd-4029-9c0e-cecec13054b7)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42942339",
-    "pmid": "42942339",
-    "doi": "10.3390/life16101753",
-    "title": "Procalcitonin in Acute Pancreatitis: Diagnostic Utility for Differentiating Infected from Sterile Pancreatic Necrosis.",
-    "titlePt": "Procalcitonin in Acute Pancreatitis: Diagnostic Utility for Differentiating Infected from Sterile Pancreatic Necrosis.",
-    "abstract": "Acute pancreatitis (AP) is an acute inflammatory disorder of the pancreas that disrupts its normal function and often requires hospitalization because of severe abdominal pain. While most patients recover without major complications, some develop pancreatic necrosis, infected pancreatic necrosis (IPN), persistent organ failure, and other severe complications associated with increased morbidity and mortality. A key clinical challenge is distinguishing infected pancreatic necrosis from sterile pancreatic inflammation, as delayed or inaccurate diagnosis may result in inappropriate antibiotic use and poorer clinical outcomes. This review aimed to evaluate the diagnostic and prognostic utility of procalcitonin (PCT) in differentiating infected pancreatic necrosis from sterile inflammation and to assess its role in supporting antimicrobial decision-making in patients with AP. A structured narrative literature review was conducted using PubMed, Embase, Scopus, and Web of Science to identify E",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42942339",
-    "authors": [
-      {
-        "name": "Geetha Kandasamy",
-        "affiliation": "Department of Clinical Pharmacy, College of Pharmacy, King Khalid University, Abha 61421, Saudi Arabia."
-      },
-      {
-        "name": "Lavanya Selvaraj",
-        "affiliation": "Department of Pharmacy Practice, PSG College of Pharmacy, Peelamedu, Coimbatore 641004, Tamil Nadu, India."
-      },
-      {
-        "name": "Yashvi Ambrish Pathak",
-        "affiliation": "Department of Pharmacy Practice, PSG College of Pharmacy, Peelamedu, Coimbatore 641004, Tamil Nadu, India."
-      },
-      {
-        "name": "Sangavi Anandan",
-        "affiliation": "Department of Pharmacy Practice, PSG College of Pharmacy, Peelamedu, Coimbatore 641004, Tamil Nadu, India."
-      }
-    ],
-    "journal": "Life (Basel, Switzerland)",
-    "publishedDate": "2026-10-27",
-    "fetchedDate": "2026-10-27",
-    "category": "Infectologia",
-    "tags": [
-      "antimicrobial"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6wacKs-2kFHot-a513fa3cf9aba1e9\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 2810a091-e4d5-4711-93b4-681fef6dc453)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
