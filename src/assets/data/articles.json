@@ -1,5 +1,80 @@
 [
   {
+    "id": "pubmed-43203084",
+    "pmid": "43203084",
+    "doi": "10.1590/1806-9282.20261135",
+    "title": "Polycystic ovary syndrome phenotypes and metabolic characteristics in infertile women attending a tertiary assisted reproductive technology center in the Aegean Region.",
+    "titlePt": "Polycystic ovary syndrome phenotypes and metabolic characteristics in infertile women attending a tertiary assisted reproductive technology center in the Aegean Region.",
+    "abstract": "The objective of this study was to determine the distribution of Rotterdam-defined polycystic ovary syndrome phenotypes and compare their clinical, hormonal, and metabolic characteristics among infertile women attending a tertiary assisted reproductive technology center in the Aegean Region of T&#xfc;rkiye. Factors associated with metabolic syndrome were also evaluated using multivariable analysis. This retrospective cross-sectional study included 490 infertile women with polycystic ovary syndrome attending a single tertiary assisted reproductive technology center between January 2020 and December 2025. Participants were classified into four Rotterdam phenotypes (A-D). Clinical, hormonal, and metabolic parameters were compared using one-way analysis of variance or Pearson's chi-square test. Independent factors associated with metabolic syndrome were assessed using multivariable logistic regression. Phenotype A was most prevalent (48.2%), followed by C (21.8%), D (17.3%), and B (12.7%).",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43203084",
+    "authors": [
+      {
+        "name": "Ufuk Atl&#x131;han",
+        "affiliation": "Izmir Buca Seyfi Demirsoy Training and Research Hospital - &#x130;zmir, T&#xfc;rkiye."
+      },
+      {
+        "name": "Mehmet Emre Peker",
+        "affiliation": "Manisa Merkezefendi State Hospital - Manisa, T&#xfc;rkiye."
+      },
+      {
+        "name": "Can Ata",
+        "affiliation": "Izmir Buca Seyfi Demirsoy Training and Research Hospital - &#x130;zmir, T&#xfc;rkiye."
+      }
+    ],
+    "journal": "Revista da Associacao Medica Brasileira (1992)",
+    "publishedDate": "2026-12-17",
+    "fetchedDate": "2026-12-17",
+    "category": "Endocrinologia",
+    "tags": [
+      "metabolic"
+    ],
+    "isHighlight": false,
+    "readTime": 8,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: b3d6068a-c57c-4c79-9610-239325c077b6)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-40304146",
+    "pmid": "40304146",
+    "doi": "10.4274/jcrpe.galenos.2025.2024-11-11",
+    "title": "Associaion Between Circulating Amino Acids and Childhood Obesity: A Systematic Review and Meta-Analysis.",
+    "titlePt": "Associaion Between Circulating Amino Acids and Childhood Obesity: A Systematic Review and Meta-Analysis.",
+    "abstract": "The aim of this systematic review and meta-analysis was to synthesize the existing recent literature to clarify the role of amino acids (AAs) as potential indicators or contributors to childhood obesity. The study followed the PRISMA 2020 guidelines. A comprehensive search was conducted across multiple electronic databases, including PubMed, Cochrane Library, Embase, Web of Science, Google Scholar, Semantic Scholar, and ResearchRabbit, using relevant keywords such as &#x201c;childhood obesity,&#x201d; &#x201c;amino acids,&#x201d; and &#x201c;branched-chain amino acids (BCAAs)&#x201d;. Heterogeneity among studies was assessed using the chi-square test and the I2 statistic. Publication bias was evaluated using funnel plots and Egger&#x2019;s test. Five studies involving a total of 1,229 participants met the inclusion criteria. A significant association was observed between AA levels and obesity in children. Specifically, glutamine was inversely associated with obesity [standardized mean ",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/40304146",
+    "authors": [
+      {
+        "name": "Yingli Si",
+        "affiliation": "Shandong Provincial Third Hospital, Department of Pediatrics, Jinan City, China"
+      },
+      {
+        "name": "Tingting Zhang",
+        "affiliation": "Shandong Provincial Third Hospital, Department of Pediatrics, Jinan City, China"
+      },
+      {
+        "name": "Xiangyu Wang",
+        "affiliation": "Shandong Provincial Third Hospital, Department of Pediatrics, Jinan City, China"
+      }
+    ],
+    "journal": "Journal of clinical research in pediatric endocrinology",
+    "publishedDate": "2026-12-17",
+    "fetchedDate": "2026-12-17",
+    "category": "Pediatria",
+    "tags": [
+      "gene",
+      "children",
+      "childhood",
+      "obesity"
+    ],
+    "isHighlight": false,
+    "readTime": 8,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 97425951-8d0d-4416-b373-c74501c068e3)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43198900",
     "pmid": "43198900",
     "doi": "10.1016/j.neuropharm.2026.111315",
@@ -12261,88 +12336,5 @@
     "readTime": 7,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p731AzK-2kFHot-a519d4a778c2c70a\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: d4b6e2c1-0e85-4ec5-9237-91ea28ac0657)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42946127",
-    "pmid": "42946127",
-    "doi": "10.1002/pds.70517",
-    "title": "Semaglutide and Panic Attacks: Active-Comparator Disproportionality Analysis, Temporal Assessment of Notoriety Bias and Evidence Triangulation in Post-Marketing Pharmacovigilance.",
-    "titlePt": "Semaglutide and Panic Attacks: Active-Comparator Disproportionality Analysis, Temporal Assessment of Notoriety Bias and Evidence Triangulation in Post-Marketing Pharmacovigilance.",
-    "abstract": "To evaluate how confounding by indication and notoriety bias shape the apparent semaglutide-panic attack signal in the FDA Adverse Event Reporting System (FAERS) and to interpret this signal using an evidence-triangulation framework integrating randomized and observational studies. We conducted an active-comparator restricted disproportionality analysis of FAERS (2018Q1-2024Q4), including individual case safety reports in which semaglutide, dulaglutide or empagliflozin was the primary suspect drug. Panic attack was identified using the MedDRA preferred term. Crude and adjusted reporting odds ratios (RORs, aRORs) with 95% confidence intervals (CIs) were estimated using logistic regression, adjusting for age, sex and indication (Type 2 diabetes, obesity/weight management). Notoriety bias was assessed using prespecified temporal analyses (analyses restricted to reports received before July 1, 2023 and a drug-by-period comparison of 2018-2022 with 2023-2024) and reporting proportions per 1",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42946127",
-    "authors": [
-      {
-        "name": "Ben Melamed",
-        "affiliation": "Department of Physiology and Pharmacology, Western University, London, Ontario, Canada."
-      },
-      {
-        "name": "Mahak Parsi-Zahabi",
-        "affiliation": "Department of Physiology and Pharmacology, Western University, London, Ontario, Canada."
-      },
-      {
-        "name": "Mohammad Ali Omrani",
-        "affiliation": "Department of Physiology and Pharmacology, Western University, London, Ontario, Canada."
-      },
-      {
-        "name": "Bala Swetha Baskaran",
-        "affiliation": "Department of Physiology and Pharmacology, Western University, London, Ontario, Canada."
-      }
-    ],
-    "journal": "Pharmacoepidemiology and drug safety",
-    "publishedDate": "2026-10-27",
-    "fetchedDate": "2026-10-28",
-    "category": "Endocrinologia",
-    "tags": [
-      "drug",
-      "diabetes",
-      "obesity"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p72gcqH-2kFHot-a5197c4528a4a207\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: ac6d8de8-797a-4c15-83fd-289182375462)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42946423",
-    "pmid": "42946423",
-    "doi": "10.21873/anticanres.18464",
-    "title": "Association of Recurrence-free Interval With Survival After Recurrence in Gastric Cancer: A Multicenter Retrospective Study.",
-    "titlePt": "Association of Recurrence-free Interval With Survival After Recurrence in Gastric Cancer: A Multicenter Retrospective Study.",
-    "abstract": "The prognostic significance of recurrence-free interval (RFI) after gastrectomy in patients with gastric cancer (GC) remains unclear, and previous studies have reported inconsistent associations between the timing of recurrence and survival after recurrence. This study evaluated the association of RFI with post-recurrence overall survival (OS) and recurrence patterns in patients receiving first-line chemotherapy for recurrent GC. This multicenter retrospective study included 190 patients who underwent R0 gastrectomy and subsequently received first-line chemotherapy for recurrence between January 2015 and September 2025. RFI was analyzed as a log-transformed continuous variable and its association with post-recurrence OS was evaluated using multivariable Cox regression and restricted cubic spline models. Patients were classified into three groups according to RFI (&lt;6, 6-12, and &#x2265;12 months) for descriptive analyses of patient characteristics and recurrence patterns. The prevale",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42946423",
-    "authors": [
-      {
-        "name": "Shota Shimizu",
-        "affiliation": "Division of Gastrointestinal and Pediatric Surgery, Department of Surgery, School of Medicine, Tottori University Faculty of Medicine, Yonago, Japan; s.shimizu@tottori-u.ac.jp."
-      },
-      {
-        "name": "Tomoyuki Matsunaga",
-        "affiliation": "Division of Gastrointestinal and Pediatric Surgery, Department of Surgery, School of Medicine, Tottori University Faculty of Medicine, Yonago, Japan."
-      },
-      {
-        "name": "Sadamu Takahashi",
-        "affiliation": "National Hospital Organization, Hamada Medical Center, Hamada, Japan."
-      },
-      {
-        "name": "Hirohiko Kuroda",
-        "affiliation": "Department of Surgery, Japanese Red Cross Masuda Hospital, Masuda, Japan."
-      }
-    ],
-    "journal": "Anticancer research",
-    "publishedDate": "2026-10-27",
-    "fetchedDate": "2026-10-28",
-    "category": "Oncologia",
-    "tags": [
-      "cancer",
-      "chemotherapy"
-    ],
-    "isHighlight": false,
-    "readTime": 10,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p72hEsP-2kFHot-a5197f3ab9ae4cba\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: ebe38ed8-46e1-4ba3-bbb0-2f4977acf1db)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
