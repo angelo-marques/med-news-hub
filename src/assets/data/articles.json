@@ -1,5 +1,47 @@
 [
   {
+    "id": "pubmed-43199668",
+    "pmid": "43199668",
+    "doi": "10.1007/s00467-026-07645-4",
+    "title": "ANCA-negative and ANCA-positive pediatric pauci-immune glomerulonephritis: clinical features and kidney outcomes.",
+    "titlePt": "ANCA-negative and ANCA-positive pediatric pauci-immune glomerulonephritis: clinical features and kidney outcomes.",
+    "abstract": "Pauci-immune necrotizing and crescentic glomerulonephritis (NCGN) is a rare but serious cause of kidney injury in children, and pediatric data on ANCA-negative pauci-immune NCGN particularly remain limited. We compared the clinical, laboratory, histopathological, treatment-related, and kidney outcome characteristics of children with ANCA-negative and ANCA-positive pauci-immune NCGN. This multicenter cohort study included children with biopsy-proven pauci-immune NCGN. Patients were grouped by ANCA status. Twenty-one patients were included; 14 (66.7%) were ANCA-negative, and 7 (33.3%) were ANCA-positive. The median age at diagnosis was 12 years, and 12 patients (57.1%) were female. ANCA-positive patients had numerically lower eGFR at presentation than ANCA-negative patients (23.3 vs. 52.3&#x2009;mL/min/1.73&#x2009;m2; p&#x2009;=&#x2009;0.823). Crescent formation was numerically more extensive in ANCA-positive patients, whereas endocapillary hypercellularity was observed only in ANCA-nega",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43199668",
+    "authors": [
+      {
+        "name": "Deniz Karapolat Sarali",
+        "affiliation": "Department of Pediatrics, Faculty of Medicine, Hacettepe University, Ankara, T&#xfc;rkiye."
+      },
+      {
+        "name": "Bora Gulhan",
+        "affiliation": "Division of Pediatric Nephrology, Department of Pediatrics, Faculty of Medicine, Hacettepe University, Ankara, T&#xfc;rkiye."
+      },
+      {
+        "name": "Diclehan Orhan",
+        "affiliation": "Department of Pathology, Faculty of Medicine, Hacettepe University, Ankara, T&#xfc;rkiye."
+      },
+      {
+        "name": "Evra Celikkaya",
+        "affiliation": "Department of Pediatric Nephrology, Ankara Etlik City Hospital, Ankara, T&#xfc;rkiye."
+      }
+    ],
+    "journal": "Pediatric nephrology (Berlin, Germany)",
+    "publishedDate": "2026-12-16",
+    "fetchedDate": "2026-12-17",
+    "category": "Pediatria",
+    "tags": [
+      "pediatric",
+      "children",
+      "immune"
+    ],
+    "isHighlight": false,
+    "readTime": 5,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: abe311aa-1ca3-49bc-beae-9954a7a49f2f)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43126172",
     "pmid": "43126172",
     "doi": "10.1016/S2215-0366(26)00335-4",
@@ -12301,47 +12343,5 @@
     "readTime": 9,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6wZdXb-2kFHot-a513f5924fd8a1f7\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: e52c808c-87df-4991-8ed5-d1633865af6c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42935495",
-    "pmid": "42935495",
-    "doi": "10.1016/j.ahjo.2026.100929",
-    "title": "Comparative risk assessment of cardiovascular and kidney outcomes in patients with type 2 diabetes using cystatin C and creatinine in DECLARE-TIMI 58.",
-    "titlePt": "Comparative risk assessment of cardiovascular and kidney outcomes in patients with type 2 diabetes using cystatin C and creatinine in DECLARE-TIMI 58.",
-    "abstract": "The relationship between cystatin C and cardiovascular and kidney outcomes is not well explored in individuals with type 2 diabetes (T2D) and normal or mild kidney dysfunction. This nested prospective biomarker study included patients enrolled in DECLARE-TIMI 58. Participants were categorized into quartiles of CysC/creatinine and eGFRCysC/eGFRCr and classified according to Kidney Disease Improving Global Outcomes (KDIGO) risk categories. Hazard ratios were estimated for a composite of cardiovascular death and hospitalization for heart failure (CVD/HHF), major adverse cardiovascular events (MACE), and a kidney-specific composite outcome (persistent &#x2265;40% decrease in eGFR, end-stage renal disease, or renal death). Among 1899 placebo-treated patients, higher baseline CysC was associated with higher risk for CVD/HHF, MACE, and the kidney-specific composite outcome. A gradient of risk across quartiles was observed for CVD/HHF [Q4 v Q1: 1.33 (0.98-1.80), p-trend&#xa0;=&#xa0;0.016]; MAC",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42935495",
-    "authors": [
-      {
-        "name": "Andre M Small",
-        "affiliation": "Department of Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA."
-      },
-      {
-        "name": "David D Berg",
-        "affiliation": "TIMI Study Group, Cardiovascular Division, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA."
-      },
-      {
-        "name": "Itamar Raz",
-        "affiliation": "The Diabetes Unit, Department of Endocrinology and Metabolism, Hadassah Medical Center, Hebrew University of Jerusalem, The Faculty of Medicine, Jerusalem, Israel."
-      },
-      {
-        "name": "Petr Jarolim",
-        "affiliation": "Department of Pathology, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA."
-      }
-    ],
-    "journal": "American heart journal plus : cardiology research and practice",
-    "publishedDate": "2026-10-27",
-    "fetchedDate": "2026-10-27",
-    "category": "Cardiologia",
-    "tags": [
-      "cardiovascular",
-      "heart",
-      "diabetes"
-    ],
-    "isHighlight": false,
-    "readTime": 5,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6wZpsX-2kFHot-a513f6817ba5510e\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 2c31c1bf-9374-4bf1-a9d0-7f30d5feb5c6)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
