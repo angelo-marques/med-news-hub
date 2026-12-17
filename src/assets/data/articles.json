@@ -1,5 +1,90 @@
 [
   {
+    "id": "pubmed-43198900",
+    "pmid": "43198900",
+    "doi": "10.1016/j.neuropharm.2026.111315",
+    "title": "Short-Chain Fatty Acids Ameliorate Motor Deficits and Modulate Colonic Nrf2 and Ferroptosis-Associated Markers in MPTP-Treated Mice.",
+    "titlePt": "Short-Chain Fatty Acids Ameliorate Motor Deficits and Modulate Colonic Nrf2 and Ferroptosis-Associated Markers in MPTP-Treated Mice.",
+    "abstract": "Parkinson's disease (PD) is a progressive synucleinopathy wherein dopaminergic neuronal degeneration is propelled by a confluence of factors, including oxidative stress, aberrant iron metabolism, and &#x3b1;-synuclein pathology. Short-chain fatty acids (SCFAs), principal regulatory metabolites of gut microbial origin, exert antioxidant effects in peripheral tissues partly via nuclear factor erythroid 2-related factor 2 (Nrf2), but their role in intestinal Nrf2 signaling and ferroptosis in PD has yet to be elucidated. Male C57BL/6J mice (8 weeks old, weighing 20-25 g) received 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP) to establish a Parkinson's disease model. The animals were divided into five groups: control, MPTP, MPTP+SCFAs, MPTP+SCFAs+Vehicle, and MPTP+SCFAs+ML385. A mixture of acetate, propionate and butyrate (1:1:1, 300 mg/kg, oral gavage) markedly improved motor performance, preserved nigrostriatal TH immunoreactivity and reduced systemic and colonic inflammation compar",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43198900",
+    "authors": [
+      {
+        "name": "Jiali Li",
+        "affiliation": "Laboratory of Tissue and Cell Biology, Experimental Teaching and Management Center, Chongqing Medical University, Chongqing 400016, China; College of First Clinical, Chongqing Medical University, Chongqing 400016, China."
+      },
+      {
+        "name": "Weiqi Li",
+        "affiliation": "Laboratory of Tissue and Cell Biology, Experimental Teaching and Management Center, Chongqing Medical University, Chongqing 400016, China; College of First Clinical, Chongqing Medical University, Chongqing 400016, China."
+      },
+      {
+        "name": "Wenzhe Hu",
+        "affiliation": "Laboratory of Tissue and Cell Biology, Experimental Teaching and Management Center, Chongqing Medical University, Chongqing 400016, China; International Medical College, Chongqing Medical University, Chongqing 400016, China."
+      },
+      {
+        "name": "Lulu Liu",
+        "affiliation": "Laboratory of Tissue and Cell Biology, Experimental Teaching and Management Center, Chongqing Medical University, Chongqing 400016, China; College of First Clinical, Chongqing Medical University, Chongqing 400016, China."
+      }
+    ],
+    "journal": "Neuropharmacology",
+    "publishedDate": "2026-12-16",
+    "fetchedDate": "2026-12-17",
+    "category": "Neurologia",
+    "tags": [
+      "parkinson",
+      "gene"
+    ],
+    "isHighlight": false,
+    "readTime": 11,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: b779ec68-cf2f-46a4-bf1b-2c008f421f56)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43199793",
+    "pmid": "43199793",
+    "doi": "10.1093/oncolo/oyag488",
+    "title": "Treatment Sequencing in Advanced Biliary Tract Cancer: A Real-World Analysis of Second- and Third-Line Therapy and Genomic Landscape.",
+    "titlePt": "Treatment Sequencing in Advanced Biliary Tract Cancer: A Real-World Analysis of Second- and Third-Line Therapy and Genomic Landscape.",
+    "abstract": "Biliary tract cancers (BTC) have limited treatment options beyond first-line therapy, and optimal sequencing in the context of an evolving molecular landscape remains unclear. We analyzed real-world treatment patterns and outcomes across multiple therapy lines in a molecularly characterized BTC cohort. We conducted a retrospective analysis of BTC patients treated at five Austrian centers and one German comprehensive cancer center between 2015 and 2025. Genomic variants were assessed using DNA-, RNA-based or combined platforms. Progression-free survival (PFS) and overall survival (OS) were correlated with second- and third-line therapies using log-rank tests and Cox regression. From a cohort of 493 patients with available molecular characterization, 178 received at least three systemic treatment lines in the palliative setting. For second line (2L) 62 (34,8%) patients received FOLFIRI, 42 (24,2%) FOLFOX and 25 (14%) patients targeted therapies. Third-line (3L) therapy included FOLFIRI i",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43199793",
+    "authors": [
+      {
+        "name": "I A Mavroeidi",
+        "affiliation": "Department of Medical Oncology, West German Cancer Center, University Hospital Essen, Germany."
+      },
+      {
+        "name": "H Windhager",
+        "affiliation": "German Cancer Consortium (DKTK), partner site Essen, a partnership between German Cancer Research Center (DKFZ) and University Hospital Essen, Germany."
+      },
+      {
+        "name": "I Pretzell",
+        "affiliation": "Bridge Institute of Experimental Tumor Therapy (BIT) and Division of Solid Tumor Translational Oncology (DKTK), West German Cancer Center, University Hospital Essen, University of Duisburg-Essen, Essen, Germany."
+      },
+      {
+        "name": "H Taghizadeh",
+        "affiliation": "Department of Internal Medicine I for Hematology with Stem Cell Transplantation, Hemostaseology, and Medical Oncology, Ordensklinikum Linz, Austria."
+      }
+    ],
+    "journal": "The oncologist",
+    "publishedDate": "2026-12-16",
+    "fetchedDate": "2026-12-17",
+    "category": "Genômica",
+    "tags": [
+      "cancer",
+      "genomic",
+      "dna",
+      "rna",
+      "sequencing"
+    ],
+    "isHighlight": false,
+    "readTime": 9,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 97d20e54-7d68-48c9-b032-fb8fa7d61004)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43199668",
     "pmid": "43199668",
     "doi": "10.1007/s00467-026-07645-4",
@@ -12259,89 +12344,5 @@
     "readTime": 10,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p72hEsP-2kFHot-a5197f3ab9ae4cba\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: ebe38ed8-46e1-4ba3-bbb0-2f4977acf1db)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42946427",
-    "pmid": "42946427",
-    "doi": "10.21873/anticanres.18428",
-    "title": "Functional Health Illiteracy in Cancer Patients and Caregivers in the Era of Precision Medicine and Immunotherapy: A Narrative Review.",
-    "titlePt": "Functional Health Illiteracy in Cancer Patients and Caregivers in the Era of Precision Medicine and Immunotherapy: A Narrative Review.",
-    "abstract": "Functional health illiteracy is a significant barrier to equitable cancer care for patients and caregivers, a challenge that is exacerbated by precision medicine and immunotherapy. This review article aimed at synthesizing current evidence on functional health illiteracy among cancer patients and caregivers and examines its interaction with the demands of precision medicine and immunotherapy. The article also outlines practical strategies to mitigate the impact of health illiteracy on therapy adherence, decision-making, and clinical outcomes. Articles published between 2010 and 2025 were identified through searches of PubMed, CINAHL, and PsycINFO. Policy reports from the National Cancer Institute, the Institute of Medicine, and the American Society of Clinical Oncology were also included to provide contextual background. Consistency in article selection was assessed using the K coefficient. Approximately 36-50% of cancer patients were found to be unable to effectively use health inform",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42946427",
-    "authors": [
-      {
-        "name": "Vittorio Gebbia",
-        "affiliation": "Chair of Medical Oncology, Department of Medicine and Surgery, Kore University of Enna, Enna, Italy; vittorio.gebbia@unikore.it."
-      },
-      {
-        "name": "Alessandro DE Lisi",
-        "affiliation": "Medical Oncology Unit, CdC Torina, Palermo, Italy."
-      },
-      {
-        "name": "Alessia Passanisi",
-        "affiliation": "Samot - Society for Assistance to Terminally Ill Cancer Patients, Palermo, Italy."
-      },
-      {
-        "name": "Fabrizio Scrima",
-        "affiliation": "Chair of Psychology, Kore University of Enna, Enna, Italy."
-      }
-    ],
-    "journal": "Anticancer research",
-    "publishedDate": "2026-10-27",
-    "fetchedDate": "2026-10-28",
-    "category": "Oncologia",
-    "tags": [
-      "cancer",
-      "oncology",
-      "immunotherapy"
-    ],
-    "isHighlight": false,
-    "readTime": 11,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6zeuFL-2kFHot-a5174b87385e85c0\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 752d0042-e8df-4573-b6b6-30016e2948ae)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42938906",
-    "pmid": "42938906",
-    "doi": "10.3390/cancers18203374",
-    "title": "Longitudinal Flow Cytometric Profiling of CAR-T and Endogenous T Cells Following CD19 CAR-T Therapy.",
-    "titlePt": "Longitudinal Flow Cytometric Profiling of CAR-T and Endogenous T Cells Following CD19 CAR-T Therapy.",
-    "abstract": "Background/Objectives: Longitudinal monitoring after CD19-directed chimeric antigen receptor (CAR) T-cell therapy primarily focuses on CAR-T-cell expansion. However, comprehensive immunophenotypic characterization of both CAR-T and endogenous T cells remains limited. We investigated longitudinal immune dynamics following tisagenlecleucel treatment using multiparameter flow cytometry. Methods: Nineteen patients with relapsed or refractory B-cell malignancies (11 diffuse large B-cell lymphoma and eight B-cell acute lymphoblastic leukemia) receiving tisagenlecleucel were prospectively enrolled. Serial peripheral blood samples collected during the first 28 days after infusion were analyzed for CAR-T-cell kinetics, differentiation status, activation and exhaustion marker expression, longitudinal phenotypic changes, as well as associations with treatment response and immune-related toxicities. Results: CAR-T-cell expansion predominantly peaked on day 7 after infusion. However, in several pat",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42938906",
-    "authors": [
-      {
-        "name": "Sungyu Jee",
-        "affiliation": "Department of Laboratory Medicine, Seoul St. Mary's Hospital, College of Medicine, The Catholic University of Korea, Seoul 06591, Republic of Korea."
-      },
-      {
-        "name": "Taewon Kang",
-        "affiliation": "Department of Medical and Biological Sciences, Songeui Campus, The Catholic University of Korea, Seoul 06591, Republic of Korea."
-      },
-      {
-        "name": "Hyunjoo Bae",
-        "affiliation": "Department of Medical and Biological Sciences, Songeui Campus, The Catholic University of Korea, Seoul 06591, Republic of Korea."
-      },
-      {
-        "name": "Takho Kang",
-        "affiliation": "Department of Laboratory Medicine, Seoul St. Mary's Hospital, College of Medicine, The Catholic University of Korea, Seoul 06591, Republic of Korea."
-      }
-    ],
-    "journal": "Cancers",
-    "publishedDate": "2026-10-27",
-    "fetchedDate": "2026-10-27",
-    "category": "Oncologia",
-    "tags": [
-      "leukemia",
-      "lymphoma",
-      "immune"
-    ],
-    "isHighlight": false,
-    "readTime": 9,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p6wZdXb-2kFHot-a513f5924fd8a1f7\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: e52c808c-87df-4991-8ed5-d1633865af6c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
