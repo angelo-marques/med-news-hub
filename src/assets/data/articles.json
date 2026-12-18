@@ -1,5 +1,87 @@
 [
   {
+    "id": "pubmed-43103222",
+    "pmid": "43103222",
+    "doi": "10.1016/j.vaccine.2026.129368",
+    "title": "RSV vaccination among older adults with non-RSV acute respiratory illness during the first and second seasons of availability - VISION network, October 1, 2023-March 31, 2025.",
+    "titlePt": "RSV vaccination among older adults with non-RSV acute respiratory illness during the first and second seasons of availability - VISION network, October 1, 2023-March 31, 2025.",
+    "abstract": "Since 2023, respiratory syncytial virus (RSV) vaccines have been recommended for older adults to prevent severe disease due to RSV. Identifying factors associated with vaccination is important following a new vaccine recommendation. Differences between vaccinated and unvaccinated groups also have implications for analyses of vaccine effectiveness (VE). We assessed characteristics associated with RSV vaccination among RSV-negative patients with RSV-like illness (RLI) in emergency department (ED) and inpatient settings using electronic health records (EHR) data from six sites in the VISION platform. Calendar month of medical encounter, VISION site, and patient characteristics, including age, sex, race and ethnicity, Medicaid status, number of underlying medical conditions, and documented receipt of COVID-19 or influenza vaccines, were evaluated as covariates when estimating the odds of RSV vaccination. Less than 25% of encounters among adults &#x2265;60&#x202f;years of age with medically",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43103222",
+    "authors": [
+      {
+        "name": "Morgan Najdowski",
+        "affiliation": "National Center for Immunization and Respiratory Diseases, Centers for Disease Control and Prevention, Atlanta, GA, USA; Eagle Health Analytics, San Antonio, TX, USA. Electronic address: tvi9@cdc.gov."
+      },
+      {
+        "name": "Josephine Mak",
+        "affiliation": "National Center for Immunization and Respiratory Diseases, Centers for Disease Control and Prevention, Atlanta, GA, USA."
+      },
+      {
+        "name": "Cassandra A Hathaway",
+        "affiliation": "Westat, Bethesda, MD, USA."
+      },
+      {
+        "name": "Patrick K Mitchell",
+        "affiliation": "Westat, Bethesda, MD, USA."
+      }
+    ],
+    "journal": "Vaccine",
+    "publishedDate": "2026-12-17",
+    "fetchedDate": "2026-12-18",
+    "category": "Infectologia",
+    "tags": [
+      "covid",
+      "vaccine"
+    ],
+    "isHighlight": false,
+    "readTime": 9,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: e3549c37-ce08-4dbf-a429-60b2d0ae9c8a)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-42785338",
+    "pmid": "42785338",
+    "doi": "10.1016/S0140-6736(26)01424-8",
+    "title": "Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial.",
+    "titlePt": "Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial.",
+    "abstract": "Gut microbiota composition might have a role in the pathogenesis of irritable bowel syndrome (IBS), and faecal microbiota transplantation has been proposed as a means of restoring healthy gut microbiota for individuals with this condition. We aimed to investigate the efficacy and safety of faecal microbiota transplantation in patients with IBS. In this parallel-group, randomised, double-blind, placebo-controlled, phase 3 trial, conducted at five hospitals in Norway, we enrolled men and women aged 18-65 years with moderate-to-severe IBS. IBS diagnosis was defined by the Rome IV criteria and an IBS-Severity Scoring System (IBS-SSS) score of 175 points or higher. A colonoscopy within 5 years before study enrolment was required for all participants aged 50 years or older to rule out colorectal cancer, and participants with IBS with predominantly diarrhoea required negative biopsies to exclude microscopic colitis. Participants were randomly assigned 2:1 to faecal microbiota transplantation ",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42785338",
+    "authors": [
+      {
+        "name": "Peter Holger Johnsen",
+        "affiliation": "Medical Department, University Hospital of North Norway Harstad, Norway; Institute of Clinical Medicine, UiT The Arctic University of Norway, Troms&#xf8;, Norway."
+      },
+      {
+        "name": "Frederik Emil Juul",
+        "affiliation": "Clinical Effectiveness Research Group, Oslo University Hospital, Oslo, Norway; Clinical Effectiveness Research Group, University of Oslo, Oslo, Norway; Vestre Viken B&#xe6;rum Hospital, Gjettum, Norway. Electronic address: frederij@uio.no."
+      },
+      {
+        "name": "Dag Arne Lihaug Hoff",
+        "affiliation": "Clinical Research Unit, Aalesund Hospital, M&#xf8;re and Hospital Trust, Aalesund, Norway; Department of Health Sciences, Faculty of Medicine and Health Sciences, Norwegian University of Science and Technology, Aalesund, Norway."
+      },
+      {
+        "name": "Eline Randulff Hillestad",
+        "affiliation": "Department of Medicine, Haukeland University Hospital, Bergen, Norway; Center for Nutrition, Department of Clinical Medicine, Faculty of Medicine, University of Bergen, Bergen, Norway."
+      }
+    ],
+    "journal": "Lancet (London, England)",
+    "publishedDate": "2026-12-17",
+    "fetchedDate": "2026-12-18",
+    "category": "Oncologia",
+    "tags": [
+      "cancer",
+      "gene"
+    ],
+    "isHighlight": false,
+    "readTime": 5,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: e78e86ec-bc54-4483-8781-9bc6801f20d3)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43204839",
     "pmid": "43204839",
     "doi": "10.2196/94940",
@@ -12251,89 +12333,5 @@
     "readTime": 7,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7Ag958-2kFHot-a5221c3e3bbc6414\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: c8cd6b1e-038b-465c-ac0d-a78fa50729e2)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42711194",
-    "pmid": "42711194",
-    "doi": "10.1016/j.jagp.2026.08.012",
-    "title": "Comparative Efficacy of Specific Exercise Interventions on Post-Stroke Depression, Anxiety and Cognitive Function in Older Adults: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials.",
-    "titlePt": "Comparative Efficacy of Specific Exercise Interventions on Post-Stroke Depression, Anxiety and Cognitive Function in Older Adults: A Systematic Review and Network Meta-Analysis of Randomized Controlled Trials.",
-    "abstract": "Post-stroke depression, anxiety, and cognitive impairment are prevalent in older adults and may impede recovery. We evaluated the comparative efficacy of exercise interventions for these outcomes using network meta-analysis. We systematically searched five international and two Chinese databases from inception to July 2025 for randomized controlled trials enrolling older adults with stroke receiving exercise-based interventions. Primary outcomes were depression, anxiety, and cognitive function. Treatment effects were estimated as standardized mean differences (SMDs) with 95% credible intervals (CrIs), and interventions were ranked using surface under the cumulative ranking curve (SUCRA). Risk of bias and confidence in estimates were assessed with RoB 2 and CINeMA. Fifty-two trials involving 4,170 participants were included; 11 were at low risk of bias. For depression, dual-task training (DTT), mind-body exercise (MBE), and balance/coordination training (BCT) ranked highest and showed s",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42711194",
-    "authors": [
-      {
-        "name": "Yu-Cheng Wang",
-        "affiliation": "Unit of Psychiatry, Department of Public Health and Medicinal Administration, Faculty of Medicine (YCW, YRH, XXM, YTX), University of Macau, Macao SAR, China; Centre for Cognitive and Brain Sciences (YCW, YRH, XXM, YTX) University of Macau, Macao SAR, China."
-      },
-      {
-        "name": "Yi-Ran Huang",
-        "affiliation": "Unit of Psychiatry, Department of Public Health and Medicinal Administration, Faculty of Medicine (YCW, YRH, XXM, YTX), University of Macau, Macao SAR, China; Centre for Cognitive and Brain Sciences (YCW, YRH, XXM, YTX) University of Macau, Macao SAR, China."
-      },
-      {
-        "name": "Xiao-Xuan Meng",
-        "affiliation": "Unit of Psychiatry, Department of Public Health and Medicinal Administration, Faculty of Medicine (YCW, YRH, XXM, YTX), University of Macau, Macao SAR, China; Centre for Cognitive and Brain Sciences (YCW, YRH, XXM, YTX) University of Macau, Macao SAR, China."
-      },
-      {
-        "name": "Qinge Zhang",
-        "affiliation": "Beijing Key Laboratory of Mental Disorders, National Clinical Research Center for Mental Disorders &amp; National Center for Mental Disorders (QZ, YF, GW), Beijing Anding Hospital, Capital Medical University, Beijing, China."
-      }
-    ],
-    "journal": "The American journal of geriatric psychiatry : official journal of the American Association for Geriatric Psychiatry",
-    "publishedDate": "2026-10-28",
-    "fetchedDate": "2026-10-29",
-    "category": "Neurologia",
-    "tags": [
-      "stroke",
-      "cognitive",
-      "rna",
-      "depression",
-      "anxiety"
-    ],
-    "isHighlight": false,
-    "readTime": 8,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7AgxvA-2kFHot-a522202c2db3eb4e\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: eeff449f-41dc-4ef8-91b0-615fe2d5b883)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42392466",
-    "pmid": "42392466",
-    "doi": "10.1016/j.hrthm.2026.06.040",
-    "title": "Pulsed field ablation with a variable loop circular catheter in atrial fibrillation: Acute outcomes from the VARIPURE multicenter study.",
-    "titlePt": "Pulsed field ablation with a variable loop circular catheter in atrial fibrillation: Acute outcomes from the VARIPURE multicenter study.",
-    "abstract": "The safety and effectiveness of the variable loop circular catheter (VLCC) pulsed field ablation (PFA) system was shown in atrial fibrillation (AF) registrational trials. Assess acute safety and effectiveness of first-time pulmonary vein isolation (PVI) with the VLCC in standard clinical practice in the VARIPURE substudy of the ongoing, prospective, multicenter, observational SECURE postmarket follow-up study. Data were extracted from Electronic Data Capture and the CARTONET data analytics software. Primary safety was the incidence of primary adverse events related to the VLCC and/or procedure. Primary effectiveness was acute procedural success, confirmed by electrical isolation of all targeted PVs. Among 1022 AF patients (mean age 64.9 years, 63.3% male, 63.5% paroxysmal AF; mean CHA2DS2-VASc 2.2; 22 European centers, 74 operators), 29.5% underwent ablations beyond the PVs (PVI+). The mean &#xb1; standard deviation procedure, left atrial dwell, and fluoroscopy times were 60.1 &#xb1; 2",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42392466",
-    "authors": [
-      {
-        "name": "Alexandre Almorad",
-        "affiliation": "Heart Rhythm Management Centre, Postgraduate Program in Cardiac Electrophysiology and Pacing, Universitair Ziekenhuis Brussels-Vrije Universiteit Brussels, European Reference Networks Guard-Heart, Brussels, Belgium; Department of Cardiology, Centre Hospitalier Universitaire Saint-Pierre, Universit&#xe9; Libre de Bruxelles, Brussels, Belgium. Electronic address: alexandre.almorad@uzbrussel.be."
-      },
-      {
-        "name": "Frederic A Sebag",
-        "affiliation": "Institute Mutualiste Montsouris, Paris, France."
-      },
-      {
-        "name": "Mads Brix Kronborg",
-        "affiliation": "Aarhus University Hospital, Aarhus, Denmark."
-      },
-      {
-        "name": "Christian Sohns",
-        "affiliation": "Department of Electrophysiology, Heart and Diabetes Center NRW, Ruhr University Bochum, Bad Oeynhausen, Germany."
-      }
-    ],
-    "journal": "Heart rhythm",
-    "publishedDate": "2026-10-28",
-    "fetchedDate": "2026-10-29",
-    "category": "Cardiologia",
-    "tags": [
-      "atrial"
-    ],
-    "isHighlight": false,
-    "readTime": 9,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p79qLNV-2kFHot-a52133c2aab2cbaf\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 11466301-02c2-491c-b657-a68340f0c437)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
