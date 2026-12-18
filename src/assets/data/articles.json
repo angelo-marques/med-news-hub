@@ -1,5 +1,43 @@
 [
   {
+    "id": "pubmed-43070991",
+    "pmid": "43070991",
+    "doi": "10.5435/JAAOS-D-25-01552",
+    "title": "Effect of GLP-1 Receptor Agonist Therapy on Spinal Fusion Outcomes: A Systematic Review and Meta-Analysis.",
+    "titlePt": "Effect of GLP-1 Receptor Agonist Therapy on Spinal Fusion Outcomes: A Systematic Review and Meta-Analysis.",
+    "abstract": "Spinal fusion remains the benchmark procedure for degenerative spine disease, but outcomes are frequently limited by complications such as pseudarthrosis and revision surgery. With the rise in glucagon-like peptide-1 receptor agonist (GLP-1 RA) use for diabetes and weight management, interest has grown in their effects on bone metabolism and fusion healing. This study evaluated the association between GLP-1 RA therapy and outcomes after spinal fusion, including pseudarthrosis, revision surgery, perioperative complications, and length of stay. A systematic review of PubMed, Embase, Scopus, and Cochrane Library was conducted to identify adults undergoing cervical or lumbar fusion through September 2025. Data on study design, GLP-1 exposure, spinal region, and outcomes were extracted. Risk of bias was assessed using ROBINS-I, and certainty of evidence was evaluated using GRADE. Meta-analyses were conducted for pseudarthrosis outcomes. Twelve retrospective cohort studies and two reviews we",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43070991",
+    "authors": [
+      {
+        "name": "Siraj Shaikh",
+        "affiliation": "From the Department of Orthopedic Surgery (Dr. Shaikh, Dr. Coban, Dr. Abdelmalek, Younis, Dr. Sahai, Dr. Sinha, Dr. Hwang, Dr. Emami), St. Joseph's University Medical Center, Paterson, NJ, and the University Spine Center (Dr. Shaikh, Dr. Abu Awwad, Dr. Sahai, Dr. Sinha, Dr. Hwang, Dr. Emami), Wayne, NJ."
+      },
+      {
+        "name": "Daniel Coban"
+      },
+      {
+        "name": "George Abdelmalek"
+      },
+      {
+        "name": "Mohammed Taha Younis"
+      }
+    ],
+    "journal": "The Journal of the American Academy of Orthopaedic Surgeons",
+    "publishedDate": "2026-12-18",
+    "fetchedDate": "2026-12-18",
+    "category": "Genômica",
+    "tags": [
+      "gene",
+      "diabetes"
+    ],
+    "isHighlight": false,
+    "readTime": 6,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 54f733c0-a80c-4f46-aef7-c2206e262640)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-42978301",
     "pmid": "42978301",
     "doi": "10.1177/09612033261501198",
@@ -12287,46 +12325,5 @@
     "readTime": 7,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7i1wQF-2kFHot-a543ef48e894072c\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 3a93d5aa-b533-4165-9aca-bdc388a9a87a)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42967599",
-    "pmid": "42967599",
-    "doi": "10.1002/cbdv.71898",
-    "title": "A Scalable, Traceable Computational-to-Experimental Pipeline for Activity-Guided Identification of Bioactive Constituents: A Case Study in Salvia miltiorrhiza Bunge.",
-    "titlePt": "A Scalable, Traceable Computational-to-Experimental Pipeline for Activity-Guided Identification of Bioactive Constituents: A Case Study in Salvia miltiorrhiza Bunge.",
-    "abstract": "Systematic identification of bioactive constituents from complex natural products remains challenging. Here, a scalable and traceable integrated workflow was developed and validated in Salvia miltiorrhiza Bunge (SMB) for anti-Parkinson's disease (PD) constituent discovery. Network pharmacology first identified four candidate compounds, which were quantified and dynamically tracked during X-5 macroporous resin enrichment and fractionation using a validated HPLC method. Transfer rates exceeded 80% for all candidates, confirming efficient enrichment and chemical traceability. Bioactivity was then evaluated in MPP+-induced PC12 cells and a rotenone-induced PD mouse model. SMB-2 showed the strongest neuroprotective activity and was subjected to spectrum-effect relationship analysis, which identified five activity-associated compounds. Integration of pharmacological validation, molecular docking, and molecular dynamics simulations progressively narrowed the candidate space and identified cry",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42967599",
-    "authors": [
-      {
-        "name": "Xin Wang",
-        "affiliation": "College of Pharmacy, Gansu University of Chinese Medicine, Lanzhou, China."
-      },
-      {
-        "name": "Zhenghuai Tan",
-        "affiliation": "CAS Key Laboratory of Chemistry of Northwestern Plant Resources and Key Laboratory of Natural Medicine of Gansu Province, Lanzhou Institute of Chemical Physics, Chinese Academy of Sciences (CAS), Lanzhou, China."
-      },
-      {
-        "name": "Xiaojie Jin",
-        "affiliation": "Institute of Traditional Chinese Medicine Pharmacology and Toxicology, Sichuan Academy of Chinese Medicine Sciences, Chengdu, China."
-      },
-      {
-        "name": "Jun Hai",
-        "affiliation": "College of Pharmacy, Gansu University of Chinese Medicine, Lanzhou, China."
-      }
-    ],
-    "journal": "Chemistry &amp; biodiversity",
-    "publishedDate": "2026-11-01",
-    "fetchedDate": "2026-11-02",
-    "category": "Neurologia",
-    "tags": [
-      "parkinson",
-      "pharmacology"
-    ],
-    "isHighlight": false,
-    "readTime": 5,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7fhAKM-2kFHot-a5416d46bfc31e27\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4795de02-0f51-4b31-aa4a-f95649d65ae8)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
