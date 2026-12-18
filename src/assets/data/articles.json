@@ -1,5 +1,89 @@
 [
   {
+    "id": "pubmed-43112623",
+    "pmid": "43112623",
+    "doi": "10.1016/j.vaccine.2026.129369",
+    "title": "Effectiveness and population-level impact of maternal RSV vaccination against RSV-related hospitalisation among infants aged 0-6&#x202f;months: a Danish nationwide cohort study.",
+    "titlePt": "Effectiveness and population-level impact of maternal RSV vaccination against RSV-related hospitalisation among infants aged 0-6&#x202f;months: a Danish nationwide cohort study.",
+    "abstract": "Respiratory syncytial virus (RSV) is a major cause of hospitalisation among young infants worldwide. Denmark implemented a national maternal RSV vaccination programme in October 2025. In this nationwide register-based cohort study we estimate the vaccine effectiveness against RSV hospitalisation among infants aged 0-6&#x202f;months and evaluate the population-level impact. We included all live births from November 1, 2025 to March 31, 2026 and compared rates of RSV related hospitalisation occurring before May 1, 2026 among infants to vaccinated and unvaccinated mothers using Cox regression. Assessment of population-level impact was based on comparisons with historical Danish RSV surveillance data. Of the 22,593 infants included, 16,416 (72.7%) were born to vaccinated mothers. During the study, 66 and 104 infants were hospitalised for RSV in the vaccinated and unvaccinated group, corresponding to RSV-related hospitalisation rates of 1.20 and 4.73 per 1000 person-months among infants bor",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43112623",
+    "authors": [
+      {
+        "name": "Ida Rask Moustsen-Helms",
+        "affiliation": "Department of Infectious Disease Epidemiology and Prevention, Statens Serum Institut, Copenhagen, Denmark; European Programme for Intervention Epidemiology Training (EPIET), European Centre for Disease Prevention and Control (ECDC), Stockholm, Sweden."
+      },
+      {
+        "name": "Hanne-Dorthe Emborg",
+        "affiliation": "Department of Infectious Disease Epidemiology and Prevention, Statens Serum Institut, Copenhagen, Denmark."
+      },
+      {
+        "name": "Sarah Kristine N&#xf8;rgaard",
+        "affiliation": "Department of Infectious Disease Epidemiology and Prevention, Statens Serum Institut, Copenhagen, Denmark."
+      },
+      {
+        "name": "Karina Lauenborg M&#xf8;ller",
+        "affiliation": "Department of Data Integration and Analysis, Infectious Disease Preparedness, Statens Serum Institut, Copenhagen, Denmark."
+      }
+    ],
+    "journal": "Vaccine",
+    "publishedDate": "2026-12-18",
+    "fetchedDate": "2026-12-18",
+    "category": "Genômica",
+    "tags": [
+      "rna",
+      "infant",
+      "vaccine"
+    ],
+    "isHighlight": false,
+    "readTime": 5,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: ba338276-cff6-491d-b4d1-215b5ddeda74)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43209816",
+    "pmid": "43209816",
+    "doi": "10.1093/ajrccm/aamag680",
+    "title": "Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report.",
+    "titlePt": "Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report.",
+    "abstract": "Corticosteroids are among the most widely used adjunctive therapies in critical care, and randomized trials support their use in septic shock, severe community-acquired pneumonia (CAP), and acute respiratory distress syndrome (ARDS). Important uncertainties remain: results are inconsistent across trials within each syndrome; children, immunocompromised patients, patients with less severe illness, and patients in low- and middle-income countries are under-represented; corticosteroid agents, doses, durations, routes, and combinations have rarely been compared directly; mechanisms of benefit and harm are incompletely understood; and most trials have focused on short-term mortality rather than outcomes that matter most to patients. In December 2025, more than 40 international investigators with expertise in corticosteroid biology, critical illness, and clinical trials convened in Toronto, Canada, for the Optimizing Corticosteroid Evaluation in Acute Care Networks (OCEAN) meeting to define ",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43209816",
+    "authors": [
+      {
+        "name": "Jasper C Ho",
+        "affiliation": "Interdepartmental Division of Critical Care Medicine, University of Toronto, Toronto, ON, Canada."
+      },
+      {
+        "name": "Kristina E Rudd",
+        "affiliation": "Center for Clinical Research, Investigation, and Systems Modeling of Acute Illness (CRISMA), Department of Critical Care Medicine, University of Pittsburgh, Pittsburgh, PA, USA."
+      },
+      {
+        "name": "Derek C Angus",
+        "affiliation": "Center for Clinical Research, Investigation, and Systems Modeling of Acute Illness (CRISMA), Department of Critical Care Medicine, University of Pittsburgh, Pittsburgh, PA, USA."
+      },
+      {
+        "name": "Djillali Annane",
+        "affiliation": "Department of Intensive Care, Raymond Poincar&#xe9; Hospital, Assistance Publique-H&#xf4;pitaux de Paris, Garches, France."
+      }
+    ],
+    "journal": "American journal of respiratory and critical care medicine",
+    "publishedDate": "2026-12-18",
+    "fetchedDate": "2026-12-18",
+    "category": "Genômica",
+    "tags": [
+      "rna",
+      "clinical trial",
+      "children"
+    ],
+    "isHighlight": false,
+    "readTime": 6,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 5daf2f48-9874-4de9-977e-b57d00c9c206)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43070991",
     "pmid": "43070991",
     "doi": "10.5435/JAAOS-D-25-01552",
@@ -12243,87 +12327,5 @@
     "readTime": 10,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7j3FY8-2kFHot-a54509d1bb4f4d75\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 7faae03d-b02e-4360-865b-8c4a15bf355c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42663536",
-    "pmid": "42663536",
-    "doi": "10.1158/1078-0432.CCR-26-1610",
-    "title": "Extended Follow-up of Botensilimab plus Balstilimab in an Expanded Cohort of Microsatellite-Stable Metastatic Colorectal Cancer without Active Liver Metastases.",
-    "titlePt": "Extended Follow-up of Botensilimab plus Balstilimab in an Expanded Cohort of Microsatellite-Stable Metastatic Colorectal Cancer without Active Liver Metastases.",
-    "abstract": "Microsatellite-stable metastatic colorectal cancer (MSS mCRC) has limited treatment options and responds poorly to conventional immunotherapy. We report extended follow-up results from a fully enrolled, phase Ib cohort evaluating botensilimab [BOT; Fc-enhanced anti-cytotoxic T-lymphocyte-associated protein 4 (CTLA-4)] plus balstilimab [BAL; anti-programmed cell death protein 1 (PD-1)] in patients with MSS mCRC and no active liver metastases (NLM). Patients received BOT 1 or 2 mg/kg every 6 weeks plus BAL 3 mg/kg every 2 weeks up to 2 years or until progression or unacceptable toxicity. The primary objective was safety/tolerability. Efficacy endpoints included objective response rate (ORR), duration of response (DOR), and progression-free survival (PFS); overall survival (OS) was exploratory. Patients with prior regorafenib, trifluridine/tipiracil &#xb1; bevacizumab, or fruquintinib (\"late-line exposed\") were analyzed post hoc. As of December 13, 2025, 123 patients were treated [median ",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42663536",
-    "authors": [
-      {
-        "name": "Benjamin L Schlechter",
-        "affiliation": "Dana-Farber Cancer Institute , Boston, Massachusetts.https://ror.org/02jzgtq86"
-      },
-      {
-        "name": "Marwan G Fakih",
-        "affiliation": "City of Hope Comprehensive Cancer Center, Duarte, California."
-      },
-      {
-        "name": "Apostolia M Tsimberidou",
-        "affiliation": "University of Texas, MD Anderson Cancer Center, Houston, Texas."
-      },
-      {
-        "name": "Andrea J Bullock",
-        "affiliation": "Beth Israel Deaconess Medical Center , Boston, Massachusetts.https://ror.org/04drvxt59"
-      }
-    ],
-    "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
-    "publishedDate": "2026-11-02",
-    "fetchedDate": "2026-11-02",
-    "category": "Oncologia",
-    "tags": [
-      "cancer",
-      "immunotherapy"
-    ],
-    "isHighlight": false,
-    "readTime": 5,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7hzWuV-2kFHot-a543e8823b65a1cf\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: a241a2d8-b63a-4eee-971d-6f045cc7b3ee)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42968593",
-    "pmid": "42968593",
-    "doi": "10.1111/bjh.70873",
-    "title": "Consensus recommendations on diagnosis and management of posterior reversible encephalopathy syndrome in paediatric haematopoietic stem cell transplantation.",
-    "titlePt": "Consensus recommendations on diagnosis and management of posterior reversible encephalopathy syndrome in paediatric haematopoietic stem cell transplantation.",
-    "abstract": "Posterior reversible encephalopathy syndrome (PRES) is a rare but potentially life-threatening neurological complication following paediatric allogeneic haematopoietic stem cell transplantation (HSCT). Its heterogeneous presentation and the absence of standardized guidance contribute to variability in diagnosis and management. The aim was to develop multidisciplinary, consensus-based recommendations for the diagnosis, management and follow-up of PRES in paediatric allogeneic HSCT recipients. A modified Delphi process was conducted between February and September 2025. An international panel comprising transplant physicians, neurologists, neuro-oncologists and neuroradiologists participated in four iterative rounds. A systematic literature review informed statement development across five domains: pathogenesis, clinical features, diagnostics, management and follow-up. Predefined agreement thresholds determined consensus. Thirty-eight statements achieved consensus in the first round, indi",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42968593",
-    "authors": [
-      {
-        "name": "Davide Leardini",
-        "affiliation": "Pediatric Hematology and Oncology, IRCCS Azienda Ospedaliero-Universitaria di Bologna, Bologna, Italy."
-      },
-      {
-        "name": "Luca Bergonzini",
-        "affiliation": "Department of Medical and Surgical Sciences (DIMEC), Alma Mater Studiorum-University of Bologna, Bologna, Italy."
-      },
-      {
-        "name": "Edoardo Muratore",
-        "affiliation": "Department of Medical and Surgical Sciences (DIMEC), Alma Mater Studiorum-University of Bologna, Bologna, Italy."
-      },
-      {
-        "name": "Valentina Pace",
-        "affiliation": "IRCCS Istituto delle Scienze Neurologiche di Bologna, U.O.C. Neuropsichiatria dell'et&#xe0; Pediatrica, Full Member of the ERN EpiCare, Bologna, Italy."
-      }
-    ],
-    "journal": "British journal of haematology",
-    "publishedDate": "2026-11-02",
-    "fetchedDate": "2026-11-02",
-    "category": "Genômica",
-    "tags": [
-      "gene",
-      "rna"
-    ],
-    "isHighlight": false,
-    "readTime": 7,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7i1wQF-2kFHot-a543ef48e894072c\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 3a93d5aa-b533-4165-9aca-bdc388a9a87a)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
