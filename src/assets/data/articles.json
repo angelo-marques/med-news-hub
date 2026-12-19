@@ -1,5 +1,44 @@
 [
   {
+    "id": "pubmed-43210586",
+    "pmid": "43210586",
+    "doi": "10.1097/MD.0000000000052026",
+    "title": "High-intensity interval training research in adolescent health, 2008-2025: A bibliometric and scientometric analysis of research hotspots, thematic evolution, and collaboration networks.",
+    "titlePt": "High-intensity interval training research in adolescent health, 2008-2025: A bibliometric and scientometric analysis of research hotspots, thematic evolution, and collaboration networks.",
+    "abstract": "The decline in physical fitness and the increasing prevalence of obesity among children and adolescents have generated growing interest in time-efficient exercise strategies. High-intensity interval training (HIIT) has consequently received increasing attention across exercise science, public health, and educational research. However, the development, thematic structure, and collaboration patterns of adolescent HIIT research remain incompletely characterized. A bibliometric and scientometric analysis was conducted using publications retrieved from the Web of Science Core Collection for the period 2008 to 2025. An expanded search strategy combined terms related to HIIT and high-intensity intermittent exercise (including HIIT and HIIE) with descriptors for adolescent, youth, child, pediatric, and school-age populations. Records were screened for publication type, index coverage, language, population eligibility, and substantive relevance to HIIT/HIIE. Bibliometric and scientometric analy",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43210586",
+    "authors": [
+      {
+        "name": "Lei Yang",
+        "affiliation": "Department of Educational Studies and Behavioural Sciences, Faculty of Educational Sciences and Technology, Universiti Teknologi Malaysia, Skudai, Johor, Malaysia."
+      },
+      {
+        "name": "Syahrul Ridhwan Morazuki",
+        "affiliation": "Faculty of Physical Education, East China University of Technology, Nanchang, Jiangxi, People's Republic of China."
+      },
+      {
+        "name": "Wei Chen",
+        "affiliation": "Department of Educational Studies and Behavioural Sciences, Faculty of Educational Sciences and Technology, Universiti Teknologi Malaysia, Skudai, Johor, Malaysia."
+      }
+    ],
+    "journal": "Medicine",
+    "publishedDate": "2026-12-18",
+    "fetchedDate": "2026-12-19",
+    "category": "Pediatria",
+    "tags": [
+      "gene",
+      "pediatric",
+      "children",
+      "obesity"
+    ],
+    "isHighlight": false,
+    "readTime": 11,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: d1555315-cabc-4d77-b914-5b6390c380a8)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43112623",
     "pmid": "43112623",
     "doi": "10.1016/j.vaccine.2026.129369",
@@ -12286,46 +12325,5 @@
     "readTime": 10,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7kVjiJ-2kFHot-a5469c44284b0bee\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 9970918d-2fd0-49c5-b2ae-157c090c9dec)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42969589",
-    "pmid": "42969589",
-    "doi": "10.4103/lungindia.lungindia_158_26",
-    "title": "KRAS-mutated non-small cell lung cancer (NSCLC) in South India: Real-world genomic landscape, treatment patterns, and outcomes.",
-    "titlePt": "KRAS-mutated non-small cell lung cancer (NSCLC) in South India: Real-world genomic landscape, treatment patterns, and outcomes.",
-    "abstract": "KRAS mutated metastatic non-small cell lung cancer (NSCLC) is characterized by clinical and genomic heterogeneity. There is paucity of data on this subtype from low- and middle- income countries (LMICs), where emerging therapeutic options are of limited accessibility. We conducted a retrospective study at Regional Cancer Centre, Kerala, India between June 2021 and June 2025. 220 metastatic NSCLC cases underwent NGS; 57/220 (26%) were KRAS mutated and formed the descriptive cohort. After exclusions, 47 were evaluable for response and survival, analysed using Kaplan Meier and log rank tests (two-sided P &#x2264; 0.05). Median age was 61 years; 73% were men; 63% had a smoking history. The most KRAS mutations were G12C (37%), G12D (19%), G12A (16%), and G12V (12%). Co-mutations occurred in 53% ( TP53 35%, PIK3CA 11%). 28% patients were PD-L1 positive. First-line therapy was predominantly platinum doublet (83%); with added bevacizumab in 16% and an immune checkpoint inhibitor (ICI) in 7%. A",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42969589",
-    "authors": [
-      {
-        "name": "Shibu V Ignatious",
-        "affiliation": "Department of Medical Oncology, Regional Cancer Centre, Trivandrum, Kerala, India."
-      },
-      {
-        "name": "Joe Jose"
-      },
-      {
-        "name": "Sandeep T Velayudhan"
-      },
-      {
-        "name": "T M Anoop"
-      }
-    ],
-    "journal": "Lung India : official organ of Indian Chest Society",
-    "publishedDate": "2026-11-02",
-    "fetchedDate": "2026-11-02",
-    "category": "Genômica",
-    "tags": [
-      "cancer",
-      "genomic",
-      "gene",
-      "mutation",
-      "therapeutic"
-    ],
-    "isHighlight": false,
-    "readTime": 10,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7j3FY8-2kFHot-a54509d1bb4f4d75\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 7faae03d-b02e-4360-865b-8c4a15bf355c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
