@@ -1,5 +1,47 @@
 [
   {
+    "id": "pubmed-43013314",
+    "pmid": "43013314",
+    "doi": "10.1001/jama.2026.19809",
+    "title": "HOPO 14-1, an Oral Actinide Chelator: A Phase 1 Nonrandomized Clinical Trial.",
+    "titlePt": "HOPO 14-1, an Oral Actinide Chelator: A Phase 1 Nonrandomized Clinical Trial.",
+    "abstract": "Current treatments approved by the US Food and Drug Administration for internal actinide contamination (pentetate calcium trisodium and pentetate zinc trisodium) require intravenous injection or nebulized inhalation under medical supervision and have limited radionuclide coverage. HOPO 14-1, an oral form of 3,4,3-LI(1,2-HOPO), is the first shelf-stable, broad-spectrum actinide chelator in clinical development that does not require intravenous access or trained personnel. In preclinical models, 3,4,3-LI(1,2-HOPO) removed a broad range of actinides, and its oral route supports scalable emergency medical use. To evaluate the safety, tolerability, pharmacokinetic parameters, and excretion of a single dose of HOPO 14-1 in healthy adults. This was a phase 1 nonrandomized clinical trial including 42 healthy adults (6 per dose level) with evaluations for 14 days after administration of a single dose and conducted at a single site in the US. Participants were recruited and screened between Marc",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43013314",
+    "authors": [
+      {
+        "name": "Sascha N Goonewardena",
+        "affiliation": "SRI International Clinical Trials Unit, Plymouth, Michigan."
+      },
+      {
+        "name": "Laura Atleski",
+        "affiliation": "Division of Cardiovascular Medicine, Department of Internal Medicine, University of Michigan, Ann Arbor."
+      },
+      {
+        "name": "Deborah I Bunin",
+        "affiliation": "SRI International Clinical Trials Unit, Plymouth, Michigan."
+      },
+      {
+        "name": "Anna M Furimsky",
+        "affiliation": "SRI International, Menlo Park, California."
+      }
+    ],
+    "journal": "JAMA",
+    "publishedDate": "2026-12-22",
+    "fetchedDate": "2026-12-22",
+    "category": "Farmacologia",
+    "tags": [
+      "rna",
+      "drug",
+      "clinical trial"
+    ],
+    "isHighlight": false,
+    "readTime": 7,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 42ca6981-66ea-4ce7-a45b-9e9ae5d0ed35)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-42462161",
     "pmid": "42462161",
     "doi": "10.1093/ejhf/xuag232",
@@ -12269,48 +12311,5 @@
     "readTime": 4,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7xxd4i-2kFHot-a5540fb6dbe4ebdf\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4ac76aa1-89fc-4897-9f96-33cf551a0603)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42978394",
-    "pmid": "42978394",
-    "doi": "10.1111/cas.70561",
-    "title": "Landscape and Time Course of Comprehensive Genomic Profiling Use in Japanese Patients With Cancer: A Retrospective Study.",
-    "titlePt": "Landscape and Time Course of Comprehensive Genomic Profiling Use in Japanese Patients With Cancer: A Retrospective Study.",
-    "abstract": "Comprehensive genomic profiling (CGP) is standard for advanced solid tumors. Evidence reporting its real-world utilization pattern and time course for guided therapy is limited. This retrospective study in Japan assessed the real-world utility of CGP tests for advanced or metastatic solid tumors using data from the C-CAT registry from June 1, 2019, to August 23, 2025. We evaluated the proportion of patients who received genomically matched therapy with expert panel (EP) recommendation and their overall survival (OS) compared with patients who did not receive genomically matched therapy. The study population comprised 89,552 patients who underwent CGP: median age 64.0 (interquartile range: 54.0-72.0) years, with pancreatic cancer (13,827; 15.4%) and colorectal cancer (11,322; 12.6%) the most common tumor types. System-generated matched treatment options presented as reference information during EP review were identified in 80,185, of whom 77,337 (96.4%) received EP review, 37,245 (46.4%",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42978394",
-    "authors": [
-      {
-        "name": "Kuniko Sunami",
-        "affiliation": "Department of Laboratory Medicine, National Cancer Center Hospital, Tokyo, Japan."
-      },
-      {
-        "name": "Masashi Mikami",
-        "affiliation": "Real World Evidence, Japan Access &amp; Value, Pfizer Japan Inc., Tokyo, Japan."
-      },
-      {
-        "name": "Masayuki Tanaka",
-        "affiliation": "ONC Medical Affairs, Pfizer Japan Inc., Tokyo, Japan."
-      },
-      {
-        "name": "Sona-Sanae Aoyagi",
-        "affiliation": "Real World Evidence, Japan Access &amp; Value, Pfizer Japan Inc., Tokyo, Japan."
-      }
-    ],
-    "journal": "Cancer science",
-    "publishedDate": "2026-11-04",
-    "fetchedDate": "2026-11-04",
-    "category": "Oncologia",
-    "tags": [
-      "cancer",
-      "tumor",
-      "genomic",
-      "gene"
-    ],
-    "isHighlight": false,
-    "readTime": 5,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7xxt8j-2kFHot-a55410f39ad7fa42\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: cf6ae82a-8663-4060-8f72-cb60eb9a213c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
