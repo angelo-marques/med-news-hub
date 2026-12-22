@@ -1,5 +1,82 @@
 [
   {
+    "id": "pubmed-42462161",
+    "pmid": "42462161",
+    "doi": "10.1093/ejhf/xuag232",
+    "title": "Catheter ablation of atrial fibrillation in patients with heart failure: a trial-level meta-analysis.",
+    "titlePt": "Catheter ablation of atrial fibrillation in patients with heart failure: a trial-level meta-analysis.",
+    "abstract": "Many patients with heart failure (HF) have or develop atrial fibrillation (AF), which may contribute to worsening symptoms, hospitalizations, and mortality. Whether catheter ablation (CA) improves outcomes in patients with HF and AF receiving guideline-recommended pharmacological therapy (GRPT) is controversial. A systematic review and meta-analysis of relevant randomized controlled trials (RCT)s on the role of CA in patients with AF and HF. Public databases for trials published prior to 17 March 2025 and investigating the effects of CA on morbidity and mortality in patients with HF and AF were searched. Outcomes of interest were all-cause and cardiovascular mortality, adverse events due to HF or AF, changes in left ventricular ejection fraction (LVEF), 6-Minute Walking Distance (6-MWD) and Minnesota Living With Heart Failure Questionnaire (MLWHFQ) scores. Altogether, 13 RCTs including 2490 patients (predominantly aged &#x2264;65 years; of whom 73% were men and 79% reported persistent ",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42462161",
+    "authors": [
+      {
+        "name": "Antonio Iaconelli",
+        "affiliation": "School of Cardiovascular and Metabolic Health, College of Medical, Veterinary and Life Sciences, University of Glasgow, University Avenue, Glasgow G12 8QQ, UK."
+      },
+      {
+        "name": "Matteo Busti",
+        "affiliation": "Department of Cardiovascular Medicine, Fondazione Policlinico Universitario A. Gemelli IRCCS, L.go A. Gemelli, 1, Rome 00168, Italy."
+      },
+      {
+        "name": "Luca Sensini",
+        "affiliation": "Department of Cardiovascular and Pulmonary Sciences, Catholic University of the Sacred Heart, Rome, Italy."
+      },
+      {
+        "name": "Pasquale Dolce",
+        "affiliation": "CHRU de Nancy, Centre d'Investigation Clinique Plurith&#xe9;matique 1433, INSERM, Universit&#xe9; de Lorraine, INSERM U1116 - DCAC, Nancy, France."
+      }
+    ],
+    "journal": "European journal of heart failure",
+    "publishedDate": "2026-12-22",
+    "fetchedDate": "2026-12-22",
+    "category": "Cardiologia",
+    "tags": [
+      "cardiovascular",
+      "heart",
+      "atrial"
+    ],
+    "isHighlight": false,
+    "readTime": 7,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 61a51504-8b93-4e28-969c-cbc9323bece0)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-41777097",
+    "pmid": "41777097",
+    "doi": "10.1080/10550887.2026.2626423",
+    "title": "Network meta-analysis of non-pharmacological interventions for psychiatric symptoms among individuals with substance use disorders.",
+    "titlePt": "Network meta-analysis of non-pharmacological interventions for psychiatric symptoms among individuals with substance use disorders.",
+    "abstract": "Comorbid depression and anxiety are prevalent among individuals with substance use disorders (SUDs), complicating treatment outcomes and increasing relapse risk. Poor efficacy and safety concerns often limit pharmacological options for these psychiatric symptoms. Non-pharmacological interventions (NPIs) have gained traction, yet their relative effectiveness remains uncertain. This study aimed to evaluate the comparative efficacy of NPIs-including cognitive-behavioral therapy (CBT), mindfulness-based approaches, exercise therapy, and neuromodulation-in reducing depression, anxiety, and substance craving among individuals with SUDs. A systematic search of PubMed, Embase, and Cochrane Library (up to February 2025) identified 24 RCTs (1,437 participants, 901 males) with DSM/ICD-diagnosed SUDs, following PRISMA-NMA guidelines (PROSPERO: CRD420250654383). Outcomes encompassed depressive/anxiety symptoms (primary) and craving (secondary). Data were analyzed via Bayesian network meta-analysis ",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41777097",
+    "authors": [
+      {
+        "name": "Hongjie Li",
+        "affiliation": "Department of Psychology, Renmin University of China, Beijing, China."
+      },
+      {
+        "name": "Xu Gao",
+        "affiliation": "Department of Psychology, Renmin University of China, Beijing, China."
+      }
+    ],
+    "journal": "Journal of addictive diseases",
+    "publishedDate": "2026-12-22",
+    "fetchedDate": "2026-12-22",
+    "category": "Saúde Mental",
+    "tags": [
+      "cognitive",
+      "depression",
+      "anxiety",
+      "psychiatric"
+    ],
+    "isHighlight": false,
+    "readTime": 7,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 5b29f1a8-c0d6-4192-95e1-e7eaf039fbe3)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-42926306",
     "pmid": "42926306",
     "doi": "10.1245/s10434-026-20632-1",
@@ -12235,88 +12312,5 @@
     "readTime": 5,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7xxt8j-2kFHot-a55410f39ad7fa42\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: cf6ae82a-8663-4060-8f72-cb60eb9a213c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-41389336",
-    "pmid": "41389336",
-    "doi": "10.1177/0265539X251405067",
-    "title": "Association between the single-point insulin sensitivity estimator (SPISE) index and periodontitis in Korean adults: Analysis from the Korea national health and nutrition examination survey (KNHANES) 2016-2018.",
-    "titlePt": "Association between the single-point insulin sensitivity estimator (SPISE) index and periodontitis in Korean adults: Analysis from the Korea national health and nutrition examination survey (KNHANES) 2016-2018.",
-    "abstract": "To investigate the association between the Single-Point Insulin Sensitivity Estimator (SPISE) index and the prevalence of periodontitis in Korean adults. A cross-sectional study. Adults aged &#x2265;20 years (n = 9899). Data from the 7th Korea National Health and Nutrition Examination Survey (KNHANES), conducted between 2016 and 2018 were analyzed. The SPISE index was calculated using the body mass index (BMI), serum triglyceride, and high-density lipoprotein (HDL) cholesterol levels, and the participants were categorized into quartiles. Periodontitis was defined on the basis of the World Health Organization's Community Periodontal Index. The association between the SPISE index and periodontitis was evaluated using logistic regression analysis, and its predictive accuracy was assessed using receiver operating characteristic (ROC) analysis. A higher SPISE index was significantly associated with lower periodontitis prevalence, with a consistent inverse correlation observed in the unadjus",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41389336",
-    "authors": [
-      {
-        "name": "Su-Yeon Han",
-        "affiliation": "Department of Family Medicine, Severance Hospital, Yonsei UniversityCollege of Medicine, Seoul, Republic of Korea.5467826721"
-      },
-      {
-        "name": "Yae-Ji Lee",
-        "affiliation": "Department of Biostatistics and Computing, Yonsei University, Seoul, Republic of Korea.26721"
-      },
-      {
-        "name": "Seok-Jae Heo",
-        "affiliation": "Biostatistics Collaboration Unit, Department of Biomedical Systems Informatics, Yonsei UniversityCollege of Medicine, Seoul, Republic of Korea.2672137991"
-      },
-      {
-        "name": "Yu-Jin Kwon",
-        "affiliation": "Department of Family Medicine, Yongin Severance Hospital , Yonsei UniversityCollege of Medicine, Yongin-si, Republic of Korea.657713546782672137991"
-      }
-    ],
-    "journal": "Community dental health",
-    "publishedDate": "2026-11-04",
-    "fetchedDate": "2026-11-04",
-    "category": "Endocrinologia",
-    "tags": [
-      "insulin"
-    ],
-    "isHighlight": false,
-    "readTime": 10,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7xy2wP-2kFHot-a55411acb84dfa42\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 6a57d348-15b9-4ec2-bcfc-80866dc27b6a)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42978019",
-    "pmid": "42978019",
-    "doi": "10.1186/s13045-026-01867-7",
-    "title": "A phase Ia first-in-human study of BPB-101, a novel trifunctional antibody targeting the GARP/TGF-&#x3b2; complex and PD-L1, in patients with locally advanced or metastatic solid tumors.",
-    "titlePt": "A phase Ia first-in-human study of BPB-101, a novel trifunctional antibody targeting the GARP/TGF-&#x3b2; complex and PD-L1, in patients with locally advanced or metastatic solid tumors.",
-    "abstract": "BPB-101 is a first-in-class, humanized trifunctional bispecific IgG1 antibody targeting the GARP/TGF-&#x3b2; complex, active TGF-&#x3b2;, and PD-L1, with preclinical evidence of immunomodulatory and antitumor activity. This phase Ia study aimed to assess the safety, tolerability, pharmacology, and preliminary antitumor activity of BPB-101. A modified accelerated titration design (6, 20, and 60&#xa0;mg) was followed by a 3&#x2009;+&#x2009;3 escalation (200-1800&#xa0;mg), with intravenous dosing every 3 weeks (Q3W). Eligible patients with advanced or metastatic solid tumors who had received prior standard systemic treatment were enrolled. The primary objectives were dose-limiting toxicity (DLT), maximum tolerated dose (MTD), and recommended phase II dose (RP2D). Secondary and exploratory objectives included pharmacokinetics (PK), pharmacodynamics (PD), immunogenicity, and preliminary antitumor activity. At the data cutoff of January 26, 2025, 19 patients with advanced tumors were enrolle",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42978019",
-    "authors": [
-      {
-        "name": "Yuxiang Ma",
-        "affiliation": "Department of Clinical Research, State Key Laboratory of Oncology in South China, Collaborative Innovation Centre for Cancer Medicine, Guangdong Key Laboratory of Nasopharyngeal Carcinoma Diagnosis and Therapy, Sun Yat-sen University Cancer Centre, Guangdong Provincial Clinical Research Centre for Cancer, Guangzhou, China."
-      },
-      {
-        "name": "Yufeng Guo",
-        "affiliation": "Department of Clinical Research, State Key Laboratory of Oncology in South China, Collaborative Innovation Centre for Cancer Medicine, Guangdong Key Laboratory of Nasopharyngeal Carcinoma Diagnosis and Therapy, Sun Yat-sen University Cancer Centre, Guangdong Provincial Clinical Research Centre for Cancer, Guangzhou, China."
-      },
-      {
-        "name": "Shuang Deng",
-        "affiliation": "Department of Clinical Research, State Key Laboratory of Oncology in South China, Collaborative Innovation Centre for Cancer Medicine, Guangdong Key Laboratory of Nasopharyngeal Carcinoma Diagnosis and Therapy, Sun Yat-sen University Cancer Centre, Guangdong Provincial Clinical Research Centre for Cancer, Guangzhou, China."
-      },
-      {
-        "name": "Haitao Lan",
-        "affiliation": "Department of Oncology, Sichuan Academy of Medical Sciences &amp; Sichuan Provincial People's Hospital, Chengdu, China."
-      }
-    ],
-    "journal": "Journal of hematology &amp; oncology",
-    "publishedDate": "2026-11-04",
-    "fetchedDate": "2026-11-04",
-    "category": "Farmacologia",
-    "tags": [
-      "tumor",
-      "pharmacology",
-      "pharmacokinetics",
-      "antibody"
-    ],
-    "isHighlight": false,
-    "readTime": 7,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7xyh7t-2kFHot-a55414cf89c2c66f\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 0b3206ca-adb5-4ad9-9dd4-ed332f75256d)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
