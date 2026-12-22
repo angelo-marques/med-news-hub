@@ -1,5 +1,87 @@
 [
   {
+    "id": "pubmed-42926306",
+    "pmid": "42926306",
+    "doi": "10.1245/s10434-026-20632-1",
+    "title": "Predictors of Immediate Therapeutic Lymph Node Dissection Instead of Index Lymph Node After Neoadjuvant Checkpoint Inhibitors: Lessons Learned from the PRADO Trial.",
+    "titlePt": "Predictors of Immediate Therapeutic Lymph Node Dissection Instead of Index Lymph Node After Neoadjuvant Checkpoint Inhibitors: Lessons Learned from the PRADO Trial.",
+    "abstract": "In the PRADO trial, a multicenter phase II study, patients with macroscopic stage III melanoma received neoadjuvant ipilimumab and nivolumab followed by resection of the marked index lymph node (ILN). Patients without a major pathological response (MPR) underwent therapeutic lymph node dissection (TLND), although some required TLND for other indications. We investigated whether baseline clinicopathological and preoperative response parameters identify patients benefiting from immediate TLND rather than ILN resection followed by potential secondary TLND. Data were collected from PRADO case report forms. Group differences were assessed using Fisher's exact, chi-square, or Mann-Whitney U tests. Logistic regression identified predictors of TLND, with a subgroup analysis restricted to pathology-positive TLND. Model performance was assessed using (cross-validated) area under the receiver operating characteristic curve. Ninety-nine patients were included; 36 underwent TLND: 20 (56%) with path",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42926306",
+    "authors": [
+      {
+        "name": "Marieke T Goodijk",
+        "affiliation": "Department of Surgical Oncology, Netherlands Cancer Institute, Amsterdam, The Netherlands."
+      },
+      {
+        "name": "Anke M J Kuijpers",
+        "affiliation": "Department of Surgical Oncology, Netherlands Cancer Institute, Amsterdam, The Netherlands."
+      },
+      {
+        "name": "Lotte L Hoeijmakers",
+        "affiliation": "Department of Medical Oncology, Netherlands Cancer Institute, Amsterdam, The Netherlands."
+      },
+      {
+        "name": "Dirk J Gr&#xfc;nhagen",
+        "affiliation": "Department of Surgical Oncology, Erasmus Medical Center, Rotterdam, The Netherlands."
+      }
+    ],
+    "journal": "Annals of surgical oncology",
+    "publishedDate": "2026-12-22",
+    "fetchedDate": "2026-12-22",
+    "category": "Farmacologia",
+    "tags": [
+      "therapeutic"
+    ],
+    "isHighlight": false,
+    "readTime": 9,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: cb41e13c-14ac-4fcb-91c2-2c5ca822a26c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43223586",
+    "pmid": "43223586",
+    "doi": "10.1136/bmjopen-2026-126653",
+    "title": "First-line intraperitoneal paclitaxel combined with systemic therapy versus systemic therapy alone in gastric and gastro-oesophageal junction adenocarcinoma with peritoneal metastases: study protocol for the randomised, open-label, multicentre, phase III IPa-Gastric trial.",
+    "titlePt": "First-line intraperitoneal paclitaxel combined with systemic therapy versus systemic therapy alone in gastric and gastro-oesophageal junction adenocarcinoma with peritoneal metastases: study protocol for the randomised, open-label, multicentre, phase III IPa-Gastric trial.",
+    "abstract": "The peritoneum is among the most common sites of distant metastasis in gastric cancer and the most frequent site of recurrence after curative treatment, carrying a dismal prognosis as systemic chemotherapy penetrates it poorly. Asian trials of intraperitoneal (IP) paclitaxel added to systemic therapy suggest a survival benefit, but randomised data are lacking in a predominantly European and North American population. IPa-Gastric tests whether IP paclitaxel added to first-line systemic therapy improves overall survival in gastric or gastro-oesophageal junction (GEJ) adenocarcinoma with peritoneal metastases. IPa-Gastric is an open-label, randomised, multicentre, phase III superiority trial. Adults with biopsy- or cytology-verified gastric or Siewert type II/III GEJ adenocarcinoma, peritoneal metastases (with or without ovarian metastases) and no other distant sites, and ECOG performance status 0-1, are randomised 1:1 to investigator's-choice standard systemic therapy with or without IP ",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43223586",
+    "authors": [
+      {
+        "name": "Lisa L Liu Burstr&#xf6;m",
+        "affiliation": "Department of Upper Abdominal Diseases, Karolinska University Hospital, Stockholm, Sweden lisa.liu@ki.se."
+      },
+      {
+        "name": "Sara G&#xf6;ransson",
+        "affiliation": "Division of Surgery and Oncology, Department of Clinical Science, Intervention and Technology, Karolinska Institutet, Stockholm, Sweden."
+      },
+      {
+        "name": "Katja Wiklund",
+        "affiliation": "Center for Clinical Cancer Studies, Karolinska University Hospital, Stockholm, Sweden."
+      },
+      {
+        "name": "Niclas Sj&#xf6;gren",
+        "affiliation": "Center for Clinical Cancer Studies, Karolinska University Hospital, Stockholm, Sweden."
+      }
+    ],
+    "journal": "BMJ open",
+    "publishedDate": "2026-12-21",
+    "fetchedDate": "2026-12-22",
+    "category": "Oncologia",
+    "tags": [
+      "cancer",
+      "carcinoma",
+      "chemotherapy"
+    ],
+    "isHighlight": false,
+    "readTime": 10,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 6841e948-b90f-4dbf-a01e-2f3662795e9f)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43219431",
     "pmid": "43219431",
     "doi": "10.2147/ITT.S664398",
@@ -12237,88 +12319,5 @@
     "readTime": 9,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7xxX43-2kFHot-a5540f384f71ebdf\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 3a98ca1b-21bf-4a1a-b1e7-8a36b747d4d8)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42977753",
-    "pmid": "42977753",
-    "doi": "10.1038/s41467-026-78894-y",
-    "title": "Vasomechanic treatment is associated with increased efflux of human brain proteins.",
-    "titlePt": "Vasomechanic treatment is associated with increased efflux of human brain proteins.",
-    "abstract": "An age-related neurovascular impairment in nitric oxide (NO)-mediated vasodilation and reciprocal Piezo1-dependent vascular vasoconstriction may precede the accumulation of soluble brain proteins such as amyloid-&#x3b2; (A&#x3b2;) and disruption of brain fluid homeostasis in Alzheimer's disease (AD). Preclinical studies suggest that restoring these pathways can enhance neurofluid transport and improve cognitive outcomes. In this study (EudraCT 2021-000625-27), we investigated the effects of sublingual NO and Piezo1-targeted whole-body vibrations (WBVp) in healthy adults (n&#x2009;=&#x2009;29) using multimodal neuroimaging and blood biomarker analysis. The combined intervention (NO+WBVp) was associated with correlating changes in brain fluid dynamics and increased blood levels of soluble brain-derived proteins (A&#x3b2;40&amp;42, GFAP). These effects increased with age and the magnitude of NO-induced hypotension. The interventions were well tolerated under controlled experimental condit",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42977753",
-    "authors": [
-      {
-        "name": "Johanna Tuunanen",
-        "affiliation": "Oulu Functional Neuroimaging, Research unit of Health Sciences and Technology, Faculty of Medicine, University of Oulu, Oulu, Finland. johanna.tuunanen@oulu.fi."
-      },
-      {
-        "name": "Katariina Hautam&#xe4;ki",
-        "affiliation": "Radiology, Department of Diagnostics, Medical Research Center, Oulu University Hospital, Oulu, Finland. johanna.tuunanen@oulu.fi."
-      },
-      {
-        "name": "Tommi V&#xe4;yrynen",
-        "affiliation": "Oulu Functional Neuroimaging, Research unit of Health Sciences and Technology, Faculty of Medicine, University of Oulu, Oulu, Finland."
-      },
-      {
-        "name": "Matti J&#xe4;rvel&#xe4;",
-        "affiliation": "Radiology, Department of Diagnostics, Medical Research Center, Oulu University Hospital, Oulu, Finland."
-      }
-    ],
-    "journal": "Nature communications",
-    "publishedDate": "2026-11-03",
-    "fetchedDate": "2026-11-04",
-    "category": "Neurologia",
-    "tags": [
-      "brain",
-      "alzheimer",
-      "cognitive"
-    ],
-    "isHighlight": false,
-    "readTime": 5,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7xxagP-2kFHot-a5540f84a978fa42\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 2dc10211-8fa5-4388-8302-1d4f403ee2ef)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42755136",
-    "pmid": "42755136",
-    "doi": "10.1111/dom.71318",
-    "title": "Preferences for Obesity Medications Among People With Overweight or Obesity in the United States: A Discrete-Choice Experiment (OPTIC).",
-    "titlePt": "Preferences for Obesity Medications Among People With Overweight or Obesity in the United States: A Discrete-Choice Experiment (OPTIC).",
-    "abstract": "To evaluate the relative importance of attributes driving obesity medication (OM) choice and preferences among individuals with overweight or obesity. US adults with obesity or overweight and &#x2265;&#x2009;1 obesity-related complication completed an online survey including a discrete-choice experiment (DCE) in October-November 2025. In the DCE, participants chose between 2 hypothetical, experimentally designed OM profiles with attributes/levels related to efficacy, cardiovascular (CV) risk reduction, side effects, administration (route/frequency), and dosing instruction requirements. In a fixed-choice comparison, participants chose between 2 predefined oral OM profiles. Relative preference weights for the DCE attribute levels were estimated using a random-parameters logit model to estimate attribute importance, tradeoffs, and predicted treatment choice. Among 800 participants (400 OM-na&#xef;ve/400 OM-experienced, 400 injection-na&#xef;ve/400 injection-experienced), the most importan",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42755136",
-    "authors": [
-      {
-        "name": "Jaime P Almandoz",
-        "affiliation": "Department of Internal Medicine, University of Texas Southwestern Medical Center, Dallas, Texas, USA."
-      },
-      {
-        "name": "Beverly G Tchang",
-        "affiliation": "Department of Clinical Medicine, Weill Cornell Medicine, New York, New York, USA."
-      },
-      {
-        "name": "Kelley Myers",
-        "affiliation": "RTI Health Solutions, Durham, North Carolina, USA."
-      },
-      {
-        "name": "Andrea Traina",
-        "affiliation": "Novo Nordisk Inc, Plainsboro, New Jersey, USA."
-      }
-    ],
-    "journal": "Diabetes, obesity &amp; metabolism",
-    "publishedDate": "2026-11-03",
-    "fetchedDate": "2026-11-04",
-    "category": "Cardiologia",
-    "tags": [
-      "cardiovascular",
-      "obesity"
-    ],
-    "isHighlight": false,
-    "readTime": 10,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p7wT24N-2kFHot-a5526e697937a20f\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 9691c8cc-6cb6-4ac9-bd36-8c57ac243b69)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
