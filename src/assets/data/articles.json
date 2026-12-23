@@ -1,5 +1,48 @@
 [
   {
+    "id": "pubmed-43228945",
+    "pmid": "43228945",
+    "doi": "10.1007/s12519-026-01124-4",
+    "title": "Age- and sex-stratified reference values for serum uric acid in the pediatric population: a large-scale, multicenter cross-sectional study.",
+    "titlePt": "Age- and sex-stratified reference values for serum uric acid in the pediatric population: a large-scale, multicenter cross-sectional study.",
+    "abstract": "The prevalence of hyperuricemia (HUA) is on the rise, but currently there is a lack of a globally unified diagnostic standard for childhood HUA. This multicenter large-sample cross-sectional study aimed to define age- and sex-stratified reference values for serum uric acid (SUA) in pediatric patients. We included children who underwent routine physical examinations in six children's hospitals in three provinces of China from January 1, 2020 to December 31, 2024. Clinical data including height, weight, age, sex, SUA, liver and kidney function, and routine blood parameters were collected. Children were classified into underweight, normal, and overweight/obese groups based on body mass index (BMI). Smooth percentile curves of SUA levels (P3-P97) in different age, sex and BMI groups were generated using generalized additive models and cubic spline functions. The prevalence of HUA was calculated using different diagnostic criteria. Multiple linear regression analysis was used to evaluate th",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43228945",
+    "authors": [
+      {
+        "name": "Xue-Lian Zhou",
+        "affiliation": "Department of Endocrinology, National Clinical Research Center for Child and Adolescents' Health and Diseases, Children's Hospital, Zhejiang University School of Medicine, Hangzhou, 310052, China."
+      },
+      {
+        "name": "Guan-Nan Bai",
+        "affiliation": "National Clinical Research Center for Child and Adolescents' Health and Diseases, Children's Hospital, Zhejiang University School of Medicine, Hangzhou, 310052, China."
+      },
+      {
+        "name": "Mei-Ying Gao",
+        "affiliation": "National Clinical Research Center for Child and Adolescents' Health and Diseases, Children's Hospital, Zhejiang University School of Medicine, Hangzhou, 310052, China."
+      },
+      {
+        "name": "Wei Wu",
+        "affiliation": "Department of Endocrinology, National Clinical Research Center for Child and Adolescents' Health and Diseases, Children's Hospital, Zhejiang University School of Medicine, Hangzhou, 310052, China."
+      }
+    ],
+    "journal": "World journal of pediatrics : WJP",
+    "publishedDate": "2026-12-22",
+    "fetchedDate": "2026-12-23",
+    "category": "Pediatria",
+    "tags": [
+      "gene",
+      "pediatric",
+      "children",
+      "childhood"
+    ],
+    "isHighlight": false,
+    "readTime": 6,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 93864be9-6f4b-4b0c-b85d-65493c56fa20)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-42914515",
     "pmid": "42914515",
     "doi": "10.1136/jnis-2026-026328",
@@ -12256,48 +12299,5 @@
     "readTime": 7,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p86exDp-2kFHot-a55c5dcb9977a212\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 99b79f81-34bb-43a0-8234-65691872ea63)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-41324279",
-    "pmid": "41324279",
-    "doi": "10.1177/15248380251388127",
-    "title": "Effectiveness of Trauma-Focused Interventions in Reducing Externalizing Behaviors Among Traumatized Adolescents: A Systematic Review and Meta-Analysis.",
-    "titlePt": "Effectiveness of Trauma-Focused Interventions in Reducing Externalizing Behaviors Among Traumatized Adolescents: A Systematic Review and Meta-Analysis.",
-    "abstract": "Despite existing literature suggesting the effectiveness of trauma-focused interventions in reducing trauma-related symptoms, notably post-traumatic stress disorder, depression, and anxiety, few studies have specifically evaluated the effectiveness of such interventions on externalizing behaviors-a prevalent concern among traumatized adolescents. Aiming to fulfill this research gap, this systematic review and meta-analysis conducted a thorough search in eight electronic databases, including EBSCO, ERIC, MEDLINE, PubMed, ProQuest, PsycINFO, Scopus, and Web of Science. Twelve studies, which included a total number of 1251 participants, were finalized, and we performed meta-analyses based on a random effect model on Review Manager software (Version 5.4). By systematically reviewing the included studies, we identified trauma-focused interventions-such as Trauma-Focused Cognitive Behavioral Therapy, Narrative Exposure Therapy, Prolonged Exposure Therapy, MASTR/EMDR therapy, and Cognitive Pr",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/41324279",
-    "authors": [
-      {
-        "name": "Shan Jiang",
-        "affiliation": "Zhejiang University, Hangzhou, China."
-      },
-      {
-        "name": "Yuhang Cheng",
-        "affiliation": "The Chinese University of Hong Kong, Shatin, New Territories, China."
-      },
-      {
-        "name": "Wenjie Qian",
-        "affiliation": "Zhejiang University, Hangzhou, China."
-      },
-      {
-        "name": "Ziyi Dong",
-        "affiliation": "Zhejiang University, Hangzhou, China."
-      }
-    ],
-    "journal": "Trauma, violence &amp; abuse",
-    "publishedDate": "2026-11-04",
-    "fetchedDate": "2026-11-05",
-    "category": "Saúde Mental",
-    "tags": [
-      "cognitive",
-      "rna",
-      "depression",
-      "anxiety"
-    ],
-    "isHighlight": false,
-    "readTime": 10,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p86gCmz-2kFHot-a55c63c11e6ca22b\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4d19e5d5-92d8-499c-9933-b88aacf05ff4)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
