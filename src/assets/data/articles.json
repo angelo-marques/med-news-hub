@@ -1,5 +1,47 @@
 [
   {
+    "id": "pubmed-43231485",
+    "pmid": "43231485",
+    "doi": "10.1001/jamanetworkopen.2026.50249",
+    "title": "Immunogenicity of 2 vs 3 Human Papillomavirus Vaccine Doses Among Young Females: A Randomized Clinical Trial.",
+    "titlePt": "Immunogenicity of 2 vs 3 Human Papillomavirus Vaccine Doses Among Young Females: A Randomized Clinical Trial.",
+    "abstract": "To date, the noninferiority of 2 doses vs 3 doses of the 9-valent human papillomavirus (9vHPV) vaccine has not been directly examined among US females aged 15 to 26 years. To evaluate whether 2 doses of 9vHPV vaccine are noninferior to 3 doses in young females. This single-blinded noninferiority randomized clinical trial of the 9vHPV vaccine among US females aged 15 to 26&#x2009;years was conducted between June 17, 2019, and January 13, 2025, at various clinics within the University of Texas Medical Branch Health System. Participants were randomized 1:1 to a 2-dose (0 and 6 months) or 3-dose (0, 2, and 6 months) vaccination schedule of 9vHPV (including HPV 6, 11, 16, 18, 31, 33, 45, 52, and 58 vaccine types). Blood samples were collected before the first vaccine dose and at 1 and 6 months after the final dose to assess 9vHPV vaccine-type antibody titers. The primary outcome was the rate of seroconversion at 1 and 6 months after the final vaccine dose. The secondary outcome was the 2-do",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43231485",
+    "authors": [
+      {
+        "name": "Abbey B Berenson",
+        "affiliation": "Department of Obstetrics and Gynecology, The University of Texas Medical Branch, Galveston."
+      },
+      {
+        "name": "Gitika Panicker",
+        "affiliation": "Center for Interdisciplinary Research in Women's Health, The University of Texas Medical Branch, Galveston."
+      },
+      {
+        "name": "Elizabeth R Unger",
+        "affiliation": "Division of High-Consequence Pathogens and Pathology, National Center for Emerging and Zoonotic Infectious Diseases, Centers for Disease Control and Prevention, Atlanta, Georgia."
+      },
+      {
+        "name": "Richard E Rupp",
+        "affiliation": "Division of High-Consequence Pathogens and Pathology, National Center for Emerging and Zoonotic Infectious Diseases, Centers for Disease Control and Prevention, Atlanta, Georgia."
+      }
+    ],
+    "journal": "JAMA network open",
+    "publishedDate": "2026-12-23",
+    "fetchedDate": "2026-12-24",
+    "category": "Imunologia",
+    "tags": [
+      "clinical trial",
+      "vaccine",
+      "antibody"
+    ],
+    "isHighlight": false,
+    "readTime": 9,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: e3d3338f-be0e-4c8c-a0f4-85786275fe50)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-41258645",
     "pmid": "41258645",
     "doi": "10.1080/13854046.2025.2590527",
@@ -12254,47 +12296,5 @@
     "readTime": 6,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8AVhhM-2kFHot-a56082dbebb92bab\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: c2a33326-b292-44e4-bf92-4ffcf976a4a6)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42985978",
-    "pmid": "42985978",
-    "doi": "10.1111/ddg.70541",
-    "title": "Integrated histopathological and molecular diagnostics reveal substantial diagnostic shifts in pediatric melanocytic tumors.",
-    "titlePt": "Integrated histopathological and molecular diagnostics reveal substantial diagnostic shifts in pediatric melanocytic tumors.",
-    "abstract": "Pediatric melanocytic tumors are rare and biologically heterogeneous. Distinguishing melanomas from Spitz-lineage tumors based on histomorphology alone is challenging and may lead to inadequate treatment. We aimed to characterize melanocytic tumors in pediatric patients enrolled in the German STEP registry and to assess changes in diagnosis after centralized integrated pathology review. We analyzed patients &#x2264;&#xa0;18 years with melanocytic tumors registered in STEP (2021-2025) who underwent centralized review. Histopathological and immunohistochemical findings were integrated with molecular analyses. Local diagnoses were compared with final referral diagnoses. Thirty-five patients were included; molecular analyses were necessary in 29 cases (83%). After centralized review and integrated diagnostics, 16 tumors (46%) were reclassified. Fusion-defined Spitz-lineage tumors increased from 14% at local diagnosis to 40%. Among patients &#x2264;&#xa0;10 years, none of the tumors initial",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42985978",
-    "authors": [
-      {
-        "name": "Michael Abele",
-        "affiliation": "Pediatric Hematology/Oncology, Department of Pediatrics, University Hospital T&#xfc;bingen, T&#xfc;bingen, Germany."
-      },
-      {
-        "name": "Matthias Hahn",
-        "affiliation": "Center for Dermatooncology, Department of Dermatology, University Hospital T&#xfc;bingen, T&#xfc;bingen, Germany."
-      },
-      {
-        "name": "Gisela Metzler",
-        "affiliation": "Zentrum f&#xfc;r Dermatohistologie und Oralpathologie T&#xfc;bingen/W&#xfc;rzburg, T&#xfc;bingen, Germany."
-      },
-      {
-        "name": "Ulla Grae&#xdf;ner",
-        "affiliation": "Pediatric Hematology/Oncology, Department of Pediatrics, University Hospital T&#xfc;bingen, T&#xfc;bingen, Germany."
-      }
-    ],
-    "journal": "Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG",
-    "publishedDate": "2026-11-05",
-    "fetchedDate": "2026-11-05",
-    "category": "Oncologia",
-    "tags": [
-      "tumor",
-      "gene",
-      "pediatric"
-    ],
-    "isHighlight": false,
-    "readTime": 7,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p88sxMd-2kFHot-a55ec44bda6807d1\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 9555afe8-ff11-45e0-bdad-4b4183b04438)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
