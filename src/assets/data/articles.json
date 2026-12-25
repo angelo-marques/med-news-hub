@@ -1,5 +1,49 @@
 [
   {
+    "id": "pubmed-42665234",
+    "pmid": "42665234",
+    "doi": "10.1016/j.diabres.2026.113528",
+    "title": "International consensus recommendations for smoking cessation in type 2 diabetes from the DiaSmokeFree Working group.",
+    "titlePt": "International consensus recommendations for smoking cessation in type 2 diabetes from the DiaSmokeFree Working group.",
+    "abstract": "To provide evidence-based recommendations for integrating smoking cessation into the prevention and management of type 2 diabetes (T2D). A multidisciplinary panel of 35 experts from 13 countries developed recommendations through a structured, multi-stakeholder consensus process, grading evidence according to the Grading of Recommendations Assessment, Development and Evaluation (GRADE) approach where feasible, and reported findings in line with the Appraisal of Guidelines for Research and Evaluation (AGREE) framework. Smoking remains common among people with T2D and is associated with increased cardiovascular, stroke, and macrovascular risk. Smoking cessation substantially reduces this risk. Evidence on pharmacological treatment in T2D is limited; varenicline is the only medication that can be strongly recommended. Intensive, individualized interventions combining pharmacotherapy, behavioral support, and relapse management are more effective than brief interventions, and drug-smoke inte",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42665234",
+    "authors": [
+      {
+        "name": "Magdalena Walicka",
+        "affiliation": "Department of Human Epigenetics, Mossakowski Medical Research Institute, Polish Academy of Sciences, Warsaw, Poland; Clinical Department of Internal Medicine, Endocrinology and Diabetology, National Medical Institute of the Ministry of the Interior and Administration, Warsaw, Poland."
+      },
+      {
+        "name": "Cristina Russo",
+        "affiliation": "Ashford and St Peter's NHS Foundation Trust, Chertsey, Surrey, UK."
+      },
+      {
+        "name": "Antonio Ceriello",
+        "affiliation": "Diabetes Research Department, Istituto di Ricovero e Cura a Carattere Scientifico (IRCCS), Milan, Italy."
+      },
+      {
+        "name": "Jacob George",
+        "affiliation": "Cardiovascular Medicine and Therapeutics, School of Medicine, University of Dundee, Dundee, UK; Medicines and Healthcare Products Regulatory Agency (MHRA), London, UK."
+      }
+    ],
+    "journal": "Diabetes research and clinical practice",
+    "publishedDate": "2026-12-24",
+    "fetchedDate": "2026-12-25",
+    "category": "Cardiologia",
+    "tags": [
+      "cardiovascular",
+      "stroke",
+      "rna",
+      "drug",
+      "diabetes"
+    ],
+    "isHighlight": false,
+    "readTime": 11,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 9216eb8d-f8f1-45d8-b25a-738c5f3765c7)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43235714",
     "pmid": "43235714",
     "doi": "10.3760/cma.j.cn112148-20260819-00524",
@@ -12261,41 +12305,5 @@
     "readTime": 11,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8GG7SC-2kFHot-a566bbceef84ae26\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: e86da868-09c7-42a6-86d1-bc1eaf3c11fd)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42992716",
-    "pmid": "42992716",
-    "doi": "10.1080/08880018.2026.2754751",
-    "title": "Tolvaptan in the treatment of SIADH-associated hyponatremia in acute lymphoblastic leukemia and lymphoblastic lymphoma: a retrospective study.",
-    "titlePt": "Tolvaptan in the treatment of SIADH-associated hyponatremia in acute lymphoblastic leukemia and lymphoblastic lymphoma: a retrospective study.",
-    "abstract": "Hyponatremia due to syndrome of inappropriate antidiuretic hormone secretion (SIADH) is a recognized complication of chemotherapy in children. Fluid restriction, the conventional management strategy, is often challenging in pediatric oncology due to competing requirements for hydration and nutritional support. Evidence for the use of tolvaptan in this setting remains limited.This retrospective study evaluated the efficacy and safety of tolvaptan in chemotherapy-associated SIADH. Seventeen patients were included, with eight managed using supportive therapy (January 2021-April 2023) and nine receiving tolvaptan (May 2023-November 2025). The primary outcome was time to serum sodium normalization (&#x2265;135 mEq/L). Secondary outcomes included 24-h sodium correction, recurrence, and safety.Tolvaptan resulted in a significant increase in serum sodium at 24&#x2009;h (mean increase 6.5 mEq/L, p&#x2009;=&#x2009;0.006) and a markedly shorter median time to normalization compared with conventio",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42992716",
-    "authors": [
-      {
-        "name": "Aditi Jain",
-        "affiliation": "Department of Pediatrics, Kasturba Medical College, Mangalore Manipal Academy of Higher Education, Karnataka, Manipal, 576 104, India."
-      },
-      {
-        "name": "Harsha Prasada Lashkari",
-        "affiliation": "Department of Pediatrics, Kasturba Medical College, Mangalore Manipal Academy of Higher Education, Karnataka, Manipal, 576 104, India."
-      }
-    ],
-    "journal": "Pediatric hematology and oncology",
-    "publishedDate": "2026-11-06",
-    "fetchedDate": "2026-11-06",
-    "category": "Oncologia",
-    "tags": [
-      "oncology",
-      "leukemia",
-      "lymphoma",
-      "chemotherapy",
-      "pediatric"
-    ],
-    "isHighlight": false,
-    "readTime": 11,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8GHF8B-2kFHot-a566c1346eddad05\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 6e158a9e-1f9e-4561-a841-32883e345c91)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
