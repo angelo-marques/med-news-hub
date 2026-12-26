@@ -1,5 +1,87 @@
 [
   {
+    "id": "pubmed-43057605",
+    "pmid": "43057605",
+    "doi": "10.1016/j.amjcard.2026.11.023",
+    "title": "Cardiovascular Outcomes of Semaglutide in Adults With Congenital Heart Disease.",
+    "titlePt": "Cardiovascular Outcomes of Semaglutide in Adults With Congenital Heart Disease.",
+    "abstract": "Adults with congenital heart disease (ACHD) increasingly develop type 2 diabetes mellitus and obesity, yet are excluded from cardiovascular outcome trials, and the effects of semaglutide in this population are unknown. Using the TriNetX Research Network, we conducted a retrospective new-user active-comparator study of adults with ACHD and type 2 diabetes mellitus initiating semaglutide (n = 2,385) or a dipeptidyl peptidase-4 inhibitor (n = 2,889) from December 2017 to December 2025. Cohorts were 1:1 propensity score matched, yielding 1,422 pairs followed for 3 years, with a sensitivity analysis matched on 27 lesion categories. Semaglutide was associated with lower all-cause mortality (7% vs. 12%; hazard ratio [HR] 0.66, 95% confidence interval [CI] 0.51 to 0.85), hospitalization (40% vs. 55%; HR 0.68, 95% CI 0.61 to 0.76), and emergency department visits (35% vs. 43%; HR 0.85, 95% CI 0.75 to 0.96). Major adverse cardiovascular events (HR 0.71), heart failure (HR 0.74), and stroke (HR 0",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43057605",
+    "authors": [
+      {
+        "name": "Ino Chough",
+        "affiliation": "Department of Internal Medicine-Pediatrics, Stony Brook University, Stony Brook, New York. Electronic address: ino.chough@stonybrookmedicine.edu."
+      },
+      {
+        "name": "Ali Reza Rahmani",
+        "affiliation": "Department of Cardiology, Stony Brook University, Stony Brook, New York."
+      },
+      {
+        "name": "Andreas Kalogeropoulos",
+        "affiliation": "Department of Cardiology, Stony Brook University, Stony Brook, New York."
+      }
+    ],
+    "journal": "The American journal of cardiology",
+    "publishedDate": "2026-12-25",
+    "fetchedDate": "2026-12-26",
+    "category": "Cardiologia",
+    "tags": [
+      "cardiovascular",
+      "heart",
+      "stroke",
+      "diabetes",
+      "obesity"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 973a8935-91cd-461a-96bf-b6f07f638794)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-42855012",
+    "pmid": "42855012",
+    "doi": "10.1016/j.jtct.2026.10.009",
+    "title": "Abatacept in Combination With ATLG Reduces Acute GvHD Incidence and Improves Outcomes of Children Transplanted From Mismatched Unrelated Donors: A Real-World, Multicenter, Retrospective Study.",
+    "titlePt": "Abatacept in Combination With ATLG Reduces Acute GvHD Incidence and Improves Outcomes of Children Transplanted From Mismatched Unrelated Donors: A Real-World, Multicenter, Retrospective Study.",
+    "abstract": "The use of HLA-mismatched donors has been associated with increased risk of both acute and chronic Graft versus Host Disease (GvHD). The use of abatacept (ABA) reduces the risk of acute GvHD. ABA data in pediatric patients and in combination with serotherapy are limited. We hypothesized that adding ABA to the standard European GvHD prophylaxis with calcineurin inhibitor (CNI), short-course methotrexate (MTX) and anti-T-lymphocyte globulins (ATLG) would result in a lower incidence of acute GvHD and improve survival outcomes. We retrospectively analyzed data from 8 pediatric centers on consecutive patients transplanted from an HLA-mismatched unrelated donor who received ABA. The drug was added to standard GvHD pharmacological prophylaxis, including CNI, MTX and ATLG. Besides the classical 4-dose schedule, extended administration was performed (6 total doses). Between February/2021 and July/2025, 91 pediatric/young adult patients with malignant or non-malignant diseases received ABA. The ",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42855012",
+    "authors": [
+      {
+        "name": "Francesco Quagliarella",
+        "affiliation": "Department of Hematology/Oncology, Cell and Gene Therapy, Bambino Ges&#xf9; Children's Hospital, IRCCS, Rome, Italy."
+      },
+      {
+        "name": "Matteo Becci",
+        "affiliation": "Department of Hematology/Oncology, Cell and Gene Therapy, Bambino Ges&#xf9; Children's Hospital, IRCCS, Rome, Italy."
+      },
+      {
+        "name": "Jochen Buechner",
+        "affiliation": "Oslo University Hospital, Department of Pediatric Hematology and Oncology, Oslo, Norway."
+      },
+      {
+        "name": "Marco Becilli",
+        "affiliation": "Department of Hematology/Oncology, Cell and Gene Therapy, Bambino Ges&#xf9; Children's Hospital, IRCCS, Rome, Italy."
+      }
+    ],
+    "journal": "Transplantation and cellular therapy",
+    "publishedDate": "2026-12-25",
+    "fetchedDate": "2026-12-26",
+    "category": "Pediatria",
+    "tags": [
+      "drug",
+      "pediatric",
+      "children"
+    ],
+    "isHighlight": false,
+    "readTime": 7,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: cc5ccf7a-2e5e-4ff8-9ab0-3c9b8f517a92)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43240989",
     "pmid": "43240989",
     "doi": "10.1136/bmjdrc-2026-006091",
@@ -12223,89 +12305,5 @@
     "readTime": 11,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8TMXpT-2kFHot-a572b4ba69f4825d\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 0c930b40-35e4-4c9b-8354-46e59e84b888)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42810476",
-    "pmid": "42810476",
-    "doi": "10.1016/j.cpcardiol.2026.103474",
-    "title": "PERT implementation and the changing profile of patients undergoing catheter-based pulmonary embolism treatment: a retrospective cohort study.",
-    "titlePt": "PERT implementation and the changing profile of patients undergoing catheter-based pulmonary embolism treatment: a retrospective cohort study.",
-    "abstract": "Despite growing evidence supporting pulmonary embolism response teams (PERT) in high-income countries, published experience from Latin America remains scarce. We assessed the association between PERT implementation and 30-day clinical outcomes in patients with acute PE treated with catheter-based therapy (CBT) in a Latin American university hospital. Retrospective cohort study including consecutive patients with confirmed acute PE treated with CBT between 2004 and 2025. Patients were stratified by treatment era (pre-PERT: 2004-2020; PERT: 2021-2025). The primary endpoint was 30-day major adverse cardiovascular events (MACE), defined as a composite of all-cause death, stroke, or major bleeding (BARC grade &#x2265;3). A total of 53 patients were included: 26 (49%) pre-PERT and 27 (51%) PERT era. ESC high-risk patients predominated in the pre-PERT era (17 (65%) vs 6 (22%); p = 0.002), while intermediate-high risk predominated in the PERT era (9 (35%) vs 21 (78%); p = 0.002). Dedicated thr",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42810476",
-    "authors": [
-      {
-        "name": "J I Damonte",
-        "affiliation": "Interventional Cardiology Department, Hospital Universitario Austral, Pilar, Argentina. Electronic address: jidamonte@gmail.com."
-      },
-      {
-        "name": "Jm H Telayna",
-        "affiliation": "Interventional Cardiology Department, Hospital Universitario Austral, Pilar, Argentina."
-      },
-      {
-        "name": "J Bonorino",
-        "affiliation": "Cardiology Department, Hospital Universitario Austral, Pilar, Argentina."
-      },
-      {
-        "name": "J Bilbao",
-        "affiliation": "Cardiology Department, Hospital Universitario Austral, Pilar, Argentina."
-      }
-    ],
-    "journal": "Current problems in cardiology",
-    "publishedDate": "2026-11-06",
-    "fetchedDate": "2026-11-07",
-    "category": "Cardiologia",
-    "tags": [
-      "cardiovascular",
-      "stroke"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8LbXoA-2kFHot-a56b6971cdca2973\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 37df1eb8-b7e4-459a-a666-fe8568fa8e0d)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42751785",
-    "pmid": "42751785",
-    "doi": "10.1097/OLQ.0000000000002413",
-    "title": "Metabolic Syndrome in Adults With HIV on Antiretroviral Therapy: Risk Factors and a Predictive Model.",
-    "titlePt": "Metabolic Syndrome in Adults With HIV on Antiretroviral Therapy: Risk Factors and a Predictive Model.",
-    "abstract": "Metabolic syndrome (MetS) is common among people living with HIV, especially those receiving long-term antiretroviral therapy (ART). This study aimed to identify risk factors for MetS in adults with HIV receiving ART and to develop a predictive nomogram. This cross-sectional study included 1135 adults with HIV receiving ART at Tangdu Hospital, Xi'an, China, between January 2022 and January 2025. MetS was defined using modified NCEP ATP III criteria. Sociodemographic, lifestyle, clinical, and laboratory data were collected. Logistic regression and LASSO-penalized regression were used to identify predictors. A nomogram was developed and internally validated. The mean age was 39.49&#x2009;&#xb1;&#x2009;10.10 years, 54.4% of participants were male, and the mean body mass index (BMI) was 24.23&#x2009;&#xb1;&#x2009;3.72&#x2009;kg/m 2 . Overall, 315 participants (27.8%) met the criteria for MetS. Compared with those without MetS, participants with MetS were older, had higher BMI, and had long",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42751785",
-    "authors": [
-      {
-        "name": "Xiangqing Wang",
-        "affiliation": "From the Department of Infectious Diseases."
-      },
-      {
-        "name": "Pei Li",
-        "affiliation": "From the Department of Infectious Diseases."
-      },
-      {
-        "name": "Xiao Dang",
-        "affiliation": "From the Department of Infectious Diseases."
-      },
-      {
-        "name": "Jingjing Li",
-        "affiliation": "From the Department of Infectious Diseases."
-      }
-    ],
-    "journal": "Sexually transmitted diseases",
-    "publishedDate": "2026-11-06",
-    "fetchedDate": "2026-11-07",
-    "category": "Infectologia",
-    "tags": [
-      "viral",
-      "hiv",
-      "rna",
-      "metabolic"
-    ],
-    "isHighlight": false,
-    "readTime": 8,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8JL3dK-2kFHot-a568f71d5832e7ff\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: a2acf4ec-2d7d-4437-b746-228433d49658)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
