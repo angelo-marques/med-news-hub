@@ -1,5 +1,135 @@
 [
   {
+    "id": "pubmed-43154334",
+    "pmid": "43154334",
+    "doi": "10.1016/j.ijcard.2026.135135",
+    "title": "Distinct myocardial and systemic response profiles among three pulsed field ablation systems: A comparative analysis of lattice-tip, pentaspline, and loop-catheter systems.",
+    "titlePt": "Distinct myocardial and systemic response profiles among three pulsed field ablation systems: A comparative analysis of lattice-tip, pentaspline, and loop-catheter systems.",
+    "abstract": "Pulsed field ablation (PFA) is a nonthermal ablation technology with relative tissue selectivity. However, differences in catheter design and energy delivery may result in distinct biological responses. We compared myocardial injury and systemic responses among three PFA systems with different catheter designs. We analyzed 142 patients with atrial fibrillation who underwent initial ablation between December 2025 and June 2026 in the ORAF registry. Patients were classified according to the PFA system used: lattice-tip (Affera&#x2122;), pentaspline (Farapulse&#x2122;), or loop (PulseSelect&#x2122;). High-sensitivity cardiac troponin I (hs-TnI) was measured at one day after ablation, and changes in C-reactive protein (CRP), hemoglobin, and serum creatinine were assessed from baseline to 1-day after ablation. Postprocedural hs-TnI was higher in Affera&#x2122; than in Farapulse&#x2122; and PulseSelect&#x2122;, with the lowest variability in Farapulse&#x2122;. &#x394;CRP was 0.50 [0.37-0.85]",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43154334",
+    "authors": [
+      {
+        "name": "Masamichi Yano",
+        "affiliation": "Division of Cardiology, Osaka Rosai Hospital, Sakai, Osaka, Japan. Electronic address: myano0820@gmail.com."
+      },
+      {
+        "name": "Yasuyuki Egami",
+        "affiliation": "Division of Cardiology, Osaka Rosai Hospital, Sakai, Osaka, Japan."
+      },
+      {
+        "name": "Kazushi Nagai",
+        "affiliation": "Division of Cardiology, Osaka Rosai Hospital, Sakai, Osaka, Japan."
+      },
+      {
+        "name": "Haya Matsubara",
+        "affiliation": "Division of Cardiology, Osaka Rosai Hospital, Sakai, Osaka, Japan."
+      }
+    ],
+    "journal": "International journal of cardiology",
+    "publishedDate": "2026-12-26",
+    "fetchedDate": "2026-12-27",
+    "category": "Cardiologia",
+    "tags": [
+      "cardiac",
+      "myocardial",
+      "atrial"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 1680c482-4756-40b2-8f13-6d7f3836c7ba)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43243280",
+    "pmid": "43243280",
+    "doi": "10.1136/bmjopen-2026-123596",
+    "title": "PALETTE - adaptive platform trial for personalisation of sepsis treatment in children and adults: study protocol for a multinational, treatable traits-guided, adaptive, exploratory, Bayesian basket trial.",
+    "titlePt": "PALETTE - adaptive platform trial for personalisation of sepsis treatment in children and adults: study protocol for a multinational, treatable traits-guided, adaptive, exploratory, Bayesian basket trial.",
+    "abstract": "Sepsis remains a leading cause of mortality worldwide, with no effective targeted therapies beyond antimicrobials and supportive care. Previous randomised trials have largely failed, likely due to the marked biological heterogeneity of sepsis. Precision medicine approaches based on identifiable 'treatable traits' may improve outcomes by matching patients to targeted therapies. The PALETTE trial aims to evaluate a biomarker-guided, adaptive platform strategy to personalise treatment in sepsis across adult and paediatric populations. PALETTE is an international, multicentre, adaptive platform trial enrolling patients with suspected or confirmed infection and acute organ dysfunction. Patients are assessed for predefined treatable traits (including hyperinflammation, immunosuppression, coagulopathy and macrophage activation-like syndrome) using clinical criteria, biomarkers and algorithm-based tools. Eligible patients may be randomised within one or more trait-specific domains to receive t",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243280",
+    "authors": [
+      {
+        "name": "Clotilde Chaix",
+        "affiliation": "Unit&#xe9; de Recherche Clinique, Hopital Saint-Louis, Paris, &#xce;le-de-France, France."
+      },
+      {
+        "name": "Pierre Tissieres",
+        "affiliation": "Service de r&#xe9;animation p&#xe9;diatrique, M&#xe9;decine n&#xe9;onatale et Urgences p&#xe9;diatriques, H&#xf4;pital Bic&#xea;tre, Le Kremlin-Bic&#xea;tre, &#xce;le-de-France, France."
+      },
+      {
+        "name": "Nicholas Heming",
+        "affiliation": "Institut Hospitalo-Universitaire (IHU) SEPSIS PROMETHEUS Comprehensive Sepsis Centre, H&#xf4;pital Raymond-Poincar&#xe9;, Garches, France."
+      },
+      {
+        "name": "J&#xe9;r&#xf4;me Fleuriet",
+        "affiliation": "Service de m&#xe9;decine intensive r&#xe9;animation, Hopital Raymond-Poincare, Garches, &#xce;le-de-France, France."
+      }
+    ],
+    "journal": "BMJ open",
+    "publishedDate": "2026-12-26",
+    "fetchedDate": "2026-12-27",
+    "category": "Infectologia",
+    "tags": [
+      "infection",
+      "sepsis",
+      "antimicrobial",
+      "gene",
+      "rna"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 79f997bd-fd38-4de6-a41b-d0efefa94e6b)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-42888063",
+    "pmid": "42888063",
+    "doi": "10.1016/j.pedn.2026.09.055",
+    "title": "Effects of structured music therapy on anxiety and mood in pediatric oncology patients.",
+    "titlePt": "Effects of structured music therapy on anxiety and mood in pediatric oncology patients.",
+    "abstract": "Children receiving cancer treatment frequently experience anxiety, mood disturbances, and symptom burden during hospitalization. This study examined structured music therapy in relation to anxiety, mood, and symptom burden among hospitalized pediatric oncology patients aged 6-12&#xa0;years. This quasi-experimental, non-randomized, single-group sequential control-phase/intervention-phase repeated-measures pretest-posttest study was conducted in a pediatric hematology-oncology unit in T&#xfc;rkiye between December 2024 and November 2025. Thirty children were first observed during a routine-care control phase and then participated in a structured music therapy phase. The intervention included four individual sessions delivered twice weekly over two weeks. Outcomes were assessed at matched twice-weekly measurement points across both phases using the State Anxiety Scale for Children, Short Mood and Feelings Questionnaire-Child Form, Short Mood and Feelings Questionnaire-Parent Form, and Sym",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42888063",
+    "authors": [
+      {
+        "name": "&#x130;pek G&#xf6;&#xe7;er",
+        "affiliation": "Department of Pediatric Nursing, Faculty of Nursing, Dokuz Eylul University, Izmir, T&#xfc;rkiye. Electronic address: ipektezer.deu@gmail.com."
+      },
+      {
+        "name": "G&#xfc;l&#xe7;in &#xd6;zalp",
+        "affiliation": "Department of Pediatric Nursing, Faculty of Nursing, Dokuz Eylul University, Izmir, T&#xfc;rkiye. Electronic address: gulcinozalp@gmail.com."
+      },
+      {
+        "name": "Deniz K&#x131;zmazo&#x11f;lu",
+        "affiliation": "Department of Pediatric Oncology, Institute of Oncology, Dokuz Eylul University, Izmir, T&#xfc;rkiye. Electronic address: deniz.kizmazoglu@deu.edu.tr."
+      },
+      {
+        "name": "Refik Emre &#xc7;e&#xe7;en",
+        "affiliation": "Department of Pediatric Oncology, Institute of Oncology, Dokuz Eylul University, Izmir, T&#xfc;rkiye. Electronic address: emre.cecen@deu.edu.tr."
+      }
+    ],
+    "journal": "Journal of pediatric nursing",
+    "publishedDate": "2026-12-26",
+    "fetchedDate": "2026-12-27",
+    "category": "Oncologia",
+    "tags": [
+      "cancer",
+      "oncology",
+      "anxiety",
+      "pediatric",
+      "children"
+    ],
+    "isHighlight": false,
+    "readTime": 5,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 1d44cf76-083f-441b-b993-7879c0db82a6)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43242764",
     "pmid": "43242764",
     "doi": "10.1080/20565623.2026.2781993",
@@ -12183,131 +12313,5 @@
     "readTime": 10,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8X3VVk-2kFHot-a576afeb9f105113\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 64bd95ce-624c-4ece-8a71-c056d606aca9)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42999709",
-    "pmid": "42999709",
-    "doi": "10.1016/j.conctc.2026.101704",
-    "title": "Efficacy, safety and mechanism of Jinfeng pill in the treatment of perimenopausal syndrome: A protocol for a randomized, double-blind, placebo-controlled, multicenter trial.",
-    "titlePt": "Efficacy, safety and mechanism of Jinfeng pill in the treatment of perimenopausal syndrome: A protocol for a randomized, double-blind, placebo-controlled, multicenter trial.",
-    "abstract": "Perimenopausal syndrome (PMPS) refers to a series of physiological and psychological symptoms caused by the fluctuation or decline of sex hormone levels during the pre- and postmenopausal periods. With the acceleration of aging society, more and more women suffer from symptoms of PMPS. Jinfeng Pill (JFP) is a classic Chinese patent medicine for gynecological diseases, but it lacks rigorous clinical evidence for the treatment of PMPS. This randomized, double-blind, placebo-controlled, multicenter trial will be conducted across three hospitals in China. A total of 100 perimenopausal women will be randomly allocated in a 1:1 ratio to receive JFP or placebo for 12 weeks, followed by a 4-week post-treatment follow-up. The primary outcome is the modified Kupperman Index (KI), assessed at baseline and at weeks 4, 8, 12, and 16. Secondary outcomes include the Hot Flash scale (HFs), the Menopause-Specific Quality of Life (MENQOL) questionnaire, the Hamilton Depression Rating Scale (HAMD), the H",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42999709",
-    "authors": [
-      {
-        "name": "Xiao Wu",
-        "affiliation": "Department of Integrated Traditional Chinese and Western Medicine, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, 430030, China."
-      },
-      {
-        "name": "Lishan Zhou",
-        "affiliation": "Department of Traditional Chinese Medicine Gynecology, Wuhan Children's Hospital (Wuhan Maternal and Child Healthcare Hospital), Tongji Medical College, Huazhong University of Science and Technology, Wuhan, 430016, China."
-      },
-      {
-        "name": "Jiaqi Hu",
-        "affiliation": "Tongji Medical College, Huazhong University of Science and Technology, Wuhan, 430030, China."
-      },
-      {
-        "name": "Man Tian",
-        "affiliation": "Department of Integrated Traditional Chinese and Western Medicine, Hubei Maternal and Child Health Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, 430070, China."
-      }
-    ],
-    "journal": "Contemporary clinical trials communications",
-    "publishedDate": "2026-11-08",
-    "fetchedDate": "2026-11-08",
-    "category": "Saúde Mental",
-    "tags": [
-      "depression",
-      "psychological",
-      "hormone"
-    ],
-    "isHighlight": false,
-    "readTime": 7,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8X3ajQ-2kFHot-a576b059b8605110\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: d90ff973-907f-4dc7-a4c8-be915a92a6a3)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42998661",
-    "pmid": "42998661",
-    "doi": "10.1016/j.tjpad.2026.100693",
-    "title": "Efficacy and safety of anti-tau drugs for Alzheimer's disease: A systematic review and network meta-analysis.",
-    "titlePt": "Efficacy and safety of anti-tau drugs for Alzheimer's disease: A systematic review and network meta-analysis.",
-    "abstract": "To evaluate and compare the effects of different anti-tau drugs on clinical and biological outcomes in patients with Alzheimer's disease (AD). PubMed, Cochrane Library, and Embase databases were searched for identifying randomized, controlled clinical trials from inception to December 2025. Twelve high-quality studies with 11 drugs were evaluated. Systematic meta-analysis did not demonstrate significant efficacy of anti-tau drugs in preventing cognitive and functional declines or clearance of tau deposition on PET. However, effects in reducing levels of p-tau (SMD=-0.48, 95% CI: -0.73 to -0.22, P&#x202f;&lt;&#x202f;0.01) and t-tau (SMD=-0.69, 95% CI: -0.94 to -0.45, P&#x202f;&lt;&#x202f;0.01) in the cerebrospinal fluid were observed. Network analysis revealed that MAPTRx and nicotinamide ranked highest for improving cognitive function, and gosuranemab ranked highest for tau biomarker changes. The current findings highlight the disease-modifying potential of anti-tau therapies for AD, a",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42998661",
-    "authors": [
-      {
-        "name": "Yuetao Hu",
-        "affiliation": "Department of Neurology, Tianjin Neurological Institute, Tianjin Medical University General Hospital, 154 Anshan Road, Tianjin, 300052, China."
-      },
-      {
-        "name": "Yuning Cheng",
-        "affiliation": "Department of Neurology, Tianjin Neurological Institute, Tianjin Medical University General Hospital, 154 Anshan Road, Tianjin, 300052, China."
-      },
-      {
-        "name": "Yanqu Su",
-        "affiliation": "Department of Neurology, Tianjin Neurological Institute, Tianjin Medical University General Hospital, 154 Anshan Road, Tianjin, 300052, China."
-      },
-      {
-        "name": "Zeming Han",
-        "affiliation": "Department of Neurology, Tianjin Neurological Institute, Tianjin Medical University General Hospital, 154 Anshan Road, Tianjin, 300052, China."
-      }
-    ],
-    "journal": "The journal of prevention of Alzheimer's disease",
-    "publishedDate": "2026-11-07",
-    "fetchedDate": "2026-11-08",
-    "category": "Neurologia",
-    "tags": [
-      "alzheimer",
-      "cognitive",
-      "drug",
-      "clinical trial"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8VArtr-2kFHot-a574aa75cd5c138b\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: dfa0f1f2-00e9-4afe-88ff-777b04501abc)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42544771",
-    "pmid": "42544771",
-    "doi": "10.1002/cyto.b.70057",
-    "title": "CD72 as a complementary B-lineage marker for longitudinal measurable residual disease surveillance after CD19 CAR-T therapy in R/R B-ALL.",
-    "titlePt": "CD72 as a complementary B-lineage marker for longitudinal measurable residual disease surveillance after CD19 CAR-T therapy in R/R B-ALL.",
-    "abstract": "This study aimed to evaluate the feasibility of CD72 as a complementary CD19-independent B-lineage gating marker for longitudinal measurable residual disease (MRD) surveillance in relapsed/refractory B-cell acute lymphoblastic leukemia (R/R B-ALL) following CD19 CAR-T therapy. Correlation analyses were performed in 66 B-ALL samples to compare MRD detection using CD72, CD19, and cytoplasmic CD79a. CD72 expression specificity was further evaluated in 129 leukemia patients. In addition, 129 patients with R/R B-ALL treated with autologous CD19 CAR-T therapy in registered clinical trials (ChiCTR-IIh-16008711; NCT03173417) between January 2021 and December 2022 were retrospectively analyzed, with follow-up continued until January 2025. CD72 gating showed excellent concordance with both CD19- and cCD79a-based strategies for MRD assessment. CD72 expression demonstrated high specificity in B-ALL, with a positivity rate of 95.77%, compared with 29.27% in AML and 23.53% in T-ALL. All 129 heavily ",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42544771",
-    "authors": [
-      {
-        "name": "Man Chen",
-        "affiliation": "Department of Pathology and Laboratory Medicine, Beijing Lu Daopei Hospital, Beijing, China."
-      },
-      {
-        "name": "Jing Zhou",
-        "affiliation": "Department of Clinical Laboratory, Hebei Yanda Lu Daopei Hospital, Langfang, China."
-      },
-      {
-        "name": "Wei Zhao",
-        "affiliation": "Department of Hematopoietic Stem Cell Transplantation, Beijing Lu Daopei Hospital, Beijing, China."
-      },
-      {
-        "name": "Jing Long",
-        "affiliation": "Medical Data Center, Beijing, China."
-      }
-    ],
-    "journal": "Cytometry. Part B, Clinical cytometry",
-    "publishedDate": "2026-11-07",
-    "fetchedDate": "2026-11-08",
-    "category": "Oncologia",
-    "tags": [
-      "leukemia",
-      "clinical trial"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8TMLdK-2kFHot-a572b3cf3a9c9d2e\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 894abb12-c2cb-4e78-a515-b2444a1fc917)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
