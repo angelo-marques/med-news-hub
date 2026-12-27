@@ -1,5 +1,46 @@
 [
   {
+    "id": "pubmed-42911060",
+    "pmid": "42911060",
+    "doi": "10.1097/MEG.0000000000003299",
+    "title": "Maternal and neonatal outcomes in women with inflammatory bowel disease following different biologic utilization trajectories in pregnancy.",
+    "titlePt": "Maternal and neonatal outcomes in women with inflammatory bowel disease following different biologic utilization trajectories in pregnancy.",
+    "abstract": "The 2025 Global Consensus recommends continuing biologics throughout pregnancy in women with inflammatory bowel disease. Real-world evidence on biologic treatment patterns and outcomes remains limited. This study compared maternal and neonatal outcomes across different biologic use trajectories during pregnancy. This retrospective study included pregnant women with inflammatory bowel disease treated or delivering at University Hospitals Leuven, Belgium, between 2017 and 2025. Patients were categorized as biologic continuers, discontinuers, non-users, or initiators during pregnancy. Among 211 pregnancies, 75 (35.5%) were continuers, 66 (31.3%) discontinuers, 63 (29.9%) non-users, and seven (3.3%) initiators. Before conception, 66.8% ( N = 211) used biologics. Third-trimester disease activity occurred in 42.9% of initiators (3/7), 19.7% of discontinuers (13/66), 18.7% of continuers (14/75), and 17.5% of non-users (11/63). C-sections occurred more in non-users (41.3%, 26/63) and discontin",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42911060",
+    "authors": [
+      {
+        "name": "Elise Van den Broeck",
+        "affiliation": "Department of Pharmaceutical and Pharmacological Sciences, KU Leuven."
+      },
+      {
+        "name": "Els De Dycker",
+        "affiliation": "Department of Gastroenterology and Hepatology, University Hospitals Leuven."
+      },
+      {
+        "name": "Zenobie Annaert",
+        "affiliation": "Faculty of Pharmaceutical Sciences, KU Leuven."
+      },
+      {
+        "name": "Patricia Geens",
+        "affiliation": "Department of Gastroenterology and Hepatology, University Hospitals Leuven."
+      }
+    ],
+    "journal": "European journal of gastroenterology &amp; hepatology",
+    "publishedDate": "2026-12-27",
+    "fetchedDate": "2026-12-27",
+    "category": "Genômica",
+    "tags": [
+      "rna",
+      "neonatal"
+    ],
+    "isHighlight": false,
+    "readTime": 10,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 5b0c672d-45b4-4eba-9423-71893aba080c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43154334",
     "pmid": "43154334",
     "doi": "10.1016/j.ijcard.2026.135135",
@@ -12276,42 +12317,5 @@
     "readTime": 5,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8vhDch-2kFHot-a5903617bc67ad80\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 2ffd6aba-33e0-40e2-9d63-2698cf9c4a4f)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42999456",
-    "pmid": "42999456",
-    "doi": "10.64898/2026.10.13.26365415",
-    "title": "Phase 1 durability study of a single dose of the live-attenuated cholera vaccine PanChol and the safety and immunogenicity of a second dose.",
-    "titlePt": "Phase 1 durability study of a single dose of the live-attenuated cholera vaccine PanChol and the safety and immunogenicity of a second dose.",
-    "abstract": "Killed whole-cell oral cholera vaccines require multiple doses and have reduced efficacy in young children, limiting their utility. PanChol is a single-dose, oral live-attenuated cholera vaccine engineered from a current seventh pandemic El Tor O1 Vibrio cholerae strain. PanChol was shown to be safe and immunogenic in a previous phase 1a trial. In participants from this first-in-human trial, we aimed to assess the durability of the initial PanChol dose and the safety and immunogenicity of a second dose. This open-label phase 1a booster study was conducted at Brigham and Women's Hospital (Boston, MA). Eligible participants were healthy adults aged 18-55 years without a history of cholera or gastrointestinal disorders and had received a PanChol dose ranging from 10 5 -10 10 colony-forming units (CFU) within the previous 322-1111 days. All participants received a booster dose of 2&#xd7;10 7 CFU. The primary outcome was safety, including solicited, unsolicited, and serious adverse events f",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42999456",
-    "authors": [
-      {
-        "name": "Deborah R Leitner"
-      },
-      {
-        "name": "Stephen R Walsh"
-      },
-      {
-        "name": "Amy C Sherman"
-      },
-      {
-        "name": "Alisse Hannaford"
-      }
-    ],
-    "journal": "medRxiv : the preprint server for health sciences",
-    "publishedDate": "2026-11-08",
-    "fetchedDate": "2026-11-08",
-    "category": "Pediatria",
-    "tags": [
-      "children",
-      "vaccine"
-    ],
-    "isHighlight": false,
-    "readTime": 10,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8X3VVk-2kFHot-a576afeb9f105113\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 64bd95ce-624c-4ece-8a71-c056d606aca9)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
