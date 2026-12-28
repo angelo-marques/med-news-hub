@@ -1,5 +1,48 @@
 [
   {
+    "id": "pubmed-43248940",
+    "pmid": "43248940",
+    "doi": "10.1016/j.jbo.2026.100823",
+    "title": "Matrix metalloproteinases in prostate cancer radiation resistance and bone metastases formation.",
+    "titlePt": "Matrix metalloproteinases in prostate cancer radiation resistance and bone metastases formation.",
+    "abstract": "Matrix Metalloproteinases (MMPs) are a family of zinc-dependent endopeptidases acting as master regulators of selective extracellular matrix degradation and remodeling. Catalytic and non-catalytic functions of MMPs mediate various biological processes in normal tissues, including tissue morphogenesis, angiogenesis, immune regulation, and wound healing. In cancer, MMP activity is hijacked to mediate tumor growth, therapy resistance, and metastatic dissemination, particularly in the context of prostate cancer radiation resistance and bone metastasis formation. Here we review current literature to discuss the role of MMPs across the steps of the metastatic cascade. The review examines the mechanisms by which MMPs facilitate tumor growth, therapy resistance, and metastatic dissemination. It specifically explores how MMPs mediate the interaction between metastatic tumor cells and the bone microenvironment within the vicious cycle of metastasis. The review summarizes evidence implicating MMP",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43248940",
+    "authors": [
+      {
+        "name": "Ielizaveta Gorodetska",
+        "affiliation": "OncoRay - National Center for Radiation Research in Oncology, Faculty of Medicine and University Hospital Carl Gustav Carus, TUD Dresden University of Technology, Helmholtz-Zentrum Dresden-Rossendorf, Dresden, Germany."
+      },
+      {
+        "name": "Annett Linge",
+        "affiliation": "Institute of Radioncology - OncoRay, Helmholtz-Zentrum Dresden-Rossendorf (HZDR), Dresden, Germany."
+      },
+      {
+        "name": "Mechthild Krause",
+        "affiliation": "OncoRay - National Center for Radiation Research in Oncology, Faculty of Medicine and University Hospital Carl Gustav Carus, TUD Dresden University of Technology, Helmholtz-Zentrum Dresden-Rossendorf, Dresden, Germany."
+      },
+      {
+        "name": "Anna Dubrovska",
+        "affiliation": "German Cancer Research Center (DKFZ), Heidelberg, Germany, and German Cancer Consortium (DKTK), partner site Dresden, Germany."
+      }
+    ],
+    "journal": "Journal of bone oncology",
+    "publishedDate": "2026-12-28",
+    "fetchedDate": "2026-12-28",
+    "category": "Oncologia",
+    "tags": [
+      "cancer",
+      "tumor",
+      "gene",
+      "immune"
+    ],
+    "isHighlight": false,
+    "readTime": 4,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 208e991c-21a1-44fe-91c2-fe65b000c465)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-42911060",
     "pmid": "42911060",
     "doi": "10.1097/MEG.0000000000003299",
@@ -784,6 +827,49 @@
     "readTime": 9,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 94fe8587-2c49-491b-817e-50df2d375833)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
+    "id": "pubmed-43224448",
+    "pmid": "43224448",
+    "doi": "10.1186/s13045-026-01883-7",
+    "title": "Long-term follow-up of three patients receiving in vivo CD19 CAR-T cell therapy for relapsed or refractory diffuse large B-cell lymphoma.",
+    "titlePt": "Long-term follow-up of three patients receiving in vivo CD19 CAR-T cell therapy for relapsed or refractory diffuse large B-cell lymphoma.",
+    "abstract": "Conventional chimeric antigen receptor (CAR) T-cell therapy for relapsed/refractory diffuse large B-cell lymphoma (r/r DLBCL) faces access barriers; in vivo CAR-T offers a potential alternative. We report a non-prespecified pooled analysis of three patients with r/r DLBCL (NCT06689917 and NCT06890065). Each patient received a single intravenous infusion of JY231 (a lentiviral vector encoding an anti-CD19 CAR; 2&#x2009;&#xd7;&#x2009;10&#x2079; transduction units) following 10-mg intravenous dexamethasone, without lymphodepleting. Exploratory single-cell transcriptomic and T-cell receptor (TCR) profiling was performed on day 28 peripheral blood from Patients 2 and 3. All three patients achieved complete metabolic response at month 1 (3/3, 95% CI, 29-100%). At cutoff (October 31, 2026), Patient 1 remained in remission (16.5 months); Patient 2 relapsed at month 6 and died of progressive disease at month 9; Patient 3 relapsed at month 3 and achieved a sustained second remission after radiot",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43224448",
+    "authors": [
+      {
+        "name": "Xiaoxi Zhou",
+        "affiliation": "Department of Hematology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China."
+      },
+      {
+        "name": "Dan Li",
+        "affiliation": "Immunotherapy Research Center for Hematologic Diseases of Hubei Province, Wuhan, Hubei, 430030, China."
+      },
+      {
+        "name": "Anqi Zhang",
+        "affiliation": "Department of Hematology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China."
+      },
+      {
+        "name": "Xinfeng Chen",
+        "affiliation": "Immunotherapy Research Center for Hematologic Diseases of Hubei Province, Wuhan, Hubei, 430030, China."
+      }
+    ],
+    "journal": "Journal of hematology &amp; oncology",
+    "publishedDate": "2026-12-22",
+    "fetchedDate": "2026-12-28",
+    "category": "Oncologia",
+    "tags": [
+      "lymphoma",
+      "viral",
+      "rna",
+      "metabolic"
+    ],
+    "isHighlight": false,
+    "readTime": 10,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 2f9e6866-a23a-4f48-92c2-cf6de6925814)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   },
   {
     "id": "pubmed-43228945",
@@ -12235,87 +12321,5 @@
     "readTime": 4,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8mnJNh-2kFHot-a58697c7d82fcb93\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 79f886ac-d483-44ed-9683-877609ea6e9e)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42114555",
-    "pmid": "42114555",
-    "doi": "10.1111/obr.70159",
-    "title": "Co-Benefits of Nutrition Interventions: A Systematic Review.",
-    "titlePt": "Co-Benefits of Nutrition Interventions: A Systematic Review.",
-    "abstract": "Nutrition interventions aim to improve dietary quality and enhance health. They can also result in broader co-benefits, including social, educational, and environmental outcomes. However, these co-benefits remain under-quantified. This review examined quantified non-health outcomes of nutrition-related policies, programs, and interventions. Following PRISMA guidelines, five databases (Medline Complete, Global Health, Environment Complete, SocINDEX, and Embase) were searched for studies published between January 2012 and September 2025. Search terms targeted co-benefits and nutrition or food systems initiatives with a nutrition component. Non-health outcomes were categorized into social, educational, and environmental domains. Risk of bias was assessed using the Mixed Methods Appraisal Tool. Twenty studies evaluating 15 interventions were included. Educational co-benefits were most commonly reported (n&#x2009;=&#x2009;10), followed by social (n&#x2009;=&#x2009;8) and environmental (n&#x",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42114555",
-    "authors": [
-      {
-        "name": "Phuong Nguyen",
-        "affiliation": "Deakin Health Economics, Institute for Health Transformation, School of Health and Social Development, Faculty of Health, Deakin University, Burwood, Victoria, Australia."
-      },
-      {
-        "name": "Siti Khadijah Binti Mohamad Asfia",
-        "affiliation": "Global Centre for Preventive Health and Nutrition, Institute for Health Transformation, School of Health and Social Development, Faculty of Health, Deakin University, Burwood, Victoria, Australia."
-      },
-      {
-        "name": "Vicki Brown",
-        "affiliation": "Ministry of Women, Early Childhood and Community Wellbeing Development, Kuching, Sarawak, Malaysia."
-      },
-      {
-        "name": "Nicole Ward",
-        "affiliation": "Deakin Health Economics, Institute for Health Transformation, School of Health and Social Development, Faculty of Health, Deakin University, Burwood, Victoria, Australia."
-      }
-    ],
-    "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
-    "publishedDate": "2026-11-10",
-    "fetchedDate": "2026-11-10",
-    "category": "Farmacologia",
-    "tags": [],
-    "isHighlight": false,
-    "readTime": 7,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8mnLyi-2kFHot-a58697fe894d8757\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 067983f8-b68b-4336-b4bf-ae06a01e5e1b)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-43002394",
-    "pmid": "43002394",
-    "doi": "10.1001/jamaneurol.2026.4155",
-    "title": "Mivocabtagene Autoleucel CD19 Chimeric Antigen Receptor T-Cell Therapy in Stiff Person Syndrome: A Nonrandomized Clinical Trial.",
-    "titlePt": "Mivocabtagene Autoleucel CD19 Chimeric Antigen Receptor T-Cell Therapy in Stiff Person Syndrome: A Nonrandomized Clinical Trial.",
-    "abstract": "Stiff person syndrome (SPS) is a progressive, autoimmune neurologic disease characterized by muscle stiffness and painful spasms, leading to substantial disability. Mivocabtagene autoleucel, a fully human, autologous CD19 chimeric antigen receptor (CAR) T-cell therapy with CD28 costimulation, showed durable clinical benefit on a named-patient basis in SPS. To evaluate the efficacy and safety of mivocabtagene autoleucel in adult SPS. This pivotal, single-arm, open-label, nonrandomized phase 2 study enrolled participants from September 2024 to May 2025 at 3 US sites. Individuals aged 18 to 75 years with antibody-positive SPS and inadequate response to immunomodulatory/immunosuppressive therapies as determined by investigators were included. Patients received low-dose lymphodepletion (fludarabine, 30 mg/m2/d, and cyclophosphamide, 300 mg/m2/d, for 3 days), followed by a single mivocabtagene autoleucel infusion (1&#x2009;&#xd7;&#x2009;108 CAR T cells). Primary end points were the change fr",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43002394",
-    "authors": [
-      {
-        "name": "Amanda L Piquet",
-        "affiliation": "Department of Neurology, University of Colorado Anschutz, Aurora."
-      },
-      {
-        "name": "Anastasia Zekeridou",
-        "affiliation": "Departments of Neurology and Laboratory Medicine and Pathology, and Center for Multiple Sclerosis and Autoimmune Neurology, Mayo Clinic, Rochester, Minnesota."
-      },
-      {
-        "name": "Usama Gergis",
-        "affiliation": "Department of Oncology, Jefferson Health, Philadelphia, Pennsylvania."
-      },
-      {
-        "name": "Jonathan Gutman",
-        "affiliation": "Department of Oncology, University of Colorado Anschutz, Aurora."
-      }
-    ],
-    "journal": "JAMA neurology",
-    "publishedDate": "2026-11-09",
-    "fetchedDate": "2026-11-11",
-    "category": "Imunologia",
-    "tags": [
-      "gene",
-      "clinical trial",
-      "immune",
-      "autoimmune",
-      "antibody"
-    ],
-    "isHighlight": false,
-    "readTime": 5,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8vhDch-2kFHot-a5903617bc67ad80\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 2ffd6aba-33e0-40e2-9d63-2698cf9c4a4f)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
