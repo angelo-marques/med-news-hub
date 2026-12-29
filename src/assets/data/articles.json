@@ -5023,6 +5023,44 @@
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4edba843-1761-4d77-b882-f011ceeb955e)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   },
   {
+    "id": "pubmed-42982068",
+    "pmid": "42982068",
+    "doi": "10.1016/S2468-1253(26)00259-1",
+    "title": "Global, regional, and national burden of gallbladder and biliary diseases in 204 countries and territories, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
+    "titlePt": "Global, regional, and national burden of gallbladder and biliary diseases in 204 countries and territories, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
+    "abstract": "Gallbladder and biliary diseases-including cholelithiasis, cholecystitis, cholangitis, and other non-malignant biliary tract disorders-are important contributors to the global digestive disease burden, but a global, comprehensive, and systematic estimation of their burden is absent. We aimed to quantify long-term trends and current patterns in prevalence, mortality, and disability associated with gallbladder and biliary diseases across geographies, sexes, and ages. We used estimates from the Global Burden of Diseases, Injuries, and Risk Factors Study (GBD) 2023 to assess the burden of gallbladder and biliary diseases in 204 countries and territories from 1990 to 2023. Mortality was modelled with the Cause of Death Ensemble model and prevalence with the Disease Modelling Meta-Regression tool (DisMod-MR 2.1). Years of life lost (YLLs) were calculated as the number of deaths for each age-sex-location-year multiplied by the standard life expectancy at each age. Severity-specific prevalence",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42982068",
+    "authors": [
+      {
+        "name": "Sadaf G Sepanlou",
+        "affiliation": "Digestive Diseases Research Institute, Tehran University of Medical Sciences, Tehran, Iran."
+      },
+      {
+        "name": "Hossein Rezaei Aliabadi",
+        "affiliation": "Department of Biostatistics, Shiraz University of Medical Sciences, Shiraz, Iran; School of Medicine, Shiraz University of Medical Sciences, Shiraz, Iran."
+      },
+      {
+        "name": "Nicole Davis Weaver",
+        "affiliation": "Institute for Health Metrics and Evaluation, University of Washington, Seattle, WA, USA."
+      },
+      {
+        "name": "Akram Pourshams",
+        "affiliation": "Digestive Diseases Research Institute, Tehran University of Medical Sciences, Tehran, Iran."
+      }
+    ],
+    "journal": "The lancet. Gastroenterology &amp; hepatology",
+    "publishedDate": "2026-12-09",
+    "fetchedDate": "2026-12-29",
+    "category": "Farmacologia",
+    "tags": [],
+    "isHighlight": false,
+    "readTime": 10,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: e7d686df-b1fd-4a65-a272-d04963299f88)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43161392",
     "pmid": "43161392",
     "doi": "10.1038/s41390-026-05703-z",
@@ -12272,46 +12310,5 @@
     "readTime": 6,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8zgWhT-2kFHot-a59483df3909ad08\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 45771012-a6b9-4581-a5e5-cdd2f8b93224)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-42863798",
-    "pmid": "42863798",
-    "doi": "10.1016/j.jad.2026.122619",
-    "title": "Augmentation strategies for intravenous ketamine in treatment-resistant depression: A systematic review and meta-analysis.",
-    "titlePt": "Augmentation strategies for intravenous ketamine in treatment-resistant depression: A systematic review and meta-analysis.",
-    "abstract": "Treatment-resistant depression (TRD) affects 30-60% of individuals with major depressive disorder and carries substantial morbidity and healthcare costs. Intravenous (IV) ketamine (KET) is a rapid-acting antidepressant, but benefits are often transient, prompting augmentation to sustain efficacy or improve tolerability. We conducted a systematic review and meta-analysis of randomized controlled trials (RCTs) of IV KET augmentation in adults with TRD. MEDLINE, Embase, and PsycINFO were searched through October 29, 2025. Eligible studies compared KET plus augmentation with KET plus placebo/sham or active control. Seven RCTs (N&#x202f;=&#x202f;346) met inclusion criteria. Strategies included glutathione, riluzole, lamotrigine, lithium, D-cycloserine and ketamine combined with psychotherapy (KCP) approaches involving cognitive behavioral therapy (CBT) and automated self-association training (ASAT). Across the included trials, IV KET was associated with antidepressant improvement, although ",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42863798",
-    "authors": [
-      {
-        "name": "Reinhard Janssen-Aguilar",
-        "affiliation": "AI for Mental Health Program (AI-M), St. Michael's Hospital, Toronto, Ontario, Canada; Department of Psychiatry, University of Toronto, Toronto, Ontario, Canada."
-      },
-      {
-        "name": "Jithin Joseph",
-        "affiliation": "AI for Mental Health Program (AI-M), St. Michael's Hospital, Toronto, Ontario, Canada; Department of Psychiatry, University of Toronto, Toronto, Ontario, Canada."
-      },
-      {
-        "name": "Huda F Al-Shamali",
-        "affiliation": "AI for Mental Health Program (AI-M), St. Michael's Hospital, Toronto, Ontario, Canada."
-      },
-      {
-        "name": "Kaija Taylor",
-        "affiliation": "AI for Mental Health Program (AI-M), St. Michael's Hospital, Toronto, Ontario, Canada."
-      }
-    ],
-    "journal": "Journal of affective disorders",
-    "publishedDate": "2026-11-11",
-    "fetchedDate": "2026-11-12",
-    "category": "Neurologia",
-    "tags": [
-      "cognitive",
-      "depression"
-    ],
-    "isHighlight": false,
-    "readTime": 6,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8zhGNC-2kFHot-a59487754ccd5107\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: bf9b945c-794c-4d19-aed0-a063ecf28c5f)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
