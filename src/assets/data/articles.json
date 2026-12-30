@@ -12232,83 +12232,87 @@
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p93QBVe-2kFHot-a59772ecb9674ff9\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 33fee178-dc61-453b-8d11-0d15dea6ab26)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   },
   {
-    "id": "pubmed-42966831",
-    "pmid": "42966831",
-    "doi": "10.1007/s10067-026-08490-4",
-    "title": "Frequency of CD4&#x207a;CXCR5&#x207a;CD127^(lo) TFR cells in patients with rheumatoid arthritis.",
-    "titlePt": "Frequency of CD4&#x207a;CXCR5&#x207a;CD127^(lo) TFR cells in patients with rheumatoid arthritis.",
-    "abstract": "Dysregulation of Tfh and Tfr cells has been identified in rheumatoid arthritis (RA), yet inconsistent findings remain across existing studies. Accordingly, we investigated peripheral blood lymphocytes, CD4&#x207a; T cells, Treg, Tfh and Tfr subsets in untreated RA patients, treated RA patients and healthy controls to clarify their dynamic alterations in RA progression. A total of 27 newly diagnosed, untreated RA patients (N-RA), 10 matched treated RA patients (P-RA) and 14 healthy controls (HCs) were included. Peripheral blood proportions of lymphocytes, CD4&#x207a; T cells, Treg, Tfh and Tfr were determined by flow cytometry, while serum Fgl2 levels were measured via ELISA. Intergroup differences in these markers were subsequently analyzed. Fgl2 levels were significantly higher in the RA group than in HCs (20.74% vs. 13.90%, P&#x2009;=&#x2009;0.002), whereas no statistically significant differences were observed across the three groups (N-RA, P-RA and HCs).Tfr frequencies were notably",
+    "id": "pubmed-42863798",
+    "pmid": "42863798",
+    "doi": "10.1016/j.jad.2026.122619",
+    "title": "Augmentation strategies for intravenous ketamine in treatment-resistant depression: A systematic review and meta-analysis.",
+    "titlePt": "Augmentation strategies for intravenous ketamine in treatment-resistant depression: A systematic review and meta-analysis.",
+    "abstract": "Treatment-resistant depression (TRD) affects 30-60% of individuals with major depressive disorder and carries substantial morbidity and healthcare costs. Intravenous (IV) ketamine (KET) is a rapid-acting antidepressant, but benefits are often transient, prompting augmentation to sustain efficacy or improve tolerability. We conducted a systematic review and meta-analysis of randomized controlled trials (RCTs) of IV KET augmentation in adults with TRD. MEDLINE, Embase, and PsycINFO were searched through October 29, 2025. Eligible studies compared KET plus augmentation with KET plus placebo/sham or active control. Seven RCTs (N&#x202f;=&#x202f;346) met inclusion criteria. Strategies included glutathione, riluzole, lamotrigine, lithium, D-cycloserine and ketamine combined with psychotherapy (KCP) approaches involving cognitive behavioral therapy (CBT) and automated self-association training (ASAT). Across the included trials, IV KET was associated with antidepressant improvement, although ",
     "imagePlaceholder": true,
     "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42966831",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42863798",
     "authors": [
       {
-        "name": "Rong Huang",
-        "affiliation": "Department of Laboratory Medicine, The People's Hospital of Yuhuan, Taizhou City, Zhejiang Province, China."
+        "name": "Reinhard Janssen-Aguilar",
+        "affiliation": "AI for Mental Health Program (AI-M), St. Michael's Hospital, Toronto, Ontario, Canada; Department of Psychiatry, University of Toronto, Toronto, Ontario, Canada."
       },
       {
-        "name": "Xianhong Chen",
-        "affiliation": "Department of Laboratory Medicine, The People's Hospital of Yuhuan, Taizhou City, Zhejiang Province, China."
+        "name": "Jithin Joseph",
+        "affiliation": "AI for Mental Health Program (AI-M), St. Michael's Hospital, Toronto, Ontario, Canada; Department of Psychiatry, University of Toronto, Toronto, Ontario, Canada."
       },
       {
-        "name": "Ping Wang",
-        "affiliation": "Department of Laboratory Medicine, The People's Hospital of Yuhuan, Taizhou City, Zhejiang Province, China."
+        "name": "Huda F Al-Shamali",
+        "affiliation": "AI for Mental Health Program (AI-M), St. Michael's Hospital, Toronto, Ontario, Canada."
       },
       {
-        "name": "Lili Liang",
-        "affiliation": "Department of Rheumatology and Immunology, The People's Hospital of Yuhuan, Taizhou City, Zhejiang Province, China."
+        "name": "Kaija Taylor",
+        "affiliation": "AI for Mental Health Program (AI-M), St. Michael's Hospital, Toronto, Ontario, Canada."
       }
     ],
-    "journal": "Clinical rheumatology",
+    "journal": "Journal of affective disorders",
     "publishedDate": "2026-11-11",
-    "fetchedDate": "2026-11-12",
-    "category": "Farmacologia",
-    "tags": [],
+    "fetchedDate": "2026-12-30",
+    "category": "Neurologia",
+    "tags": [
+      "cognitive",
+      "depression"
+    ],
     "isHighlight": false,
     "readTime": 9,
     "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p92JbPF-2kFHot-a59644064b8f9621\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: d8bd5458-2718-4429-9ea8-5e9b447c54bb)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: ccaf67cc-412b-44cb-85ab-2b2170f3dc7c)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   },
   {
-    "id": "pubmed-43014626",
-    "pmid": "43014626",
-    "doi": "10.1016/j.hrthm.2026.11.009",
-    "title": "Pulsed Field or Cryoballoon Pulmonary Vein Isolation for Atrial Fibrillation in Heart Failure with Reduced Ejection Fraction.",
-    "titlePt": "Pulsed Field or Cryoballoon Pulmonary Vein Isolation for Atrial Fibrillation in Heart Failure with Reduced Ejection Fraction.",
-    "abstract": "Atrial fibrillation (AF) and heart failure with reduced ejection fraction (HFrEF) frequently coexist, worsening prognosis. While catheter ablation confers clinical benefits in this high-risk population, comparative data between novel non-thermal pulsed field ablation (PFA) and established cryoballoon ablation (CBA) for AF-therapy in patients with HFrEF are limited. To compare the efficacy and safety of PFA- with CBA-based pulmonary vein isolation (PVI) in patients with AF and HFrEF (left ventricular ejection fraction &#x2264;40%). This retrospective, international multicenter study included patients with HFrEF undergoing first-time PVI-only procedures between 2018 and 2025. Propensity-score matching (1:1 ratio) was applied to balance baseline characteristics. The primary efficacy endpoint was the first recurrence of any atrial tachyarrhythmia after a 3-month blanking period. Secondary measures included safety events and procedural efficiency. A total of 700 patients from 12 German and ",
+    "id": "pubmed-42854786",
+    "pmid": "42854786",
+    "doi": "10.1016/j.jad.2026.122613",
+    "title": "Non-pharmacological interventions for perinatal parental depression and anxiety: a systematic review and network meta-analysis.",
+    "titlePt": "Non-pharmacological interventions for perinatal parental depression and anxiety: a systematic review and network meta-analysis.",
+    "abstract": "Perinatal depression and anxiety exhibit significant partner interdependence and family-level ramifications, constituting a family issue concerning both parents. However, existing evidence syntheses have predominantly examined maternal or paternal mental health in isolation, neglecting the systemic integrity of the family unit. To conduct the first Bayesian network meta-analysis to evaluate and rank non-pharmacological interventions delivered concurrently to both parents for perinatal depression and anxiety. Seven databases were searched from inception to May 30, 2025. We included randomized controlled trials (RCTs) in which both perinatal parents received the same non-pharmacological intervention and depression or anxiety was assessed. A Bayesian network meta-analysis was conducted following PRISMA guidelines. CRD420251048539. We included 36 RCTs involving 15,477 parents (51.8% mothers and 48.2% fathers/partners). For depression, multicomponent interventions (SMD&#x202f;=&#x202f;-0.34",
     "imagePlaceholder": true,
     "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43014626",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42854786",
     "authors": [
       {
-        "name": "Andreas A Boehmer",
-        "affiliation": "Department of Cardiology, St. Josefs-Hospital Wiesbaden, Wiesbaden, Germany; Department of Medicine, Montreal Heart Institute, Universit&#xe9; de Montreal, Canada; Department of Cardiology, Kerckhoff Heart Center, Kerckhoff Campus of the Justus Liebig University Giessen, Bad Nauheim, Germany. Electronic address: aboehmer@joho.de."
+        "name": "Yuehe Huang",
+        "affiliation": "College of Nursing, Chengdu University of Traditional Chinese Medicine, Chengdu, China. Electronic address: huangyuehe@stu.cdutcm.edu.cn."
       },
       {
-        "name": "Maura M Zylla",
-        "affiliation": "Department of Cardiology, Medical University Hospital Heidelberg, Heidelberg, Germany."
+        "name": "Huan Ding",
+        "affiliation": "College of Nursing, Chengdu University of Traditional Chinese Medicine, Chengdu, China. Electronic address: 1037274236@qq.com."
       },
       {
-        "name": "Sebastian Feickert",
-        "affiliation": "Department of Cardiology, Vivantes Klinikum am Urban and Neuk&#xf6;lln, Berlin, Germany; Department of Cardiology, University Medical Center Rostock, Rostock, Germany."
+        "name": "Xiangyu Yao",
+        "affiliation": "College of Nursing, Chengdu University of Traditional Chinese Medicine, Chengdu, China. Electronic address: 1962839445@qq.com."
       },
       {
-        "name": "Henrike A K Hillmann",
-        "affiliation": "Hannover Heart Rhythm Center, Department of Cardiology and Angiology, Hannover Medical School, Hannover, Germany."
+        "name": "Zhixia Song",
+        "affiliation": "College of Nursing, Chengdu University of Traditional Chinese Medicine, Chengdu, China. Electronic address: 2013386062@qq.com."
       }
     ],
-    "journal": "Heart rhythm",
+    "journal": "Journal of affective disorders",
     "publishedDate": "2026-11-11",
-    "fetchedDate": "2026-11-12",
-    "category": "Cardiologia",
+    "fetchedDate": "2026-12-30",
+    "category": "Saúde Mental",
     "tags": [
-      "heart",
-      "atrial",
-      "rna"
+      "rna",
+      "mental health",
+      "depression",
+      "anxiety"
     ],
     "isHighlight": false,
-    "readTime": 6,
+    "readTime": 11,
     "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p8zgWhT-2kFHot-a59483df3909ad08\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 45771012-a6b9-4581-a5e5-cdd2f8b93224)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: dffaebd7-cefe-4cd7-a092-54de815add28)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
