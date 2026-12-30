@@ -1,5 +1,47 @@
 [
   {
+    "id": "pubmed-39961344",
+    "pmid": "39961344",
+    "doi": "10.1177/00332941251320305",
+    "title": "Psychometric Assessment of the Mental Health Self-Management Questionnaire in a Clinical Sample With Anxiety Disorders.",
+    "titlePt": "Psychometric Assessment of the Mental Health Self-Management Questionnaire in a Clinical Sample With Anxiety Disorders.",
+    "abstract": "The development of self-management strategies plays an active role in the recovery process of individuals suffering from mental disorders. The Mental Health Self-Management Questionnaire (MHSQ) was developed to give empirical insight into the construct of self-management. This study aimed to assess the psychometric properties of this recent instrument in a sample of patients meeting DSM-5 criteria for anxiety disorders. Data were drawn from a randomized controlled trial examining transdiagnostic group cognitive-behavioural therapy compared to treatment-as-usual for anxiety disorders. Participants (n = 231) completed a structured interview for anxiety disorders and several self-reported measures, including the MHSQ. Confirmatory factor analysis for the initial three-factor structure showed adequate fit after adding covariances between certain items. The MHSQ had acceptable reliability for the clinical (&#x3b1; = .73, &#x3c9; = .78), empowerment (&#x3b1; = .80, &#x3c9; = .80) and vitalit",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/39961344",
+    "authors": [
+      {
+        "name": "Natalia Mu&#xf1;oz G&#xf3;mez",
+        "affiliation": "Department of Psychology, Bishop's University, Sherbrooke, QC, Canada; D&#xe9;partement de M&#xe9;decine de Famille et de M&#xe9;decine d'urgence, Universit&#xe9; de Sherbrooke, Sherbrooke, QC, Canada.45097321"
+      },
+      {
+        "name": "Simon Coulombe",
+        "affiliation": "D&#xe9;partement des Relations Industrielles, Universit&#xe9; Laval, Qu&#xe9;bec, QC, Canada; VITAM - Centre de Recherche en Sant&#xe9; Durable, Qu&#xe9;bec, QC, Canada.4440607356"
+      },
+      {
+        "name": "Janie Houle",
+        "affiliation": "D&#xe9;partement de Psychologie, Universit&#xe9; du Qu&#xe9;bec &#xe0; Montr&#xe9;al, Montr&#xe9;al, QC, Canada.14845"
+      },
+      {
+        "name": "Nathalie Carrier",
+        "affiliation": "D&#xe9;partement de M&#xe9;decine de Famille et de M&#xe9;decine d'urgence, Universit&#xe9; de Sherbrooke, Sherbrooke, QC, Canada; Centre de Recherche Du Centre Hospitalier Universitaire de Sherbrooke (CRCHUS), Sherbrooke, QC, Canada.7321"
+      }
+    ],
+    "journal": "Psychological reports",
+    "publishedDate": "2026-12-30",
+    "fetchedDate": "2026-12-30",
+    "category": "Saúde Mental",
+    "tags": [
+      "cognitive",
+      "mental health",
+      "anxiety"
+    ],
+    "isHighlight": false,
+    "readTime": 8,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: a240c47d-4a8d-43dc-9be6-790bc4f70ce6)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-42007569",
     "pmid": "42007569",
     "doi": "10.14309/ajg.0000000000004027",
@@ -12270,48 +12312,5 @@
     "readTime": 10,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p965fUU-2kFHot-a59a578fa96f0c73\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: d04d3195-6e1e-4411-a4c6-9ac367987ffa)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-43018545",
-    "pmid": "43018545",
-    "doi": "10.1021/acs.jmedchem.6c02105",
-    "title": "Discovery of Novel GPR119 Agonists with Improved Kinetic Solubility and Drug-like Properties for Type 2 Diabetes Treatment.",
-    "titlePt": "Discovery of Novel GPR119 Agonists with Improved Kinetic Solubility and Drug-like Properties for Type 2 Diabetes Treatment.",
-    "abstract": "GPR119 is a compelling therapeutic target for type 2 diabetes due to its role in promoting glucagon-like peptide-1 (GLP-1), glucose-dependent insulinotropic peptide (GIP), and glucose-dependent insulin secretion. This study aimed to develop a series of novel GPR119 agonists with exceptional kinetic solubility over a broad pH range featuring an N-alkyl piperidine head and pyrrolidine 2-carboxamide tail. Among the synthesized compounds, 18f demonstrated potent activity, exhibiting nanomolar potency (EC50 = 12.6 nM) in the hGPR119-cAMP functional assay as well as a 33.3% hypoglycemic effect in an oral glucose tolerance test. A significant enhancement (175.9%) of total GLP-1 levels was observed at 10 mg/kg administration of compound 18f. Further, compound 18f outperformed the antidiabetic effect of sitagliptin as the DPP-4 inhibitor in female Zucker Diabetic Fatty rats. Furthermore, the favorable pharmacokinetic profiles of compound 18f underscore its potential as a promising lead compound",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43018545",
-    "authors": [
-      {
-        "name": "Jaeki Min",
-        "affiliation": "School of Pharmacy, Sungkyunkwan University, Suwon16419, Republic of Korea."
-      },
-      {
-        "name": "Jihun Kim",
-        "affiliation": "New Drug Discovery Lab., Chong Kun Dang Pharmaceutical Corp R&amp;D Center, Yongin16995, Republic of Korea."
-      },
-      {
-        "name": "Kyeongwon Moon",
-        "affiliation": "School of Pharmacy, Sungkyunkwan University, Suwon16419, Republic of Korea."
-      },
-      {
-        "name": "Mincheol Kim",
-        "affiliation": "School of Pharmacy, Sungkyunkwan University, Suwon16419, Republic of Korea."
-      }
-    ],
-    "journal": "Journal of medicinal chemistry",
-    "publishedDate": "2026-11-12",
-    "fetchedDate": "2026-11-12",
-    "category": "Farmacologia",
-    "tags": [
-      "drug",
-      "therapeutic",
-      "diabetes",
-      "insulin"
-    ],
-    "isHighlight": false,
-    "readTime": 5,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p93QBVe-2kFHot-a59772ecb9674ff9\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 33fee178-dc61-453b-8d11-0d15dea6ab26)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
