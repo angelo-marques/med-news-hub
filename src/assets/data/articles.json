@@ -1,5 +1,41 @@
 [
   {
+    "id": "pubmed-43261058",
+    "pmid": "43261058",
+    "doi": "10.1016/j.eclinm.2026.104398",
+    "title": "Global burden of protein energy malnutrition 1990-2023: a systematic analysis for the global burden of disease study 2023.",
+    "titlePt": "Global burden of protein energy malnutrition 1990-2023: a systematic analysis for the global burden of disease study 2023.",
+    "abstract": "Protein-energy malnutrition (PEM) remains a cause of preventable morbidity and mortality, particularly in early childhood, yet contemporary life-course estimates are limited. Previous Global Burden of Disease (GBD) analyses embedded PEM within broader nutrition categories or child growth failure. We aimed to provide a dedicated GBD 2023 assessment of PEM worldwide. We analyzed PEM as a distinct cause within the GBD 2023 hierarchy for 204 countries and territories from 1990 to 2023. PEM was defined using ICD-9 and ICD-10 codes for protein-energy malnutrition (ICD-10 E40-E46), spanning severe forms (kwashiorkor and marasmus) as well as moderate and unspecified protein-calorie malnutrition. We estimated incidence, prevalence, mortality, years of life lost (YLLs), years lived with disability (YLDs), and disability-adjusted life years (DALYs) by age, sex, location, region, and Socio-demographic Index (SDI) quintile. Mortality was modeled using cause-of-death ensemble modeling and non-fatal ",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43261058",
+    "authors": [
+      {
+        "name": "Dian Kusuma"
+      },
+      {
+        "name": "Basema Saddik"
+      },
+      {
+        "name": "Ankita Shukla"
+      },
+      {
+        "name": "Bhoomadevi A"
+      }
+    ],
+    "journal": "EClinicalMedicine",
+    "publishedDate": "2026-12-31",
+    "fetchedDate": "2026-12-31",
+    "category": "Pediatria",
+    "tags": [
+      "childhood"
+    ],
+    "isHighlight": false,
+    "readTime": 9,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 524dab23-0d93-4805-b09a-b25213a6e917)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-40651842",
     "pmid": "40651842",
     "doi": "10.1016/j.vaccine.2025.127479",
@@ -12259,49 +12295,5 @@
     "readTime": 10,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p9DZGNe-2kFHot-a5a269038d2612c7\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: c04e39c7-e9bd-43dc-8ef4-b9a020010fde)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-43024131",
-    "pmid": "43024131",
-    "doi": "10.1007/s10120-026-01815-x",
-    "title": "HER2-low gastric cancer as a biologically distinct subgroup: DDR pathway alterations, immune activation, and therapeutic implications.",
-    "titlePt": "HER2-low gastric cancer as a biologically distinct subgroup: DDR pathway alterations, immune activation, and therapeutic implications.",
-    "abstract": "HER2-targeted therapy has been established as a key treatment strategy in gastric cancer. However, the genomic and immunologic characteristics of HER2-low advanced GC remain poorly understood. We investigated the molecular landscape and clinical significance of this emerging subgroup. We retrospectively analyzed 1067 advanced GC patients who underwent HER2 testing and targeted next-generation sequencing at Samsung Medical Center between October 2019 and March 2025. Patients were classified as HER2-negative (IHC 0), HER2-low (IHC 1+ or IHC 2+/ISH&#x2009;-), or HER2-positive (IHC 2+/ISH+ or IHC 3&#x2009;+). Genomic alterations, key biomarkers (PD-L1, MSI, EBV, CLDN18.2), and overall survival by first-line treatment modality were compared across subgroups. Among 1067 patients, 805 (75.4%) were HER2-negative, 157 (14.7%) HER2-low, and 105 (9.8%) HER2-positive. HER2-low tumors showed the highest PD-L1 positivity (CPS&#xa0;&#x2265;&#xa0;5: 60.1%) and MSI-H frequency (7.0%), with the lowest p",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43024131",
-    "authors": [
-      {
-        "name": "Ji Eun Shin",
-        "affiliation": "Division of Hematology-Oncology, Department of Medicine, Samsung Medical Center, Sungkyunkwan University School of Medicine, 81 Irwon-Ro Gangnam-Gu, Seoul, 06351, Republic of Korea."
-      },
-      {
-        "name": "Eunbyeol Lee",
-        "affiliation": "Samsung Precision Genome Medicine Institute, Samsung Medical Center, Seoul, Republic of Korea."
-      },
-      {
-        "name": "Minsuk Kwon",
-        "affiliation": "Department of Health Sciences and Technology, SAIHST, Sungkyunkwan University, Seoul, South Korea."
-      },
-      {
-        "name": "Seung Tae Kim",
-        "affiliation": "Division of Hematology-Oncology, Department of Medicine, Samsung Medical Center, Sungkyunkwan University School of Medicine, 81 Irwon-Ro Gangnam-Gu, Seoul, 06351, Republic of Korea."
-      }
-    ],
-    "journal": "Gastric cancer : official journal of the International Gastric Cancer Association and the Japanese Gastric Cancer Association",
-    "publishedDate": "2026-11-13",
-    "fetchedDate": "2026-11-14",
-    "category": "Genômica",
-    "tags": [
-      "cancer",
-      "tumor",
-      "genomic",
-      "gene",
-      "sequencing"
-    ],
-    "isHighlight": false,
-    "readTime": 10,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p9DZYL6-2kFHot-a5a26a52fb4012c7\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 5f907e9b-f415-46cb-9a67-b755ce4d49e6)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
