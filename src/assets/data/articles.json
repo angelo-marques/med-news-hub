@@ -1,5 +1,47 @@
 [
   {
+    "id": "pubmed-43265547",
+    "pmid": "43265547",
+    "doi": "10.1016/j.tjpad.2026.100715",
+    "title": "Cortical microstructural signatures of objectively assessed sleep in cognitively unimpaired adults at increased risk of Alzheimer's Disease.",
+    "titlePt": "Cortical microstructural signatures of objectively assessed sleep in cognitively unimpaired adults at increased risk of Alzheimer's Disease.",
+    "abstract": "Sleep is an emerging risk factor for Alzheimer's disease (AD), while the underlying mechanisms are insufficiently understood. Cortical microstructure has been shown to be a sensitive measure in early stages of AD, but the association with objective sleep parameters remain unexplored. Examine the association between objective sleep measures and cortical microstructure in the AD vulnerable brain regions and across the whole brain. Prospective observational study SETTING: The study analyses data from the prospective observational study ALFASleep. We investigated cognitively unimpaired adults (n&#x202f;=&#x202f;163) at-risk of AD. Actigraphy was used to assess sleep parameters: sleep time, sleep efficiency, sleep onset latency, fragmentation index and wake after sleep onset. Diffusion MRI was used to evaluate the cortical microstructure with cortical mean diffusivity (cMD), and CSF amyloid-&#x3b2;42/40 and pTau181 as AD biomarkers. Worse objective sleep measures (higher sleep fragmentation",
+    "imagePlaceholder": true,
+    "source": "PubMed",
+    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43265547",
+    "authors": [
+      {
+        "name": "Charlotte S&#xf8;rensen",
+        "affiliation": "Division of clinical geriatrics, Center for Alzheimer Research, Department of Neurobiology, Care Science and Society, Karolinska Institutet, Stockholm, Sweden. Electronic address: charlotte.sorensen@ki.se."
+      },
+      {
+        "name": "N&#xfa;ria Tort-Colet",
+        "affiliation": "Barcelona&#x3b2;eta Brain Research Center (BBRC), Pasqual Maragall Foundation, Barcelona, Spain; Hospital del Mar Research Institute, Barcelona, Spain."
+      },
+      {
+        "name": "Ana Fern&#xe1;ndez-Arcos",
+        "affiliation": "Barcelona&#x3b2;eta Brain Research Center (BBRC), Pasqual Maragall Foundation, Barcelona, Spain; Hospital del Mar Research Institute, Barcelona, Spain."
+      },
+      {
+        "name": "Gonzalo S&#xe1;nchez-Benavides",
+        "affiliation": "Barcelona&#x3b2;eta Brain Research Center (BBRC), Pasqual Maragall Foundation, Barcelona, Spain; Hospital del Mar Research Institute, Barcelona, Spain; Centro de Investigaci&#xf3;n Biom&#xe9;dica en Red de Fragilidad y Envejecimiento Saludable (CIBERFES), Instituto de Salud Carlos III, Madrid, Spain."
+      }
+    ],
+    "journal": "The journal of prevention of Alzheimer's disease",
+    "publishedDate": "2027-01-01",
+    "fetchedDate": "2027-01-02",
+    "category": "Neurologia",
+    "tags": [
+      "brain",
+      "alzheimer",
+      "cognitive"
+    ],
+    "isHighlight": false,
+    "readTime": 10,
+    "aiProcessed": false,
+    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\"error\":{\"message\":\"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\",\"param\":null}}\n | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: fe7c447f-db0c-41b1-bfb6-f2d9f6116a1b)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} | Mistral: HTTP 402: {\"object\":\"error\",\"message\":\"You need a subscription to access this API.\",\"type\":\"billing_no_api_budget_configured\",\"param\":null,\"code\":\"2314\",\"raw_status_code\":402} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: http | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
+  },
+  {
     "id": "pubmed-43265102",
     "pmid": "43265102",
     "doi": "10.1016/j.aed.2026.10.010",
@@ -12256,46 +12298,5 @@
     "readTime": 7,
     "aiProcessed": false,
     "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p9PRu41-2kFHot-a5ad10bbe8b321b1\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 594cffb7-c834-41b9-90cf-50adb1775f34)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
-  },
-  {
-    "id": "pubmed-43027322",
-    "pmid": "43027322",
-    "doi": "10.3390/cells15211964",
-    "title": "Systematic Characterization of AML Cell Lines to Support Preclinical In Vitro CAR-T Research.",
-    "titlePt": "Systematic Characterization of AML Cell Lines to Support Preclinical In Vitro CAR-T Research.",
-    "abstract": "The development of chimeric antigen receptor (CAR) T cell therapies for acute myeloid leukemia (AML) remains challenging, underscoring the need for reliable preclinical models. Although AML cell lines are widely used in CAR-T studies, their ability to reflect clinically relevant antigen expression patterns and functional characteristics of primary AML cells has not been systematically evaluated. We characterized nine AML cell lines (KG-1, HL-60, Kasumi-1, OCI-AML2, OCI-AML5, THP-1, U-937, MV4-11, and MOLM-13) as targets for in vitro CAR-T studies. We assessed the expression of established CAR-T target antigens (e.g., CLL1, CD33), cell lines similarity to minimal residual disease (MRD) cells and matched healthy monocytes from 161 AML patients, the expression of emerging AML-associated antigens (Siglec-6, CSF1R, and CD70), growth behavior, and susceptibility to non-specific killing by non-transduced T cells. AML cell lines demonstrated substantial heterogeneity in antigen expression with",
-    "imagePlaceholder": true,
-    "source": "PubMed",
-    "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43027322",
-    "authors": [
-      {
-        "name": "Vassa D Davydova",
-        "affiliation": "Center for Precision Genetic Technologies for Medicine, National Medical Research Center for Hematology, Moscow 125167, Russia."
-      },
-      {
-        "name": "Anastasia A Zotova",
-        "affiliation": "National Medical Research Center for Hematology, Moscow 125167, Russia."
-      },
-      {
-        "name": "Nikolay M Kapranov",
-        "affiliation": "Center for Precision Genetic Technologies for Medicine, National Medical Research Center for Hematology, Moscow 125167, Russia."
-      },
-      {
-        "name": "Dmitry V Dianov",
-        "affiliation": "National Medical Research Center for Hematology, Moscow 125167, Russia."
-      }
-    ],
-    "journal": "Cells",
-    "publishedDate": "2026-11-14",
-    "fetchedDate": "2026-11-14",
-    "category": "Oncologia",
-    "tags": [
-      "leukemia",
-      "gene"
-    ],
-    "isHighlight": false,
-    "readTime": 9,
-    "aiProcessed": false,
-    "aiProcessingError": "Gemini: HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvemen | Groq: HTTP 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n | OpenRouter: HTTP 404: {\"error\":{\"message\":\"deepseek/deepseek-r1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\": | Together: HTTP 401: {\n  \"id\": \"p9H3nxE-2kFHot-a5a62dbf6b754fb7\",\n  \"error\": {\n    \"message\": \"Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.\",\n    \"type\": \"invalid_reque | DeepSeek: HTTP 402: {\"error\":{\"message\":\"Insufficient Balance (request_id: 0e825c30-b3db-47e5-a589-6a41bd5772e1)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"invalid_request_error\"}} | Mistral: HTTP 429: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429} | SiliconFlow: HTTP 401: {\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"} | Anthropic: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i | OpenAI: HTTP 429: {\n    \"error\": {\n        \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n        \"type\": \"insufficient"
   }
 ]
